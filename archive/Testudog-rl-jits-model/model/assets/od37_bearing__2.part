@@ -1,0 +1,14 @@
+{
+    "configuration": "default",
+    "documentId": "8f45d2fb764520f919b12c63",
+    "documentMicroversion": "4985be3cd6db0e7afb2d9ca9",
+    "documentVersion": "81c4ac0480e560c26a439351",
+    "elementId": "cc31bfb0967d441ec7f6cb61",
+    "fullConfiguration": "default",
+    "id": "MI3aRDCBzGk0UslOq",
+    "isStandardContent": false,
+    "name": "OD37 Bearing <1>",
+    "partId": "JFD",
+    "suppressed": false,
+    "type": "Part"
+}

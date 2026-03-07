@@ -1,0 +1,558 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="testudogumd">
+  <compiler angle="radian" meshdir="assets" autolimits="true" />
+  <option iterations="1" ls_iterations="5">
+    <flag eulerdamp="disable" />
+  </option>
+  <default>
+    <default class="testudogumd">
+      <joint armature="0.005" />
+      <position kp="60" dampratio="1" forcerange="-9 9" ctrlrange="-3 3" />
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom group="3" contype="0" conaffinity="0" />
+        <default class="collision/foot">
+          <geom type="sphere" size="0.0175" pos="-0.04 0.1995 0.0109" rgba="1 0 0 1" contype="0" conaffinity="1" solimp="0.015 1 0.031" friction="0.8 0.02 0.01" />
+        </default>
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <body name="body_assembly" pos="0 0 0.35" quat="1 0 0 0" childclass="testudogumd">
+      <freejoint name="root" />
+      <inertial pos="-0.000531013 0.00176499 -0.0178913" mass="8.00366" fullinertia="0.0376961 0.325981 0.340883 -6.25152e-06 0.000246659 2.28251e-06" />
+      <geom type="mesh" class="visual" pos="-0.000430667 0.0760018 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 0.0760018 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="-0.0681307 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="-0.0681307 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="-0.000109853 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_2" material="part_2_material" />
+      <geom type="mesh" class="collision" pos="-0.000109853 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_2" material="part_2_material" />
+      <geom type="mesh" class="visual" pos="-0.000773462 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__3" material="part_1__3_material" />
+      <geom type="mesh" class="collision" pos="-0.000773462 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__3" material="part_1__3_material" />
+      <geom type="mesh" class="visual" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__4" material="part_1__4_material" />
+      <geom type="mesh" class="collision" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__4" material="part_1__4_material" />
+      <geom type="mesh" class="visual" pos="0.204069 0.0760018 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="0.204069 0.0760018 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="-0.200431 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="collision" pos="-0.200431 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 0.00100176 -0.0949215" quat="0.7071068 0 0 0.7071068" mesh="part_1__6" material="part_1__6_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 0.00100176 -0.0949215" quat="0.7071068 0 0 0.7071068" mesh="part_1__6" material="part_1__6_material" />
+      <geom type="mesh" class="visual" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="collision" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="visual" pos="-0.0822807 0.00100176 -0.0434715" quat="0.7071068 0 0 0.7071068" mesh="part_1__8" material="part_1__8_material" />
+      <geom type="mesh" class="collision" pos="-0.0822807 0.00100176 -0.0434715" quat="0.7071068 0 0 0.7071068" mesh="part_1__8" material="part_1__8_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 -0.0739982 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 -0.0739982 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 0.0760018 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 0.0760018 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="-0.0477554 0.000862572 0.0152653" quat="0.7071068 0 0 0.7071068" mesh="part_1__9" material="part_1__9_material" />
+      <geom type="mesh" class="collision" pos="-0.0477554 0.000862572 0.0152653" quat="0.7071068 0 0 0.7071068" mesh="part_1__9" material="part_1__9_material" />
+      <geom type="mesh" class="visual" pos="0.204069 -0.0739982 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="0.204069 -0.0739982 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="0.0269976 -0.0169866 0.0122653" quat="0.7071068 0 0 0.7071068" mesh="part_1__10" material="part_1__10_material" />
+      <geom type="mesh" class="collision" pos="0.0269976 -0.0169866 0.0122653" quat="0.7071068 0 0 0.7071068" mesh="part_1__10" material="part_1__10_material" />
+      <geom type="mesh" class="visual" pos="-0.0477554 0.000867572 0.0202653" quat="-0.7071068 0 0 0.7071068" mesh="part_1__11" material="part_1__11_material" />
+      <geom type="mesh" class="collision" pos="-0.0477554 0.000867572 0.0202653" quat="-0.7071068 0 0 0.7071068" mesh="part_1__11" material="part_1__11_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 -0.0739982 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 -0.0739982 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="0.199569 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="collision" pos="0.199569 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="visual" pos="0.340319 0.0760018 -0.000221546" quat="-0.5 -0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="0.340319 0.0760018 -0.000221546" quat="-0.5 -0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="visual" pos="0.209569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="collision" pos="0.209569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="visual" pos="0.349569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="collision" pos="0.349569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="visual" pos="0.340319 -0.0739982 -0.000221546" quat="-0.5 0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="0.340319 -0.0739982 -0.000221546" quat="-0.5 0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="visual" pos="-0.204931 -0.0739982 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="-0.204931 -0.0739982 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="-0.204931 0.0760018 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="-0.204931 0.0760018 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="-0.000773462 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_1_mirrored" material="part_1_mirrored_material" />
+      <geom type="mesh" class="collision" pos="-0.000773462 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_1_mirrored" material="part_1_mirrored_material" />
+      <geom type="mesh" class="visual" pos="-0.000109853 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_2_mirrored" material="part_2_mirrored_material" />
+      <geom type="mesh" class="collision" pos="-0.000109853 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_2_mirrored" material="part_2_mirrored_material" />
+      <geom type="mesh" class="visual" pos="-0.0681307 -0.465298 -0.218615" quat="0.7071068 0 0 -0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="-0.0681307 -0.465298 -0.218615" quat="0.7071068 0 0 -0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="0.0672693 -0.465298 -0.218615" quat="-0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="0.0672693 -0.465298 -0.218615" quat="-0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="0.0672693 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="0.0672693 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="0.193219 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="collision" pos="0.193219 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="visual" pos="0.193219 0.00100176 -0.000221546" quat="0 -0.7071068 -0.7071068 0" mesh="part_1_mirrored__2" material="part_1_mirrored__2_material" />
+      <geom type="mesh" class="collision" pos="0.193219 0.00100176 -0.000221546" quat="0 -0.7071068 -0.7071068 0" mesh="part_1_mirrored__2" material="part_1_mirrored__2_material" />
+      <geom type="mesh" class="visual" pos="-0.341181 0.0760018 -0.000221546" quat="0.5 0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="-0.341181 0.0760018 -0.000221546" quat="0.5 0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="visual" pos="-0.210431 0.00100176 -0.000221546" quat="0.5 -0.5 0.5 -0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="collision" pos="-0.210431 0.00100176 -0.000221546" quat="0.5 -0.5 0.5 -0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="visual" pos="-0.356431 0.00100176 -0.000221546" quat="0.5 0.5 -0.5 -0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="collision" pos="-0.356431 0.00100176 -0.000221546" quat="0.5 0.5 -0.5 -0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="visual" pos="-0.341181 -0.0739982 -0.000221546" quat="0.5 -0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="-0.341181 -0.0739982 -0.000221546" quat="0.5 -0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <site name="imu" pos="-0 0 0" quat="-0.7071068 0 0 0.7071068" />
+      <camera name="track" pos="0 -2 0.8" xyaxes="1 0 0 0 0.3 1" mode="trackcom" />
+      <body name="leg_front_left" pos="0.320569 0.0760018 -0.000221546" quat="-0.5 0.5 -0.5 0.5">
+        <joint axis="0 0 1" name="frontrlefthip" type="hinge" />
+        <inertial pos="0.00343497 0.0028114 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 -3.84855e-06 -8.26412e-07 -6.76357e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="collision" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="visual" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <geom type="mesh" class="collision" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <body name="upper_leg_front_left" pos="-0.01525 0 -0.055" quat="0.5 -0.5 0.5 -0.5">
+          <joint axis="0 0 1" name="frontleftleg" type="hinge" />
+          <inertial pos="-0.020679 -0.0010702 -0.0407258" mass="0.717988" fullinertia="0.00056483 0.0021393 0.00215695 1.93938e-05 -0.000279537 3.10116e-05" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.707107 -0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.707107 -0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0715" quat="0 -0 0.707107 -0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0715" quat="0 -0 0.707107 -0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <body name="lower_leg_front_left" pos="-0.1625 -0 -0.0485" quat="0 0.707107 -0.707107 0">
+            <joint axis="0 0 1" name="frontleftknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="-0 -0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="-0 -0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="-0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="-0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom name="foot_front_left" class="collision/foot" />
+            <site name="foot_front_left" pos="-0.04 0.1995 0.0109" />
+          </body>
+        </body>
+      </body>
+      <body name="leg_back_left" pos="-0.321431 0.0760018 -0.000221546" quat="0.5 0.5 -0.5 -0.5">
+        <joint axis="0 0 1" name="backlefthip" type="hinge" />
+        <inertial pos="0.00343497 -0.00281139 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 3.84856e-06 -8.26407e-07 6.76349e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="collision" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="visual" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <geom type="mesh" class="collision" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <body name="upper_leg_back_left" pos="-0.01525 -0 -0.055" quat="0.5 0.5 0.5 0.5">
+          <joint axis="0 0 1" name="backleftleg" type="hinge" />
+          <inertial pos="-0.020679 -0.0010702 -0.0407258" mass="0.717988" fullinertia="0.00056483 0.0021393 0.00215695 1.93938e-05 -0.000279537 3.10116e-05" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.707107 0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.707107 0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 -0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 -0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0715" quat="0 0 -0.707107 0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0715" quat="0 0 -0.707107 0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.005" quat="1 0 0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.005" quat="1 0 0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <body name="lower_leg_back_left" pos="-0.1625 -0 -0.0485" quat="0 0.707107 -0.707107 0">
+            <joint axis="0 0 1" name="backleftknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom name="foot_back_left" class="collision/foot" />
+            <site name="foot_back_left" pos="-0.04 0.1995 0.0109" />
+          </body>
+        </body>
+      </body>
+      <body name="leg_front_right" pos="0.320569 -0.0739982 -0.000221546" quat="0.5 0.5 0.5 0.5">
+        <joint axis="0 0 1" name="frontrighthip" type="hinge" />
+        <inertial pos="0.00343497 -0.00281139 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 3.84856e-06 -8.26407e-07 6.76349e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="collision" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="visual" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <geom type="mesh" class="collision" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <body name="upper_leg_front_right" pos="-0.01525 -0 -0.055" quat="0.5 -0.5 0.5 -0.5">
+          <joint axis="0 0 1" name="frontrightleg" type="hinge" />
+          <inertial pos="0.0206704 -0.00145764 -0.0406901" mass="0.718171" fullinertia="0.000563199 0.00213823 0.00215624 -1.81801e-05 0.000278434 2.57488e-05" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.015" quat="1 0 -0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.015" quat="1 0 -0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.071" quat="0 1 0 0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.071" quat="0 1 0 0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="1 -0 0 0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="1 -0 0 0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.015" quat="0 -0 -1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.015" quat="0 -0 -1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="visual" pos="0.0440121 -0.0189175 -0.0595" quat="0 0.707107 -0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.0440121 -0.0189175 -0.0595" quat="0 0.707107 -0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0685" quat="1 -0 0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0685" quat="1 -0 0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="collision" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0505" quat="1 -0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0505" quat="1 -0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <body name="lower_leg_front_right" pos="0.1625 0 -0.0705" quat="0.707107 -0 -0 -0.707107">
+            <joint axis="0 0 1" name="frontrightknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom name="foot_front_right" class="collision/foot" />
+            <site name="foot_front_right" pos="-0.04 0.1995 0.0109" />
+          </body>
+        </body>
+      </body>
+      <body name="leg_back_right" pos="-0.321431 -0.0739982 -0.000221546" quat="0.5 -0.5 -0.5 0.5">
+        <joint axis="0 0 1" name="backrighthip" type="hinge" />
+        <inertial pos="0.00343497 0.0028114 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 -3.84855e-06 -8.26412e-07 -6.76357e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="collision" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="visual" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <geom type="mesh" class="collision" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <body name="upper_leg_back_right" pos="-0.01525 0 -0.055" quat="0.5 0.5 0.5 0.5">
+          <joint axis="0 0 1" name="backrightleg" type="hinge" />
+          <inertial pos="0.0206704 -0.00145764 -0.0406901" mass="0.718171" fullinertia="0.000563199 0.00213823 0.00215624 -1.81801e-05 0.000278434 2.57488e-05" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.071" quat="0 1 -0 -0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.071" quat="0 1 -0 -0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.005" quat="1 -0 -0 0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.005" quat="1 -0 -0 0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="1 -0 0 -0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="1 -0 0 -0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="0 0 1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="0 0 1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="visual" pos="0.0440121 -0.0189175 -0.0595" quat="0 -0.707107 0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.0440121 -0.0189175 -0.0595" quat="0 -0.707107 0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0685" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0685" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="collision" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0505" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0505" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <body name="lower_leg_back_right" pos="0.1625 0 -0.0705" quat="0.707107 0 0 -0.707107">
+            <joint axis="0 0 1" name="backrightknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 1 -0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 1 -0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 1 -0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 1 -0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="0 -0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="0 -0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 1 -0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 1 -0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom name="foot_back_right" class="collision/foot" />
+            <site name="foot_back_right" pos="-0.04 0.1995 0.0109" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <asset>
+    <mesh file="dog_25_p_0205___mid_thigh_structure.stl" />
+    <mesh file="pelvis___tailbone.stl" />
+    <mesh file="part_1__11.stl" />
+    <mesh file="dog_25_p_0302___knee_joint___copy.stl" />
+    <mesh file="dog_25_p_0302___knee_joint___copy__2.stl" />
+    <mesh file="od37_bearing__2.stl" />
+    <mesh file="part_1__2.stl" />
+    <mesh file="part_1_mirrored.stl" />
+    <mesh file="cubemars_ak60_6__4.stl" />
+    <mesh file="dog_25_p_0202___belt_tensioner_clamp__2.stl" />
+    <mesh file="dog_25_p_0402___connector_plate__2.stl" />
+    <mesh file="cubemars_ak60_6__5.stl" />
+    <mesh file="dog_25_p_0203___belt_tensioner__2.stl" />
+    <mesh file="od22_bearing.stl" />
+    <mesh file="od37_bearing.stl" />
+    <mesh file="dog_25_p_0405___main_mount.stl" />
+    <mesh file="dog_25_p_0202___belt_tensioner_clamp.stl" />
+    <mesh file="od27_bearing__2.stl" />
+    <mesh file="dog_25_p_0401___hip_plate__2.stl" />
+    <mesh file="dog_25_p_0304___knee_pulley.stl" />
+    <mesh file="part_1__9.stl" />
+    <mesh file="part_1__8.stl" />
+    <mesh file="od37_bearing__3.stl" />
+    <mesh file="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored.stl" />
+    <mesh file="dog_25_p_0403___knee_plate__2.stl" />
+    <mesh file="part_2_mirrored.stl" />
+    <mesh file="dog_25_p_0204___bearing_retainer_cap__2.stl" />
+    <mesh file="dog_25_p_0303___knee_plate.stl" />
+    <mesh file="part_1_mirrored__2.stl" />
+    <mesh file="dog_25_p_0207___upper_leg___thigh_plate_a.stl" />
+    <mesh file="9541k83_no_threads_threaded_stud_bumper.stl" />
+    <mesh file="part_1__4.stl" />
+    <mesh file="part_1.stl" />
+    <mesh file="part_1__5.stl" />
+    <mesh file="dog_25_p_0301___foot.stl" />
+    <mesh file="dog_25_p_0405___main_mount_mirrored.stl" />
+    <mesh file="cubemars_ak60_6.stl" />
+    <mesh file="dog_25_p_0401___hip_plate.stl" />
+    <mesh file="dog_25_p_0304___knee_pulley__2.stl" />
+    <mesh file="dog_25_p_0208___thigh_plate_b.stl" />
+    <mesh file="dog_25_p_0403___knee_plate.stl" />
+    <mesh file="dog_25_p_0206___hip_pulley___test.stl" />
+    <mesh file="dog_25_p_0305___calf_rod.stl" />
+    <mesh file="cubemars_ak60_6__3.stl" />
+    <mesh file="od22_bearing__2.stl" />
+    <mesh file="dog_25_p_0207___upper_leg___thigh_plate_a__2.stl" />
+    <mesh file="part_2.stl" />
+    <mesh file="part_1__6.stl" />
+    <mesh file="dog_25_p_0203___belt_tensioner.stl" />
+    <mesh file="dog_25_p_0205___mid_thigh_structure__2.stl" />
+    <mesh file="part_1__10.stl" />
+    <mesh file="part_1__3.stl" />
+    <mesh file="od27_bearing.stl" />
+    <mesh file="part_1__7.stl" />
+    <mesh file="dog_25_p_0402___connector_plate.stl" />
+    <mesh file="cubemars_ak60_6__2.stl" />
+    <mesh file="dog_25_p_0204___bearing_retainer_cap.stl" />
+    <mesh file="dog_25_p_0304___knee_pulley__3.stl" />
+    <mesh file="dog_25_p_0206___hip_pulley___test__2.stl" />
+    <mesh file="pelvis___motor_plate.stl" />
+    <material name="part_1_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="part_1__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__3_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__4_material" rgba="1 1 1 1" />
+    <material name="od37_bearing_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="part_1__5_material" rgba="1 1 1 1" />
+    <material name="part_1__6_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__7_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="part_1__8_material" rgba="0.372549 0.654902 0.239216 1" />
+    <material name="part_1__9_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__10_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__11_material" rgba="0.372549 0.654902 0.239216 1" />
+    <material name="cubemars_ak60_6_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="pelvis___tailbone_material" rgba="1 1 1 1" />
+    <material name="pelvis___motor_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="part_1_mirrored_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_2_mirrored_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1_mirrored__2_material" rgba="1 1 1 1" />
+    <material name="cubemars_ak60_6__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0405___main_mount_material" rgba="1 1 1 1" />
+    <material name="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0203___belt_tensioner_material" rgba="1 0 0 1" />
+    <material name="dog_25_p_0402___connector_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="cubemars_ak60_6__3_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="od37_bearing__2_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0401___hip_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0206___hip_pulley___test_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0403___knee_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0205___mid_thigh_structure_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="od22_bearing_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="od27_bearing_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0202___belt_tensioner_clamp_material" rgba="1 0 0 1" />
+    <material name="dog_25_p_0207___upper_leg___thigh_plate_a_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0204___bearing_retainer_cap_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0303___knee_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0301___foot_material" rgba="0.501961 0 0 1" />
+    <material name="dog_25_p_0305___calf_rod_material" rgba="0 0 0 0.501961" />
+    <material name="9541k83_no_threads_threaded_stud_bumper_material" rgba="0.776471 0.756863 0.737255 1" />
+    <material name="dog_25_p_0302___knee_joint___copy_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0302___knee_joint___copy__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0304___knee_pulley_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0304___knee_pulley__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0304___knee_pulley__3_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="cubemars_ak60_6__4_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0405___main_mount_mirrored_material" rgba="1 1 1 1" />
+    <material name="od27_bearing__2_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0208___thigh_plate_b_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="od22_bearing__2_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0206___hip_pulley___test__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0202___belt_tensioner_clamp__2_material" rgba="1 0 0 1" />
+    <material name="od37_bearing__3_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0203___belt_tensioner__2_material" rgba="1 0 0 1" />
+    <material name="dog_25_p_0204___bearing_retainer_cap__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0205___mid_thigh_structure__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0401___hip_plate__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0402___connector_plate__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0403___knee_plate__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="cubemars_ak60_6__5_material" rgba="0.25098 0.25098 0.25098 1" />
+  </asset>
+  <actuator>
+    <position class="testudogumd" name="frontrlefthip" joint="frontrlefthip" />
+    <position class="testudogumd" name="frontleftleg" joint="frontleftleg" />
+    <position class="testudogumd" name="frontleftknee" joint="frontleftknee" />
+    <position class="testudogumd" name="backlefthip" joint="backlefthip" />
+    <position class="testudogumd" name="backleftleg" joint="backleftleg" />
+    <position class="testudogumd" name="backleftknee" joint="backleftknee" />
+    <position class="testudogumd" name="frontrighthip" joint="frontrighthip" />
+    <position class="testudogumd" name="frontrightleg" joint="frontrightleg" />
+    <position class="testudogumd" name="frontrightknee" joint="frontrightknee" />
+    <position class="testudogumd" name="backrighthip" joint="backrighthip" />
+    <position class="testudogumd" name="backrightleg" joint="backrightleg" />
+    <position class="testudogumd" name="backrightknee" joint="backrightknee" />
+  </actuator>
+  <sensor>
+    <jointpos joint="frontrlefthip" name="frontrlefthip_pos" />
+    <jointpos joint="frontleftleg" name="frontleftleg_pos" />
+    <jointpos joint="frontleftknee" name="frontleftknee_pos" />
+    <jointpos joint="backlefthip" name="backlefthip_pos" />
+    <jointpos joint="backleftleg" name="backleftleg_pos" />
+    <jointpos joint="backleftknee" name="backleftknee_pos" />
+    <jointpos joint="frontrighthip" name="frontrighthip_pos" />
+    <jointpos joint="frontrightleg" name="frontrightleg_pos" />
+    <jointpos joint="frontrightknee" name="frontrightknee_pos" />
+    <jointpos joint="backrighthip" name="backrighthip_pos" />
+    <jointpos joint="backrightleg" name="backrightleg_pos" />
+    <jointpos joint="backrightknee" name="backrightknee_pos" />
+    <jointvel joint="frontrlefthip" name="frontrlefthip_vel" />
+    <jointvel joint="frontleftleg" name="frontleftleg_vel" />
+    <jointvel joint="frontleftknee" name="frontleftknee_vel" />
+    <jointvel joint="backlefthip" name="backlefthip_vel" />
+    <jointvel joint="backleftleg" name="backleftleg_vel" />
+    <jointvel joint="backleftknee" name="backleftknee_vel" />
+    <jointvel joint="frontrighthip" name="frontrighthip_vel" />
+    <jointvel joint="frontrightleg" name="frontrightleg_vel" />
+    <jointvel joint="frontrightknee" name="frontrightknee_vel" />
+    <jointvel joint="backrighthip" name="backrighthip_vel" />
+    <jointvel joint="backrightleg" name="backrightleg_vel" />
+    <jointvel joint="backrightknee" name="backrightknee_vel" />
+    <gyro site="imu" name="gyro" />
+    <accelerometer site="imu" name="accelerometer" />
+    <framequat objtype="site" objname="imu" name="orientation" />
+    <framepos objtype="site" objname="imu" name="global_position" />
+    <framelinvel objtype="site" objname="imu" name="global_linvel" />
+    <frameangvel objtype="site" objname="imu" name="global_angvel" />
+    <velocimeter site="imu" name="local_linvel" />
+    <framezaxis objtype="site" objname="imu" name="upvector" />
+  </sensor>
+</mujoco>
