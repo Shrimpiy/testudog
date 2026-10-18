@@ -1,0 +1,79 @@
+{
+  "source": "new-onshape-model:testudog/robot.xml",
+  "source_commit": "30af596c748b1903a9c95fe1a2221051bedf40cf",
+  "frame_reference": "https://github.com/unitreerobotics/unilidar_sdk#coordinate-system-definition",
+  "mass_reference": "https://www.unitree.com/LiDAR/",
+  "mass_kg": 0.23,
+  "imu_forward_base": [1, 0, 0],
+  "imu_orientation_source": "Hardware clocking override: X is base forward projected onto the mounting plane; Z follows the mount underside normal. Preserve mount tilt, remove CAD screw clocking.",
+  "imu_pos": [
+    -0.007698,
+    -0.014655,
+    0.00667
+  ],
+  "mount_pos_cad": [
+    -0.00512888,
+    -0.31532708,
+    -0.06918352
+  ],
+  "mount_tilt_degrees": 10,
+  "mount_clocking_degrees": 22.5,
+  "meshes": [
+    {
+      "mesh": "l1_3d_2_l1_3d_none",
+      "pos": [
+        0.0,
+        -7.37257477290143e-18,
+        0.011999999999999999
+      ],
+      "quat": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5
+      ]
+    },
+    {
+      "mesh": "2_l1_3d_2_l1_3d_none_2",
+      "pos": [
+        -0.09998056000000001,
+        -0.45768174409980156,
+        -0.016209353249831165
+      ],
+      "quat": [
+        0.7071061441217753,
+        0.7071074182507456,
+        -2.139256729202669e-10,
+        -5.03561177499186e-10
+      ]
+    },
+    {
+      "mesh": "2_l1_3d_2_l1_3d_none",
+      "pos": [
+        0.0,
+        -7.751304007984003e-07,
+        0.02399987173636339
+      ],
+      "quat": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5
+      ]
+    },
+    {
+      "mesh": "6_l1_3d_2_l1_3d_none",
+      "pos": [
+        0.0,
+        -5.001061026560787e-07,
+        0.0019998878826338233
+      ],
+      "quat": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5
+      ]
+    }
+  ]
+}

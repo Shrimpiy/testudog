@@ -1,0 +1,79 @@
+{
+  "source": "testudog/robot.xml",
+  "mass_kg": 12.787642000000004,
+  "primitive_geoms": 146,
+  "meshes": 0,
+  "collision_policy": "All links vs terrain (bit 1); self-collision disabled",
+  "bodies": {
+    "base": {
+      "geoms": 30,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "frontright_shoulder": {
+      "geoms": 10,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "frontright_thigh": {
+      "geoms": 14,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "frontright_shin": {
+      "geoms": 4,
+      "max_outside_mm": 3.4941057496736256,
+      "p95_outside_mm": 0.1320623738362976
+    },
+    "backleft_shoulder": {
+      "geoms": 10,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "backleft_thigh": {
+      "geoms": 14,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "backleft_shin": {
+      "geoms": 4,
+      "max_outside_mm": 3.494105745749943,
+      "p95_outside_mm": 0.1320639002739173
+    },
+    "backright_shoulder": {
+      "geoms": 10,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "backright_thigh": {
+      "geoms": 14,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "backright_shin": {
+      "geoms": 4,
+      "max_outside_mm": 3.4941057496736256,
+      "p95_outside_mm": 0.1320623738362976
+    },
+    "frontleft_shoulder": {
+      "geoms": 10,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "frontleft_thigh": {
+      "geoms": 14,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    },
+    "frontleft_shin": {
+      "geoms": 4,
+      "max_outside_mm": 3.494105745749943,
+      "p95_outside_mm": 0.1320639002739173
+    },
+    "lidar": {
+      "geoms": 4,
+      "max_outside_mm": 0.0,
+      "p95_outside_mm": 0.0
+    }
+  }
+}
