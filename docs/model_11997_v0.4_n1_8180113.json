@@ -1,0 +1,1133 @@
+{
+  "checkpoint": "/fs/nexus-scratch/sadaki/testudog_runs/testudog_dog_ready/2026-11-04_20-19-00/model_11997.pt",
+  "task": "dog_ready",
+  "speed": 0.4,
+  "seconds": 10.0,
+  "episodes_per_tile": 50,
+  "success_distance_m": 2.5,
+  "map_noise": 1.0,
+  "height_map": [
+    {
+      "terrain": "flat",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.768927812576294
+    },
+    {
+      "terrain": "flat",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.737382650375366
+    },
+    {
+      "terrain": "flat",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7187211513519287
+    },
+    {
+      "terrain": "flat",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.756014108657837
+    },
+    {
+      "terrain": "flat",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7350215911865234
+    },
+    {
+      "terrain": "flat",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.734257698059082
+    },
+    {
+      "terrain": "flat",
+      "row": 6,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7166194915771484
+    },
+    {
+      "terrain": "flat",
+      "row": 7,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.746323347091675
+    },
+    {
+      "terrain": "flat",
+      "row": 8,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.745244264602661
+    },
+    {
+      "terrain": "flat",
+      "row": 9,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7316672801971436
+    },
+    {
+      "terrain": "random_rough",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7359471321105957
+    },
+    {
+      "terrain": "random_rough",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6986610889434814
+    },
+    {
+      "terrain": "random_rough",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.741738796234131
+    },
+    {
+      "terrain": "random_rough",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7013676166534424
+    },
+    {
+      "terrain": "random_rough",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7657999992370605
+    },
+    {
+      "terrain": "random_rough",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6963326930999756
+    },
+    {
+      "terrain": "random_rough",
+      "row": 6,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.695546865463257
+    },
+    {
+      "terrain": "random_rough",
+      "row": 7,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.631030559539795
+    },
+    {
+      "terrain": "random_rough",
+      "row": 8,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.626190185546875
+    },
+    {
+      "terrain": "random_rough",
+      "row": 9,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.528690814971924
+    },
+    {
+      "terrain": "slope_up",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7412657737731934
+    },
+    {
+      "terrain": "slope_up",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.704421281814575
+    },
+    {
+      "terrain": "slope_up",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6850476264953613
+    },
+    {
+      "terrain": "slope_up",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.684877872467041
+    },
+    {
+      "terrain": "slope_up",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6698124408721924
+    },
+    {
+      "terrain": "slope_up",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6505215167999268
+    },
+    {
+      "terrain": "slope_up",
+      "row": 6,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.581622838973999
+    },
+    {
+      "terrain": "slope_up",
+      "row": 7,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.5728087425231934
+    },
+    {
+      "terrain": "slope_up",
+      "row": 8,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.5382678508758545
+    },
+    {
+      "terrain": "slope_up",
+      "row": 9,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6235156059265137
+    },
+    {
+      "terrain": "slope_down",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.707242965698242
+    },
+    {
+      "terrain": "slope_down",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7556817531585693
+    },
+    {
+      "terrain": "slope_down",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.76541805267334
+    },
+    {
+      "terrain": "slope_down",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.763484477996826
+    },
+    {
+      "terrain": "slope_down",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7492547035217285
+    },
+    {
+      "terrain": "slope_down",
+      "row": 5,
+      "success": 0.9799999594688416,
+      "fell": 0.0,
+      "distance_m": 3.632192373275757
+    },
+    {
+      "terrain": "slope_down",
+      "row": 6,
+      "success": 0.9199999570846558,
+      "fell": 0.0,
+      "distance_m": 3.4808788299560547
+    },
+    {
+      "terrain": "slope_down",
+      "row": 7,
+      "success": 0.7599999904632568,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.022718667984009
+    },
+    {
+      "terrain": "slope_down",
+      "row": 8,
+      "success": 0.699999988079071,
+      "fell": 0.0,
+      "distance_m": 2.8306095600128174
+    },
+    {
+      "terrain": "slope_down",
+      "row": 9,
+      "success": 0.5799999833106995,
+      "fell": 0.0,
+      "distance_m": 2.5411856174468994
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.672549247741699
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.650789499282837
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.63960862159729
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6033077239990234
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.5461502075195312
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.51391863822937
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 6,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.4218690395355225
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 7,
+      "success": 0.9799999594688416,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.3889782428741455
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 8,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.3523619174957275
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 9,
+      "success": 0.9599999785423279,
+      "fell": 0.03999999910593033,
+      "distance_m": 3.20760178565979
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7624752521514893
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7671759128570557
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.736149311065674
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 3,
+      "success": 0.9599999785423279,
+      "fell": 0.0,
+      "distance_m": 3.6036055088043213
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 4,
+      "success": 0.9399999976158142,
+      "fell": 0.05999999865889549,
+      "distance_m": 3.438455104827881
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 5,
+      "success": 0.9599999785423279,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.3703019618988037
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 6,
+      "success": 0.9399999976158142,
+      "fell": 0.0,
+      "distance_m": 3.1580238342285156
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 7,
+      "success": 0.699999988079071,
+      "fell": 0.019999999552965164,
+      "distance_m": 2.746783494949341
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 8,
+      "success": 0.4599999785423279,
+      "fell": 0.05999999865889549,
+      "distance_m": 2.26151442527771
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 9,
+      "success": 0.1599999964237213,
+      "fell": 0.11999999731779099,
+      "distance_m": 1.7222574949264526
+    },
+    {
+      "terrain": "obstacles",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7209582328796387
+    },
+    {
+      "terrain": "obstacles",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.697561264038086
+    },
+    {
+      "terrain": "obstacles",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7436583042144775
+    },
+    {
+      "terrain": "obstacles",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7034099102020264
+    },
+    {
+      "terrain": "obstacles",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.687190055847168
+    },
+    {
+      "terrain": "obstacles",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6639580726623535
+    },
+    {
+      "terrain": "obstacles",
+      "row": 6,
+      "success": 0.9799999594688416,
+      "fell": 0.0,
+      "distance_m": 3.524277925491333
+    },
+    {
+      "terrain": "obstacles",
+      "row": 7,
+      "success": 0.9599999785423279,
+      "fell": 0.0,
+      "distance_m": 3.5140256881713867
+    },
+    {
+      "terrain": "obstacles",
+      "row": 8,
+      "success": 0.9599999785423279,
+      "fell": 0.0,
+      "distance_m": 3.5222232341766357
+    },
+    {
+      "terrain": "obstacles",
+      "row": 9,
+      "success": 0.9599999785423279,
+      "fell": 0.0,
+      "distance_m": 3.5360796451568604
+    },
+    {
+      "terrain": "boxes",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7663414478302
+    },
+    {
+      "terrain": "boxes",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.709096670150757
+    },
+    {
+      "terrain": "boxes",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.765460729598999
+    },
+    {
+      "terrain": "boxes",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7067437171936035
+    },
+    {
+      "terrain": "boxes",
+      "row": 4,
+      "success": 0.9599999785423279,
+      "fell": 0.0,
+      "distance_m": 3.5708470344543457
+    },
+    {
+      "terrain": "boxes",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6500325202941895
+    },
+    {
+      "terrain": "boxes",
+      "row": 6,
+      "success": 0.9599999785423279,
+      "fell": 0.0,
+      "distance_m": 3.503509521484375
+    },
+    {
+      "terrain": "boxes",
+      "row": 7,
+      "success": 0.9599999785423279,
+      "fell": 0.0,
+      "distance_m": 3.475714683532715
+    },
+    {
+      "terrain": "boxes",
+      "row": 8,
+      "success": 0.9399999976158142,
+      "fell": 0.0,
+      "distance_m": 3.3942439556121826
+    },
+    {
+      "terrain": "boxes",
+      "row": 9,
+      "success": 0.9399999976158142,
+      "fell": 0.0,
+      "distance_m": 3.3467180728912354
+    }
+  ],
+  "blind": [
+    {
+      "terrain": "flat",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7122459411621094
+    },
+    {
+      "terrain": "flat",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7333004474639893
+    },
+    {
+      "terrain": "flat",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6904923915863037
+    },
+    {
+      "terrain": "flat",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.741642713546753
+    },
+    {
+      "terrain": "flat",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.716764450073242
+    },
+    {
+      "terrain": "flat",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.724959135055542
+    },
+    {
+      "terrain": "flat",
+      "row": 6,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7094109058380127
+    },
+    {
+      "terrain": "flat",
+      "row": 7,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.742176055908203
+    },
+    {
+      "terrain": "flat",
+      "row": 8,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.734233856201172
+    },
+    {
+      "terrain": "flat",
+      "row": 9,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7124345302581787
+    },
+    {
+      "terrain": "random_rough",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7436187267303467
+    },
+    {
+      "terrain": "random_rough",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6833598613739014
+    },
+    {
+      "terrain": "random_rough",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.712217330932617
+    },
+    {
+      "terrain": "random_rough",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.693878650665283
+    },
+    {
+      "terrain": "random_rough",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.718390464782715
+    },
+    {
+      "terrain": "random_rough",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.674074649810791
+    },
+    {
+      "terrain": "random_rough",
+      "row": 6,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7030739784240723
+    },
+    {
+      "terrain": "random_rough",
+      "row": 7,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.5895562171936035
+    },
+    {
+      "terrain": "random_rough",
+      "row": 8,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.600541830062866
+    },
+    {
+      "terrain": "random_rough",
+      "row": 9,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.545067310333252
+    },
+    {
+      "terrain": "slope_up",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.727330207824707
+    },
+    {
+      "terrain": "slope_up",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.8046417236328125
+    },
+    {
+      "terrain": "slope_up",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.875267267227173
+    },
+    {
+      "terrain": "slope_up",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.9320831298828125
+    },
+    {
+      "terrain": "slope_up",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.961735963821411
+    },
+    {
+      "terrain": "slope_up",
+      "row": 5,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 4.015246868133545
+    },
+    {
+      "terrain": "slope_up",
+      "row": 6,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.9730772972106934
+    },
+    {
+      "terrain": "slope_up",
+      "row": 7,
+      "success": 0.9799999594688416,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.9157121181488037
+    },
+    {
+      "terrain": "slope_up",
+      "row": 8,
+      "success": 0.85999995470047,
+      "fell": 0.14000000059604645,
+      "distance_m": 3.8945674896240234
+    },
+    {
+      "terrain": "slope_up",
+      "row": 9,
+      "success": 0.8199999928474426,
+      "fell": 0.17999999225139618,
+      "distance_m": 3.9882402420043945
+    },
+    {
+      "terrain": "slope_down",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6835014820098877
+    },
+    {
+      "terrain": "slope_down",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.5837550163269043
+    },
+    {
+      "terrain": "slope_down",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.4887120723724365
+    },
+    {
+      "terrain": "slope_down",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.3705198764801025
+    },
+    {
+      "terrain": "slope_down",
+      "row": 4,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.2166290283203125
+    },
+    {
+      "terrain": "slope_down",
+      "row": 5,
+      "success": 0.8399999737739563,
+      "fell": 0.0,
+      "distance_m": 2.9227333068847656
+    },
+    {
+      "terrain": "slope_down",
+      "row": 6,
+      "success": 0.7400000095367432,
+      "fell": 0.0,
+      "distance_m": 2.663827419281006
+    },
+    {
+      "terrain": "slope_down",
+      "row": 7,
+      "success": 0.3400000035762787,
+      "fell": 0.0,
+      "distance_m": 2.155381679534912
+    },
+    {
+      "terrain": "slope_down",
+      "row": 8,
+      "success": 0.14000000059604645,
+      "fell": 0.0,
+      "distance_m": 1.7806851863861084
+    },
+    {
+      "terrain": "slope_down",
+      "row": 9,
+      "success": 0.03999999910593033,
+      "fell": 0.019999999552965164,
+      "distance_m": 1.6029653549194336
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.8593087196350098
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.89070725440979
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.841622829437256
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 3,
+      "success": 0.9599999785423279,
+      "fell": 0.03999999910593033,
+      "distance_m": 3.8342716693878174
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 4,
+      "success": 0.9799999594688416,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.788893938064575
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 5,
+      "success": 0.9199999570846558,
+      "fell": 0.07999999821186066,
+      "distance_m": 3.774437189102173
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 6,
+      "success": 0.7599999904632568,
+      "fell": 0.23999999463558197,
+      "distance_m": 3.369920253753662
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 7,
+      "success": 0.7199999690055847,
+      "fell": 0.2800000011920929,
+      "distance_m": 3.4234495162963867
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 8,
+      "success": 0.5,
+      "fell": 0.5,
+      "distance_m": 2.9079113006591797
+    },
+    {
+      "terrain": "stairs_down",
+      "row": 9,
+      "success": 0.47999998927116394,
+      "fell": 0.5199999809265137,
+      "distance_m": 2.962871551513672
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.429053544998169
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 1,
+      "success": 0.9399999976158142,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.1446120738983154
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 2,
+      "success": 0.5799999833106995,
+      "fell": 0.019999999552965164,
+      "distance_m": 2.515176773071289
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 3,
+      "success": 0.17999999225139618,
+      "fell": 0.14000000059604645,
+      "distance_m": 1.7965893745422363
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 4,
+      "success": 0.019999999552965164,
+      "fell": 0.07999999821186066,
+      "distance_m": 1.4122958183288574
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 5,
+      "success": 0.0,
+      "fell": 0.17999999225139618,
+      "distance_m": 1.2587764263153076
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 6,
+      "success": 0.0,
+      "fell": 0.14000000059604645,
+      "distance_m": 1.2189826965332031
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 7,
+      "success": 0.0,
+      "fell": 0.25999999046325684,
+      "distance_m": 1.2423095703125
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 8,
+      "success": 0.0,
+      "fell": 0.35999998450279236,
+      "distance_m": 1.2401903867721558
+    },
+    {
+      "terrain": "stairs_up",
+      "row": 9,
+      "success": 0.0,
+      "fell": 0.4399999976158142,
+      "distance_m": 1.23550546169281
+    },
+    {
+      "terrain": "obstacles",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7256345748901367
+    },
+    {
+      "terrain": "obstacles",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7079875469207764
+    },
+    {
+      "terrain": "obstacles",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.706946849822998
+    },
+    {
+      "terrain": "obstacles",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6413023471832275
+    },
+    {
+      "terrain": "obstacles",
+      "row": 4,
+      "success": 0.9399999976158142,
+      "fell": 0.05999999865889549,
+      "distance_m": 3.600478172302246
+    },
+    {
+      "terrain": "obstacles",
+      "row": 5,
+      "success": 0.9599999785423279,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.5588014125823975
+    },
+    {
+      "terrain": "obstacles",
+      "row": 6,
+      "success": 0.9399999976158142,
+      "fell": 0.03999999910593033,
+      "distance_m": 3.3995161056518555
+    },
+    {
+      "terrain": "obstacles",
+      "row": 7,
+      "success": 0.8799999952316284,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.2800588607788086
+    },
+    {
+      "terrain": "obstacles",
+      "row": 8,
+      "success": 0.9199999570846558,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.3644800186157227
+    },
+    {
+      "terrain": "obstacles",
+      "row": 9,
+      "success": 0.8999999761581421,
+      "fell": 0.03999999910593033,
+      "distance_m": 3.2923433780670166
+    },
+    {
+      "terrain": "boxes",
+      "row": 0,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7522740364074707
+    },
+    {
+      "terrain": "boxes",
+      "row": 1,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7159197330474854
+    },
+    {
+      "terrain": "boxes",
+      "row": 2,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.7456796169281006
+    },
+    {
+      "terrain": "boxes",
+      "row": 3,
+      "success": 1.0,
+      "fell": 0.0,
+      "distance_m": 3.6079723834991455
+    },
+    {
+      "terrain": "boxes",
+      "row": 4,
+      "success": 0.9199999570846558,
+      "fell": 0.019999999552965164,
+      "distance_m": 3.460628032684326
+    },
+    {
+      "terrain": "boxes",
+      "row": 5,
+      "success": 0.9199999570846558,
+      "fell": 0.0,
+      "distance_m": 3.441237449645996
+    },
+    {
+      "terrain": "boxes",
+      "row": 6,
+      "success": 0.6800000071525574,
+      "fell": 0.05999999865889549,
+      "distance_m": 2.909550905227661
+    },
+    {
+      "terrain": "boxes",
+      "row": 7,
+      "success": 0.7199999690055847,
+      "fell": 0.07999999821186066,
+      "distance_m": 2.970555305480957
+    },
+    {
+      "terrain": "boxes",
+      "row": 8,
+      "success": 0.6599999666213989,
+      "fell": 0.03999999910593033,
+      "distance_m": 2.911591053009033
+    },
+    {
+      "terrain": "boxes",
+      "row": 9,
+      "success": 0.6200000047683716,
+      "fell": 0.03999999910593033,
+      "distance_m": 2.758197546005249
+    }
+  ]
+}
