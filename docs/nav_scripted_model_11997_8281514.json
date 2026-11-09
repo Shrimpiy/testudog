@@ -1,0 +1,101 @@
+{
+ "navigator": "scripted",
+ "walker": "/fs/nexus-scratch/sadaki/testudog_runs/testudog_dog_ready/2026-11-04_20-19-00/model_11997.pt",
+ "rows": [
+  0,
+  5,
+  9
+ ],
+ "robots_per_tile": 32,
+ "seconds": 30.0,
+ "by_terrain": {
+  "flat:0": {
+   "goals_per_min": 6.94,
+   "crashes_per_min": 0.12
+  },
+  "flat:5": {
+   "goals_per_min": 6.62,
+   "crashes_per_min": 0.25
+  },
+  "flat:9": {
+   "goals_per_min": 7.06,
+   "crashes_per_min": 0.25
+  },
+  "pillars:0": {
+   "goals_per_min": 5.12,
+   "crashes_per_min": 2.06
+  },
+  "pillars:5": {
+   "goals_per_min": 4.56,
+   "crashes_per_min": 1.5
+  },
+  "pillars:9": {
+   "goals_per_min": 5.69,
+   "crashes_per_min": 2.19
+  },
+  "mixed:0": {
+   "goals_per_min": 7.12,
+   "crashes_per_min": 0.25
+  },
+  "mixed:5": {
+   "goals_per_min": 3.94,
+   "crashes_per_min": 3.19
+  },
+  "mixed:9": {
+   "goals_per_min": 4.38,
+   "crashes_per_min": 4.06
+  },
+  "hills:0": {
+   "goals_per_min": 6.88,
+   "crashes_per_min": 0.06
+  },
+  "hills:5": {
+   "goals_per_min": 6.31,
+   "crashes_per_min": 0.44
+  },
+  "hills:9": {
+   "goals_per_min": 5.44,
+   "crashes_per_min": 0.88
+  },
+  "rough:0": {
+   "goals_per_min": 7.31,
+   "crashes_per_min": 0.0
+  },
+  "rough:5": {
+   "goals_per_min": 7.25,
+   "crashes_per_min": 0.0
+  },
+  "rough:9": {
+   "goals_per_min": 6.75,
+   "crashes_per_min": 0.12
+  },
+  "slope_up:0": {
+   "goals_per_min": 7.25,
+   "crashes_per_min": 0.0
+  },
+  "slope_up:5": {
+   "goals_per_min": 7.44,
+   "crashes_per_min": 0.0
+  },
+  "slope_up:9": {
+   "goals_per_min": 6.38,
+   "crashes_per_min": 0.0
+  },
+  "stairs_up:0": {
+   "goals_per_min": 7.56,
+   "crashes_per_min": 0.0
+  },
+  "stairs_up:5": {
+   "goals_per_min": 7.12,
+   "crashes_per_min": 0.0
+  },
+  "stairs_up:9": {
+   "goals_per_min": 6.06,
+   "crashes_per_min": 0.44
+  }
+ },
+ "all": {
+  "goals_per_min": 6.34,
+  "crashes_per_min": 0.75
+ }
+}
