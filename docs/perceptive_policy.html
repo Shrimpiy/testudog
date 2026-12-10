@@ -1,0 +1,582 @@
+<title>Testudog Perceptive Locomotion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single 72ch reading column; diagrams and tables break out to 1040px, each in its own scroller. */
+:root {
+  --bg: #f5f6f4;
+  --surface: #ffffff;
+  --fg: #1d2421;
+  --muted: #5b6662;
+  --line: #d5dad7;
+  --flow: #24609e;        /* data flow, sensors, signals */
+  --flow-soft: #e3edf7;
+  --terrain: #b4561c;     /* height map, terrain, exteroception */
+  --terrain-soft: #f6e7dc;
+  --priv: #6b4fa0;        /* privileged / sim-only */
+  --priv-soft: #ece6f5;
+  --ok: #2f7a4b;
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141917; --surface: #1c2220; --fg: #e3e8e5; --muted: #9aa6a1; --line: #323b38;
+    --flow: #7fb3ea; --flow-soft: #1d2b3a; --terrain: #e8935a; --terrain-soft: #3a2619;
+    --priv: #b59ae6; --priv-soft: #2a2238; --ok: #6cc590; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141917; --surface: #1c2220; --fg: #e3e8e5; --muted: #9aa6a1; --line: #323b38;
+  --flow: #7fb3ea; --flow-soft: #1d2b3a; --terrain: #e8935a; --terrain-soft: #3a2619;
+  --priv: #b59ae6; --priv-soft: #2a2238; --ok: #6cc590; color-scheme: dark;
+}
+
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+.page {
+  max-width: 1040px; margin: 0 auto;
+  padding-block: 48px 96px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 56px;
+}
+.prose { max-width: 72ch; display: grid; gap: 14px; min-width: 0; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 5vw, 2.9rem); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 1.65rem; font-weight: 600; }
+h3 { font-size: 1.15rem; font-weight: 600; }
+p, ul, ol { margin: 0; }
+ul, ol { padding-left: 1.2em; display: grid; gap: 6px; }
+code, .mono { font-family: var(--font-mono); font-size: 0.86em; }
+code { background: var(--surface); border: 1px solid var(--line); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.15rem; color: var(--fg); max-width: 64ch; }
+.muted { color: var(--muted); }
+section { display: grid; gap: 20px; min-width: 0; }
+
+.answer { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.answer div { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; display: grid; gap: 6px; align-content: start; }
+.answer b { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; }
+.answer .q { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+figure { margin: 0; display: grid; gap: 10px; min-width: 0; }
+figcaption { font-size: 0.88rem; color: var(--muted); max-width: 80ch; }
+.diagram { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px; }
+svg { display: block; font-family: var(--font-body); }
+svg .box { fill: var(--surface); stroke: var(--line); stroke-width: 1.2; }
+svg .flow { fill: var(--flow-soft); stroke: var(--flow); stroke-width: 1.3; }
+svg .terr { fill: var(--terrain-soft); stroke: var(--terrain); stroke-width: 1.3; }
+svg .priv { fill: var(--priv-soft); stroke: var(--priv); stroke-width: 1.3; stroke-dasharray: 5 3; }
+svg .opt { fill: none; stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 6 4; }
+svg .t { fill: var(--fg); font-size: 13px; font-weight: 600; }
+svg .s { fill: var(--muted); font-size: 11.5px; }
+svg .m { fill: var(--muted); font-size: 11px; font-family: var(--font-mono); }
+svg .lbl-flow { fill: var(--flow); font-size: 11px; font-family: var(--font-mono); }
+svg .lbl-terr { fill: var(--terrain); font-size: 11px; font-family: var(--font-mono); }
+svg .lbl-priv { fill: var(--priv); font-size: 11px; font-family: var(--font-mono); }
+svg .arrow { stroke: var(--fg); stroke-width: 1.4; fill: none; }
+svg .arrow-flow { stroke: var(--flow); stroke-width: 1.5; fill: none; }
+svg .arrow-terr { stroke: var(--terrain); stroke-width: 1.5; fill: none; }
+svg .arrow-priv { stroke: var(--priv); stroke-width: 1.4; fill: none; stroke-dasharray: 5 3; }
+svg .head { fill: var(--fg); }
+svg .head-flow { fill: var(--flow); }
+svg .head-terr { fill: var(--terrain); }
+svg .head-priv { fill: var(--priv); }
+svg .panel { fill: none; stroke: var(--line); stroke-width: 1; }
+svg .grid-line { stroke: var(--line); stroke-width: 0.6; }
+svg .body { fill: none; stroke: var(--fg); stroke-width: 1.6; }
+svg .foot { fill: var(--fg); }
+svg .lidar { fill: var(--flow); }
+svg .fov { fill: var(--flow); fill-opacity: 0.12; stroke: var(--flow); stroke-width: 1; stroke-dasharray: 4 3; }
+
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; background: var(--surface); }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 500; background: var(--bg); }
+td.num { font-variant-numeric: tabular-nums; font-family: var(--font-mono); white-space: nowrap; }
+.tbl { border: 1px solid var(--line); border-radius: 6px; overflow-x: auto; }
+.tbl table { min-width: 640px; }
+.tag { display: inline-block; font-family: var(--font-mono); font-size: 0.7rem; padding: 1px 7px; border-radius: 999px; border: 1px solid currentColor; letter-spacing: 0.03em; white-space: nowrap; }
+.tag.flow { color: var(--flow); } .tag.terr { color: var(--terrain); } .tag.priv { color: var(--priv); } .tag.ok { color: var(--ok); }
+
+.stages { display: grid; gap: 0; border-left: 2px solid var(--line); margin-left: 10px; }
+.stage { position: relative; padding: 4px 0 28px 28px; display: grid; gap: 10px; min-width: 0; }
+.stage::before { content: ""; position: absolute; left: -8px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid var(--terrain); }
+.stage.done::before { background: var(--ok); border-color: var(--ok); }
+.stage.opt::before { border-style: dashed; border-color: var(--muted); }
+.stage-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; }
+.stage-head .n { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+.kv { display: grid; grid-template-columns: 9.5em 1fr; gap: 6px 16px; font-size: 0.93rem; max-width: 80ch; }
+.kv dt { color: var(--muted); font-family: var(--font-mono); font-size: 0.78rem; padding-top: 2px; letter-spacing: 0.02em; }
+.kv dd { margin: 0; min-width: 0; }
+@media (max-width: 560px) { .kv { grid-template-columns: 1fr; gap: 2px; } .kv dd { margin-bottom: 8px; } }
+
+pre { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; overflow-x: auto; font-family: var(--font-mono); font-size: 0.82rem; line-height: 1.55; margin: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.82rem; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.legend .lf::before { background: var(--flow); } .legend .lt::before { background: var(--terrain); } .legend .lp::before { background: var(--priv); } .legend .lo::before { border: 1.5px dashed var(--muted); }
+a { color: var(--flow); }
+</style>
+
+<main class="page">
+
+<header class="prose">
+  <div class="eyebrow">Testudog · RL design note · Oct 2026</div>
+  <h1>Perceptive locomotion with the L1 lidar</h1>
+  <p class="lede">A plan to extend the current blind GaitLift policy so Testudog can walk over stairs, slopes and clutter using its belly-mounted Unitree L2. The policy reads a robot-centric height map, is trained teacher-then-student, and each stage has its own curriculum. Stage 1 is implemented as <code>Testudog-Velocity-Rough-Primitive-Teacher</code>.</p>
+</header>
+
+<section>
+  <div class="prose">
+    <h2>L2, not L1</h2>
+    <p>The repo's lidar code (<code>isaac/l1_scan.py</code>, <code>isaac/l1_lidar.py</code>, <code>lidar_assembly.json</code>) models the L1. The robot carries an L2. The housing, mass and blind zone are the same, so the mount and collision geometry stay valid. The scan is different:</p>
+  </div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Spec</th><th>L1</th><th>L2</th><th>Effect on this design</th></tr></thead>
+      <tbody>
+        <tr><td>Effective points</td><td class="num">21,600 /s</td><td class="num">64,000 /s</td><td>About 6,400 points per 0.1 s instead of 2,160. The map fills faster, so the student's missing-cell noise drops from 0–30 % to 0–20 %.</td></tr>
+        <tr><td>Mirror / azimuth scan</td><td class="num">180 / 11 Hz</td><td class="num">216 / 5.55 Hz</td><td>A different non-repetitive pattern. <code>l1_scan.py</code> cannot be reused for the L2 as written (it assumes integer rates). Matters for Stage 4 only.</td></tr>
+        <tr><td>Vertical FOV</td><td class="num">90°</td><td class="num">90°, 96° in negative-angle mode</td><td>With the 10° forward tilt, negative-angle mode sees up to about 16° above horizontal ahead, instead of 10°. Turn it on.</td></tr>
+        <tr><td>Distance resolution</td><td class="num">8 mm</td><td class="num">4.5 mm</td><td>None; accuracy is ≤ 2 cm on both, which sets the 2 cm cell noise.</td></tr>
+        <tr><td>Interface</td><td>TTL UART</td><td>Ethernet UDP + UART</td><td>Lower transport latency. The map latency range stays 100–300 ms until it is measured.</td></tr>
+        <tr><td>Power</td><td class="num">6 W</td><td class="num">10 W, 13 W peak</td><td>Budget it on the battery.</td></tr>
+        <tr><td>Size, mass, blind zone</td><td colspan="2" class="num">75 × 75 × 65 mm · 230 g · 0.05 m on both</td><td>No change to the MJCF or USD.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted" style="max-width:72ch">Specs from Unitree's L2 product page. Unitree does not publish the L2 point-cloud frame rate or IMU rate there. Check both, and the point-cloud axes, in unilidar_sdk2 before Stage 4.</p>
+</section>
+
+<section>
+  <div class="answer">
+    <div><span class="q">Input to the policy</span><b>Height map, not cost map, not raw points</b><span class="muted">29 × 17 grid at 5 cm around the base, built from L2 points plus odometry. Added on top of the existing 56-dim proprio vector.</span></div>
+    <div><span class="q">Output</span><b>12 joint-position offsets, unchanged</b><span class="muted">Same action contract as today: offsets from HOME_JOINT_QPOS, per-joint scale 0.25 / 0.35 / 0.5 rad, 50 Hz into the 200 Hz MIT stream.</span></div>
+    <div><span class="q">Where cost maps go</span><b>One layer up, in navigation</b><span class="muted">A planner turns the same elevation map into a traversability cost map and outputs the twist command. Locomotion never sees it.</span></div>
+    <div><span class="q">Curriculum</span><b>Yes, at every stage</b><span class="muted">Terrain difficulty levels, the existing command ramp, reward ramps, and a sensor-noise ramp for the student.</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Why a height map</h2>
+    <p>The question was whether to feed the policy raw lidar, a height map or a cost map. The height map wins on all three things that matter here: it can be simulated cheaply for 4,096 envs, the real robot can produce it, and it carries the geometry the legs actually need (step edges and heights).</p>
+  </div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Option</th><th>Training cost in sim</th><th>Sim-to-real gap</th><th>Verdict</th></tr></thead>
+      <tbody>
+        <tr><td><b>Raw L2 point cloud</b><br><span class="muted">~6,400 pts per 0.1 s</span></td><td>RTX lidar (as in <code>isaac/l1_lidar.py</code>) is a rendered sensor and will not run at 4,096 envs.</td><td>Large. Non-repetitive sparse pattern, leg self-occlusion, reflectivity dropouts. The policy would have to learn mapping as well as walking.</td><td><span class="tag">rejected</span></td></tr>
+        <tr><td><b>Height map</b><br><span class="muted">2.5D grid, robot-centric</span></td><td>Warp ray-caster against the terrain mesh, one ray per cell. Effectively free.</td><td>Moderate, and well understood. Covered by a noise model trained into the student (Stage 2).</td><td><span class="tag ok">chosen</span></td></tr>
+        <tr><td><b>Cost map</b><br><span class="muted">traversability score per cell</span></td><td>Cheap, but needs a hand-made cost function.</td><td>Low, but it throws away the step height and edge position that foot placement depends on.</td><td><span class="tag flow">use for navigation</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>System on the robot</h2>
+    <p>The L2 never talks to the policy directly. Points go through odometry and an elevation mapper; the policy samples a fixed grid from that map every control step. In simulation, boxes 1 to 3 are replaced by a ray-caster and a noise model.</p>
+  </div>
+  <figure>
+    <div class="diagram scroll">
+      <svg viewBox="0 0 980 380" width="980" height="380" role="img" aria-label="Deployment pipeline: L1 lidar to odometry to elevation map to height scan to locomotion policy to motors, with an optional navigation layer issuing velocity commands">
+        <defs>
+          <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="head"/></marker>
+          <marker id="ahf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="head-flow"/></marker>
+          <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="head-terr"/></marker>
+        </defs>
+
+        <!-- Navigation layer (optional) -->
+        <rect x="390" y="18" width="575" height="70" rx="6" class="opt"/>
+        <text x="408" y="42" class="t">Navigation layer · optional, Stage 5</text>
+        <text x="408" y="62" class="s">Elevation map → traversability cost map + goal → planner (Nav2 or a learned nav policy)</text>
+        <text x="408" y="78" class="m">5 Hz · or a joystick in its place</text>
+
+        <!-- Main chain -->
+        <rect x="14" y="150" width="150" height="86" rx="6" class="flow"/>
+        <text x="28" y="174" class="t">1 · Unitree L2</text>
+        <text x="28" y="194" class="s">64,000 pts / s</text>
+        <text x="28" y="210" class="s">Ethernet UDP</text>
+        <text x="28" y="226" class="s">+ built-in IMU</text>
+
+        <rect x="200" y="150" width="155" height="86" rx="6" class="flow"/>
+        <text x="214" y="174" class="t">2 · Lidar-inertial odom</text>
+        <text x="214" y="194" class="s">Point-LIO (L2 config)</text>
+        <text x="214" y="210" class="s">or FAST-LIO2</text>
+        <text x="214" y="226" class="m">pose · 100+ Hz</text>
+
+        <rect x="390" y="150" width="160" height="86" rx="6" class="terr"/>
+        <text x="404" y="174" class="t">3 · Elevation map</text>
+        <text x="404" y="194" class="s">2.5D grid, 5 cm cells</text>
+        <text x="404" y="210" class="s">elevation_mapping_cupy</text>
+        <text x="404" y="226" class="m">self-hits filtered</text>
+
+        <rect x="585" y="150" width="150" height="86" rx="6" class="terr"/>
+        <text x="599" y="174" class="t">4 · Height scan</text>
+        <text x="599" y="194" class="s">29 × 17 = 493 cells</text>
+        <text x="599" y="210" class="s">yaw-aligned to base</text>
+        <text x="599" y="226" class="m">sampled at 50 Hz</text>
+
+        <rect x="770" y="150" width="195" height="86" rx="6" class="box" style="stroke: var(--fg); stroke-width: 1.8"/>
+        <text x="786" y="174" class="t">5 · Locomotion policy</text>
+        <text x="786" y="194" class="s">student network (below)</text>
+        <text x="786" y="210" class="s">GRU memory, 50 Hz</text>
+        <text x="786" y="226" class="m">→ 12 joint offsets</text>
+
+        <!-- Proprio and motors -->
+        <rect x="585" y="290" width="150" height="70" rx="6" class="box"/>
+        <text x="599" y="314" class="t">Proprioception</text>
+        <text x="599" y="332" class="s">IMU + encoders</text>
+        <text x="599" y="348" class="m">56-dim contract</text>
+
+        <rect x="770" y="290" width="195" height="70" rx="6" class="box"/>
+        <text x="786" y="314" class="t">Motors</text>
+        <text x="786" y="332" class="s">200 Hz MIT stream → AK60-6</text>
+        <text x="786" y="348" class="m">command_stream.py</text>
+
+        <!-- Arrows -->
+        <path d="M164 193 H196" class="arrow-flow" marker-end="url(#ahf)"/>
+        <text x="166" y="185" class="lbl-flow">xyz</text>
+        <path d="M355 193 H386" class="arrow-flow" marker-end="url(#ahf)"/>
+        <text x="357" y="185" class="lbl-flow">pts</text>
+        <path d="M550 193 H581" class="arrow-terr" marker-end="url(#aht)"/>
+        <path d="M735 193 H766" class="arrow-terr" marker-end="url(#aht)"/>
+        <path d="M735 325 H750 V215 H766" class="arrow" marker-end="url(#ah)"/>
+        <path d="M867 236 V286" class="arrow" marker-end="url(#ah)"/>
+        <text x="874" y="266" class="m">q targets</text>
+        <path d="M470 150 V92" class="arrow-terr" marker-end="url(#aht)"/>
+        <text x="478" y="124" class="lbl-terr">map</text>
+        <path d="M867 88 V146" class="arrow" marker-end="url(#ah)"/>
+        <text x="874" y="122" class="m">vx, vy, ωz</text>
+        <path d="M277 236 V262 H470 V240" class="arrow-flow" marker-end="url(#ahf)"/>
+        <text x="300" y="256" class="lbl-flow">pose → registers each scan in the map</text>
+      </svg>
+    </div>
+    <figcaption>Blue boxes are sensing, orange boxes are terrain representation. In training, boxes 1–3 are a ray-caster plus the noise model from Stage 2. The navigation layer is optional; a joystick drives the same twist input.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Height map spec</h2>
+    <p>The grid is fixed to the base in x/y and yaw, but stays level in roll and pitch (Isaac Lab <code>ray_alignment="yaw"</code>). Each cell stores <span class="mono">base_z − terrain_z − 0.35</span>, clipped to ±1 m, so flat ground at the tall home height reads about zero.</p>
+    <ul>
+      <li><b>Extent x −0.5 to +0.9 m, y ±0.4 m.</b> The front feet sit near +0.27 m. At 1.0 m/s and a 0.45 s gait period a stride is about 0.45 m, so +0.9 m gives the front feet two strides of lookahead.</li>
+      <li><b>5 cm cells.</b> The foot sphere has a 3 cm radius; 10 cm cells (legged_gym's default for ANYmal) would blur stair edges at Testudog's scale.</li>
+      <li><b>The L2 sees down, not ahead.</b> It sits at x = +0.315 m, about 0.29 m above the ground, dome pointing down and tilted 10° forward. Its field of view covers the ground under and around the front of the robot and reaches about 10° above horizontal in front, or 16° in negative-angle mode. That is ideal for terrain and weak for tall obstacles, which the navigation layer must treat as unknown.</li>
+      <li><b>The rear of the map is memory.</b> Cells behind the hind legs are mostly occluded by the body and legs, so they are filled from earlier scans via odometry. The noise model ages them accordingly.</li>
+    </ul>
+  </div>
+  <figure>
+    <div class="diagram scroll">
+      <svg id="grid" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="Top-down view of the 29 by 17 height scan grid around Testudog with a staircase ahead">
+        <g id="cells"></g>
+        <g id="overlay"></g>
+      </svg>
+    </div>
+    <div class="legend">
+      <span class="lt">cell colour: terrain height (example: two 8 cm steps ahead)</span>
+      <span class="lf">L2 position and approximate ground footprint</span>
+    </div>
+    <figcaption>Top-down, base frame (x forward, y left), 1 cell = 5 cm. Body outline and foot positions are approximate, from the shoulder offsets in <code>robot_primitive.xml</code>.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Network architecture</h2>
+    <p>Two networks with the same output. The <b>teacher</b> gets perfect height scans and simulator-only state and is trained with PPO. The <b>student</b> gets only what the real robot has (noisy, delayed map plus proprio) and learns to imitate the teacher. Only the student is deployed.</p>
+  </div>
+  <figure>
+    <div class="diagram scroll">
+      <svg viewBox="0 0 980 560" width="980" height="560" role="img" aria-label="Teacher and student network diagrams">
+        <defs>
+          <marker id="bh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="head"/></marker>
+          <marker id="bht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="head-terr"/></marker>
+          <marker id="bhp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="head-priv"/></marker>
+        </defs>
+        <rect x="6" y="6" width="468" height="548" rx="6" class="panel"/>
+        <rect x="506" y="6" width="468" height="548" rx="6" class="panel"/>
+        <text x="24" y="36" class="t" style="font-size:15px">Teacher · Stage 1 · PPO</text>
+        <text x="524" y="36" class="t" style="font-size:15px">Student · Stage 2–3 · distillation, deployed</text>
+
+        <!-- TEACHER -->
+        <rect x="24" y="60" width="132" height="58" rx="5" class="box"/>
+        <text x="36" y="83" class="t">Proprio · 56</text>
+        <text x="36" y="102" class="s">policy_contract.py</text>
+        <rect x="170" y="60" width="140" height="58" rx="5" class="terr"/>
+        <text x="182" y="83" class="t">Height scan · 493</text>
+        <text x="182" y="102" class="s">exact ray-cast</text>
+        <rect x="324" y="60" width="132" height="58" rx="5" class="priv"/>
+        <text x="336" y="83" class="t">Privileged · 26</text>
+        <text x="336" y="102" class="s">sim-only state</text>
+
+        <text x="36" y="172" class="s">Stage 1 feeds all three groups straight into one MLP,</text>
+        <text x="36" y="190" class="s">as legged_gym's rough-terrain teacher does. Separate</text>
+        <text x="36" y="208" class="s">encoders are an option only if training stalls.</text>
+
+        <path d="M90 118 V140 M90 222 V246" class="arrow" marker-end="url(#bh)"/>
+        <path d="M240 118 V140 M240 222 V246" class="arrow-terr" marker-end="url(#bht)"/>
+        <path d="M390 118 V140 M390 222 V246" class="arrow-priv" marker-end="url(#bhp)"/>
+
+        <rect x="24" y="250" width="432" height="34" rx="5" class="box"/>
+        <text x="36" y="272" class="m">concat [ o · h · p ] = 56 + 493 + 26 = 575</text>
+
+        <path d="M240 284 V310" class="arrow" marker-end="url(#bh)"/>
+        <rect x="24" y="314" width="432" height="58" rx="5" class="box" style="stroke: var(--fg)"/>
+        <text x="36" y="338" class="t">Actor MLP 512 · 256 · 128, ELU</text>
+        <text x="36" y="358" class="s">same trunk as TestudogFlatPPORunnerCfg</text>
+
+        <path d="M240 372 V398" class="arrow" marker-end="url(#bh)"/>
+        <rect x="24" y="402" width="432" height="48" rx="5" class="box"/>
+        <text x="36" y="423" class="t">a_t · 12 joint offsets  (μ, scalar σ)</text>
+        <text x="36" y="440" class="s">scale hip 0.25 · thigh 0.35 · knee 0.5 rad</text>
+
+        <text x="24" y="482" class="s">Critic: the flat critic group (80) + height scan + privileged.</text>
+        <text x="24" y="500" class="s">The clean scan h and privileged state p are what the</text>
+        <text x="24" y="518" class="s">student's decoder is trained to recover.</text>
+
+        <!-- STUDENT -->
+        <rect x="524" y="60" width="132" height="58" rx="5" class="box"/>
+        <text x="536" y="83" class="t">Proprio · 56</text>
+        <text x="536" y="102" class="s">noisy, as on robot</text>
+        <rect x="670" y="60" width="140" height="58" rx="5" class="terr"/>
+        <text x="682" y="83" class="t">Height map · 493</text>
+        <text x="682" y="102" class="s">noisy, 100–300 ms old</text>
+        <rect x="824" y="60" width="132" height="58" rx="5" class="opt"/>
+        <text x="836" y="83" class="t" style="fill: var(--muted)">no privileged</text>
+        <text x="836" y="102" class="s">inferred from history</text>
+
+        <rect x="670" y="150" width="140" height="66" rx="5" class="terr"/>
+        <text x="682" y="172" class="t">Height encoder</text>
+        <text x="682" y="190" class="m">same shape as teacher</text>
+        <text x="682" y="206" class="m">→ z̃_h · 64</text>
+
+        <path d="M590 118 V246" class="arrow" marker-end="url(#bh)"/>
+        <path d="M740 118 V146" class="arrow-terr" marker-end="url(#bht)"/>
+        <path d="M740 216 V246" class="arrow-terr" marker-end="url(#bht)"/>
+
+        <rect x="524" y="250" width="432" height="58" rx="5" class="box" style="stroke: var(--fg)"/>
+        <text x="536" y="273" class="t">Belief encoder · GRU 256, 1 layer</text>
+        <text x="536" y="293" class="m">input [o · z̃_h] = 120 · gate α = σ(W·h) on z̃_h</text>
+
+        <path d="M740 308 V334" class="arrow" marker-end="url(#bh)"/>
+        <rect x="524" y="338" width="432" height="34" rx="5" class="box"/>
+        <text x="536" y="360" class="m">b = α ⊙ z̃_h + g(h) · concat [o · b] → actor</text>
+
+        <path d="M740 372 V398" class="arrow" marker-end="url(#bh)"/>
+        <rect x="524" y="402" width="290" height="48" rx="5" class="box" style="stroke: var(--fg)"/>
+        <text x="536" y="423" class="t">Actor MLP 512·256·128 → a_s · 12</text>
+        <text x="536" y="440" class="s">same output contract as the teacher</text>
+
+        <rect x="830" y="402" width="126" height="48" rx="5" class="priv"/>
+        <text x="840" y="423" class="t" style="font-size:12px">Decoder</text>
+        <text x="840" y="440" class="s">training only</text>
+        <path d="M860 308 V398" class="arrow-priv" marker-end="url(#bhp)"/>
+
+        <text x="524" y="482" class="lbl-priv">L = ‖a_s − a_t‖²</text>
+        <text x="524" y="500" class="lbl-priv">  + 0.5 · ‖dec_h − h‖²  + 0.5 · ‖dec_p − p‖²</text>
+        <text x="524" y="526" class="s">The gate learns to trust the map when it is good and fall</text>
+        <text x="524" y="544" class="s">back on proprio history when cells are missing or wrong.</text>
+      </svg>
+    </div>
+    <figcaption>Dashed purple marks simulator-only signals. The gated belief encoder follows Miki et al., <i>Learning robust perceptive locomotion for quadrupedal robots in the wild</i> (Science Robotics, 2022), scaled down for Testudog.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Inputs and outputs</h2>
+  </div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Signal</th><th>Dim</th><th>Teacher</th><th>Student</th><th>Critic</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>base_ang_vel, projected_gravity, command</td><td class="num">9</td><td>✓</td><td>✓ noisy</td><td>✓</td><td>Existing contract.</td></tr>
+        <tr><td>joint_pos, joint_vel, last_action</td><td class="num">36</td><td>✓</td><td>✓ noisy</td><td>✓</td><td>Existing contract.</td></tr>
+        <tr><td>base_lin_vel</td><td class="num">3</td><td>✓ true</td><td>✓ estimated</td><td>✓</td><td>On the robot, from Point-LIO odometry, which is better than IMU integration. The student's noise matches its error.</td></tr>
+        <tr><td>gait_phase</td><td class="num">8</td><td>✓</td><td>✓</td><td>✓</td><td>Keep the trot clock in Stage 1; consider dropping it in Stage 3 so the policy can break the rhythm on stairs.</td></tr>
+        <tr><td><b>height_scan</b></td><td class="num">493</td><td><span class="tag terr">exact</span></td><td><span class="tag terr">noisy</span></td><td>✓ exact</td><td>29 × 17, clip ±1 m. New term.</td></tr>
+        <tr><td>foot contact, contact forces, foot clearance</td><td class="num">20</td><td><span class="tag priv">priv</span></td><td>–</td><td>✓</td><td>4 + 12 + 4. Clearance is foot height above the terrain under it.</td></tr>
+        <tr><td>base COM, motor scales (kp, torque limit, resistance)</td><td class="num">6</td><td><span class="tag priv">priv</span></td><td>–</td><td>✓</td><td>3 + 3, read back from the existing randomization. Friction is not included: reading PhysX materials back is version-specific.</td></tr>
+        <tr><td>foot_height, foot_air_time</td><td class="num">8</td><td>–</td><td>–</td><td>✓</td><td>Already in the critic.</td></tr>
+        <tr style="background: var(--bg)"><td><b>Action</b>: joint position offsets</td><td class="num">12</td><td colspan="3">all policies</td><td><span class="mono">q* = HOME + a · scale</span>, then MIT PD (kp 60, kd 0.5). Unchanged.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Training stages</h2>
+    <p>Each stage starts from the previous one's weights, and each has its own curriculum. Iteration counts assume 4,096 envs and 24 steps per iteration, as in <code>agents.py</code>.</p>
+  </div>
+
+  <div class="stages">
+    <div class="stage done">
+      <div class="stage-head"><span class="n">Stage 0</span><h3>Blind flat gait</h3><span class="tag ok">exists</span></div>
+      <dl class="kv">
+        <dt>What</dt><dd>The current GaitLift v2 policy on flat ground. It already learned the trot, foot lift and the command curriculum.</dd>
+        <dt>Use it for</dt><dd>The reward set and gait shaping that Stage 1 inherits. Stage 1 trains from scratch. A warm start (copy the actor, zero the new input columns) is possible but not implemented, because the RSL-RL checkpoint layout would have to be patched by hand.</dd>
+      </dl>
+    </div>
+
+    <div class="stage">
+      <div class="stage-head"><span class="n">Stage 1</span><h3>Privileged teacher on rough terrain</h3><span class="tag">PPO · 12k iters</span><span class="tag ok">implemented</span></div>
+      <dl class="kv">
+        <dt>Task</dt><dd>Isaac Lab: <code>Testudog-Velocity-Rough-Primitive-Teacher</code>, in <code>lab/env_cfg_rough.py</code>, built on GaitLift v2 (not run yet). mjlab: <code>Testudog-Velocity-Rough-Teacher</code>, in <code>rl/mjlab/env_cfg_rough.py</code>, built on the plain flat mjlab task; smoke-tested on CPU (3 PPO iterations, 8 robots, mjlab 1.5.3). mjlab has no gap terrain, so a random box grid replaces it there.</dd>
+        <dt>Inputs</dt><dd>Proprio 56 + exact height scan 493 + privileged 26.</dd>
+        <dt>Terrain curriculum</dt><dd>Isaac Lab terrain generator, 10 difficulty rows × 20 columns, 5 × 5 m tiles. An env moves up a row when it walks more than 2.5 m in an episode and down when it covers less than half its commanded distance. Start everyone in rows 0–2.</dd>
+        <dt>Other curricula</dt><dd>Keep <code>COMMAND_STAGES</code> and the <code>foot_scuff</code> ramp as they are.</dd>
+        <dt>Reward changes</dt><dd>Every foot-height reward now measures height above the terrain under the foot; the flat versions used world z, which is wrong on a step. Added: stumble penalty (horizontal shin force more than 2× vertical), thigh and shoulder contact penalty, and base height above the terrain under the hips. <code>raibert_placement</code> is at full weight up to row 3 and zero from row 5, because on stairs the foothold should come from the map, not a flat-ground heuristic.</dd>
+        <dt>Terminations</dt><dd>Base contact with the ground, which includes the L2 housing (it is folded into the base link). Keep the 70° tilt limit.</dd>
+        <dt>Done when</dt><dd>Mean terrain level ≥ 7 and over 80 % success on 10 cm stairs, up and down.</dd>
+      </dl>
+    </div>
+
+    <div class="stage">
+      <div class="stage-head"><span class="n">Stage 2</span><h3>Student distillation</h3><span class="tag">DAgger · ~3–5k iters</span></div>
+      <dl class="kv">
+        <dt>Method</dt><dd>The student drives the robot; the frozen teacher labels every state with its action. Loss is action MSE plus the two reconstruction terms in the diagram. RSL-RL ships a distillation runner for this; Isaac Lab exposes it as <code>RslRlDistillationRunnerCfg</code> (check the installed version).</dd>
+        <dt>Noise curriculum</dt><dd>Map corruption ramps from zero to full strength over the first 1,500 iterations, then stays at full. Corruptions, drawn per episode or per step:
+          <ul>
+            <li>per-cell Gaussian, σ = 2 cm (the L1's ±2 cm range accuracy)</li>
+            <li>whole-map z offset, ±5 cm, drifting slowly (odometry drift)</li>
+            <li>x/y/yaw misregistration, ±3 cm and ±3°</li>
+            <li>missing cells, 0–20 %, in patches behind steps and under the body</li>
+            <li>outlier spikes on 1 % of cells</li>
+            <li>map latency 100–300 ms (10 Hz frames plus mapping time)</li>
+          </ul>
+        </dd>
+        <dt>Done when</dt><dd>Student reward is at least 90 % of the teacher's at full noise, on every terrain type.</dd>
+      </dl>
+    </div>
+
+    <div class="stage">
+      <div class="stage-head"><span class="n">Stage 3</span><h3>Student fine-tune</h3><span class="tag">PPO · ~2k iters · if needed</span></div>
+      <dl class="kv">
+        <dt>Method</dt><dd>PPO on the student with the privileged critic. Only needed if Stage 2 leaves a gap, typically on stairs down, where the map is worst.</dd>
+        <dt>Curriculum</dt><dd>Full noise, terrain sampled across all rows. Optionally remove <code>gait_phase</code> here.</dd>
+      </dl>
+    </div>
+
+    <div class="stage">
+      <div class="stage-head"><span class="n">Stage 4</span><h3>Sim-to-real calibration</h3><span class="tag">no training</span></div>
+      <dl class="kv">
+        <dt>Method</dt><dd>Run the real L2 → Point-LIO → elevation mapping pipeline on the robot over known geometry (a measured step, a ramp), log the height maps, and compare noise, dropout and drift against the Stage 2 model. To check occlusion from the belly mount in sim, add an L2 scan pattern next to <code>isaac/l1_scan.py</code> (216 Hz mirror, 5.55 Hz azimuth, 64,000 effective points/s) and run it in 16 envs. Retune the noise model, then repeat Stage 2 if it was off.</dd>
+      </dl>
+    </div>
+
+    <div class="stage opt">
+      <div class="stage-head"><span class="n">Stage 5</span><h3>Navigation layer</h3><span class="tag">optional</span></div>
+      <dl class="kv">
+        <dt>Method</dt><dd>Freeze the locomotion policy. Start with a classical planner (Nav2) on a traversability cost map computed from the elevation map, issuing the twist command at 5 Hz. A learned nav policy (cost map + goal → twist) is worth trying only after that works.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Terrain mix for Stage 1</h2>
+    <p>Ranges are sized for Testudog: 0.35 m base height and 8 cm of foot lift. Difficulty interpolates linearly from the easy end at row 0 to the hard end at row 9. Every tile has a 2 m flat platform at its centre, so the reset pose (±0.5 m) always starts the robot on flat ground.</p>
+  </div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Sub-terrain</th><th>Share</th><th>Row 0</th><th>Row 9</th><th>Isaac Lab config</th></tr></thead>
+      <tbody>
+        <tr><td>Flat</td><td class="num">10 %</td><td class="num">–</td><td class="num">–</td><td><code>MeshPlaneTerrainCfg</code></td></tr>
+        <tr><td>Random rough</td><td class="num">15 %</td><td class="num">0–4 cm</td><td class="num">0–4 cm</td><td><code>HfRandomUniformTerrainCfg</code> (not scaled by row)</td></tr>
+        <tr><td>Slope up / down</td><td class="num">10 / 10 %</td><td class="num">0°</td><td class="num">25°</td><td><code>HfPyramidSlopedTerrainCfg</code>, inverted</td></tr>
+        <tr><td>Stairs up / down</td><td class="num">15 / 15 %</td><td class="num">3 cm</td><td class="num">14 cm</td><td><code>MeshPyramidStairsTerrainCfg</code>, step depth 0.28 m</td></tr>
+        <tr><td>Discrete obstacles</td><td class="num">15 %</td><td class="num">±2 cm</td><td class="num">±10 cm</td><td><code>HfDiscreteObstaclesTerrainCfg</code>, 40 blocks of 0.2–0.6 m</td></tr>
+        <tr><td>Gaps</td><td class="num">10 %</td><td class="num">2 cm</td><td class="num">12 cm</td><td><code>MeshGapTerrainCfg</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>What changed in this repo (Stage 1)</h2>
+    <ul>
+      <li><code>rl/policy_contract.py</code>: the height-scan spec (extent, 5 cm resolution, 0.35 m offset, ±1 m clip) and <code>height_scan_shape()</code> = 29 × 17. The observation is flattened with x running fastest.</li>
+      <li><code>lab/env_cfg_rough.py</code> (new): terrain generator, ray-cast height scanner, contact sensor on every link, the <code>height_scan</code> and <code>privileged</code> observation groups, the reward and termination changes above, and the terrain curriculum. A startup check fails if the ray grid is not exactly 29 × 17: Isaac Lab builds it with <code>arange</code>, and in float32 a 1.4 m extent gives 28 cells, so the extent carries a 0.1 mm pad.</li>
+      <li><code>lab/mdp.py</code>: terrain height under any point from the scan hits (the highest hit within 5.5 cm, so a foot on a step edge reads the step). The foot-height rewards take an optional <code>scan_cfg</code>; without it they behave exactly as before, so the flat tasks are unchanged. New: <code>height_scan</code>, <code>base_com</code>, <code>motor_strength</code>, <code>feet_stumble</code>, <code>base_height_terrain_l2</code>, <code>terrain_levels</code>, and a terrain-level fade on <code>raibert_placement</code>.</li>
+      <li><code>lab/agents.py</code>: <code>TestudogRoughTeacherPPORunnerCfg</code>, with the actor reading <code>policy</code>, <code>height_scan</code> and <code>privileged</code> in that order.</li>
+      <li><code>lab/__init__.py</code>: registers <code>Testudog-Velocity-Rough-Primitive-Teacher</code>.</li>
+    </ul>
+  </div>
+  <pre><span class="muted"># train the Stage 1 teacher (from the Isaac Lab checkout, as for the flat tasks)</span>
+./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py \
+    --task Testudog-Velocity-Rough-Primitive-Teacher --headless</pre>
+  <p class="muted" style="max-width:72ch">The height scan is measured from the base origin, not the ray-caster frame, so the 20 m ray start height never enters the observation. The mjlab path in <code>rl/mjlab</code> stays as the flat-ground baseline.</p>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Open questions</h2>
+    <ul>
+      <li>Onboard compute: elevation_mapping_cupy needs a CUDA GPU (a Jetson Orin class board). On CPU only, use a smaller CPU elevation mapper and expect more latency, which Stage 2 must then cover.</li>
+      <li>Leg self-hits: the mapper needs a body and leg box filter driven by the joint encoders, or the swing legs will show up as obstacles.</li>
+      <li>Crouch home pose: a policy only runs at the home it was trained at, so pick tall or crouch before Stage 1. The 0.35 m scan offset assumes tall.</li>
+      <li>L2 point-cloud axes and frame rate: <code>lidar_assembly.json</code> and <code>isaac/l1_lidar.py</code> cite the L1 SDK frame. Confirm the L2 uses the same frame in unilidar_sdk2, or the map will be rotated.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function () {
+  const svg = document.getElementById('grid');
+  const cellsG = document.getElementById('cells');
+  const ov = document.getElementById('overlay');
+  const NS = 'http://www.w3.org/2000/svg';
+  const RES = 0.05, NX = 29, NY = 17, X0 = -0.5, Y0 = -0.4;
+  const PX = 18;            // px per cell
+  const OX = 40, OY = 30;   // drawing origin (top-left of grid)
+  // x forward drawn to the right; y left drawn upward
+  const sx = x => OX + (x - X0) / RES * PX;
+  const sy = y => OY + (NY * PX) - (y - Y0) / RES * PX;
+  const terrain = x => (x > 0.45 ? 0.08 : 0) + (x > 0.72 ? 0.08 : 0);
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+
+  for (let i = 0; i < NX; i++) {
+    for (let j = 0; j < NY; j++) {
+      const x = X0 + i * RES, y = Y0 + j * RES;
+      const h = terrain(x) / 0.16;
+      const r = el('rect', { x: sx(x) - PX / 2, y: sy(y) - PX / 2, width: PX - 1, height: PX - 1, rx: 2 }, cellsG);
+      r.style.fill = 'color-mix(in srgb, var(--terrain) ' + Math.round(12 + h * 70) + '%, var(--surface))';
+    }
+  }
+  // axes labels
+  [-0.5, 0, 0.5, 0.9].forEach(x => {
+    el('line', { x1: sx(x), y1: sy(Y0) + PX / 2 + 2, x2: sx(x), y2: sy(Y0) + PX / 2 + 8, class: 'grid-line' }, ov).style.stroke = 'var(--muted)';
+    el('text', { x: sx(x), y: sy(Y0) + PX / 2 + 22, class: 'm', 'text-anchor': 'middle' }, ov).textContent = (x > 0 ? '+' : '') + x.toFixed(1) + ' m';
+  });
+  [-0.4, 0, 0.4].forEach(y => {
+    el('text', { x: OX - 14, y: sy(y) + 4, class: 'm', 'text-anchor': 'end' }, ov).textContent = (y > 0 ? '+' : '') + y.toFixed(1);
+  });
+  el('text', { x: sx(0.9) + 18, y: sy(Y0) + PX / 2 + 22, class: 'm' }, ov).textContent = 'x';
+  el('text', { x: OX - 14, y: OY - 10, class: 'm', 'text-anchor': 'end' }, ov).textContent = 'y';
+
+  // L2 approximate ground footprint: ellipse ahead and below the sensor
+  const fp = el('ellipse', { cx: sx(0.42), cy: sy(0), rx: 0.42 / RES * PX, ry: 0.36 / RES * PX, class: 'fov' }, ov);
+  // body outline
+  el('rect', { x: sx(-0.32), y: sy(0.1), width: 0.66 / RES * PX, height: 0.2 / RES * PX, rx: 6, class: 'body' }, ov);
+  // feet (approx.)
+  [[0.27, 0.13], [0.27, -0.13], [-0.27, 0.13], [-0.27, -0.13]].forEach(([x, y]) => el('circle', { cx: sx(x), cy: sy(y), r: 6, class: 'foot' }, ov));
+  // base origin
+  el('path', { d: `M${sx(0) - 6} ${sy(0)} H${sx(0) + 6} M${sx(0)} ${sy(0) - 6} V${sy(0) + 6}`, class: 'arrow' }, ov);
+  // lidar
+  el('circle', { cx: sx(0.315), cy: sy(-0.005), r: 7, class: 'lidar' }, ov);
+  const t1 = el('text', { x: sx(0.315) + 4, y: sy(0.36) - 4, class: 'lbl-flow' }, ov); t1.textContent = 'L2 footprint (approx.)';
+  const t2 = el('text', { x: sx(0.47), y: OY - 10, class: 'lbl-terr' }, ov); t2.textContent = '+8 cm';
+  const t3 = el('text', { x: sx(0.74), y: OY - 10, class: 'lbl-terr' }, ov); t3.textContent = '+16 cm';
+  const t4 = el('text', { x: sx(-0.3), y: sy(0.1) - 8, class: 'm' }, ov); t4.textContent = 'body ≈ 0.66 × 0.20 m';
+})();
+</script>

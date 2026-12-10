@@ -1,0 +1,13 @@
+# Environments and caches
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large local outputs
+runs/
+logs/
+
+# Accidental cluster copy
+sadaki@nexuscfar.umiacs.umd.eduestudog/
+
