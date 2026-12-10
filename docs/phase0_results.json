@@ -1,0 +1,218 @@
+{
+ "clean": {
+  "walked": true,
+  "stopped_upright": true,
+  "ended_limp": true,
+  "fault": null,
+  "stand_height_m": 0.346,
+  "speed_at_0.4": 0.41,
+  "max_tilt_deg": 6.6,
+  "tilt_after_stop_deg": 0.1,
+  "filter_error_deg_rms": 0.66,
+  "filter_error_deg_max": 1.59,
+  "torque_rms_hip_leg_knee": [
+   1.5,
+   2.55,
+   3.74
+  ],
+  "compute_ms_p99": 0.183,
+  "modes": [
+   [
+    0.02,
+    "DAMP"
+   ],
+   [
+    0.08,
+    "STAND_UP"
+   ],
+   [
+    2.06,
+    "STAND"
+   ],
+   [
+    3.52,
+    "WALK"
+   ],
+   [
+    31.0,
+    "STAND_UP"
+   ],
+   [
+    31.98,
+    "STAND"
+   ],
+   [
+    33.52,
+    "STAND_DOWN"
+   ],
+   [
+    35.5,
+    "DAMP"
+   ]
+  ],
+  "walk_start_s": 3.5000000000000027,
+  "stop_s": 30.49999999999944
+ },
+ "sensor noise": {
+  "walked": true,
+  "stopped_upright": true,
+  "ended_limp": true,
+  "fault": null,
+  "stand_height_m": 0.346,
+  "speed_at_0.4": 0.41,
+  "max_tilt_deg": 7.3,
+  "tilt_after_stop_deg": 0.1,
+  "filter_error_deg_rms": 1.22,
+  "filter_error_deg_max": 2.39,
+  "torque_rms_hip_leg_knee": [
+   1.59,
+   2.75,
+   3.99
+  ],
+  "compute_ms_p99": 0.195,
+  "modes": [
+   [
+    0.02,
+    "DAMP"
+   ],
+   [
+    0.08,
+    "STAND_UP"
+   ],
+   [
+    2.06,
+    "STAND"
+   ],
+   [
+    3.52,
+    "WALK"
+   ],
+   [
+    31.0,
+    "STAND_UP"
+   ],
+   [
+    31.98,
+    "STAND"
+   ],
+   [
+    33.52,
+    "STAND_DOWN"
+   ],
+   [
+    35.5,
+    "DAMP"
+   ]
+  ],
+  "walk_start_s": 3.5000000000000027,
+  "stop_s": 30.49999999999944
+ },
+ "8 ms latency": {
+  "walked": true,
+  "stopped_upright": true,
+  "ended_limp": true,
+  "fault": null,
+  "stand_height_m": 0.346,
+  "speed_at_0.4": 0.39,
+  "max_tilt_deg": 6.5,
+  "tilt_after_stop_deg": 0.1,
+  "filter_error_deg_rms": 0.72,
+  "filter_error_deg_max": 1.68,
+  "torque_rms_hip_leg_knee": [
+   1.56,
+   2.56,
+   3.73
+  ],
+  "compute_ms_p99": 0.181,
+  "modes": [
+   [
+    0.02,
+    "DAMP"
+   ],
+   [
+    0.08,
+    "STAND_UP"
+   ],
+   [
+    2.06,
+    "STAND"
+   ],
+   [
+    3.52,
+    "WALK"
+   ],
+   [
+    31.0,
+    "STAND_UP"
+   ],
+   [
+    31.98,
+    "STAND"
+   ],
+   [
+    33.52,
+    "STAND_DOWN"
+   ],
+   [
+    35.5,
+    "DAMP"
+   ]
+  ],
+  "walk_start_s": 3.5000000000000027,
+  "stop_s": 30.49999999999944
+ },
+ "16 ms latency + noise": {
+  "walked": true,
+  "stopped_upright": true,
+  "ended_limp": true,
+  "fault": null,
+  "stand_height_m": 0.346,
+  "speed_at_0.4": 0.37,
+  "max_tilt_deg": 7.5,
+  "tilt_after_stop_deg": 0.1,
+  "filter_error_deg_rms": 1.25,
+  "filter_error_deg_max": 2.52,
+  "torque_rms_hip_leg_knee": [
+   1.63,
+   2.73,
+   4.05
+  ],
+  "compute_ms_p99": 0.183,
+  "modes": [
+   [
+    0.02,
+    "DAMP"
+   ],
+   [
+    0.08,
+    "STAND_UP"
+   ],
+   [
+    2.06,
+    "STAND"
+   ],
+   [
+    3.52,
+    "WALK"
+   ],
+   [
+    31.0,
+    "STAND_UP"
+   ],
+   [
+    31.98,
+    "STAND"
+   ],
+   [
+    33.52,
+    "STAND_DOWN"
+   ],
+   [
+    35.5,
+    "DAMP"
+   ]
+  ],
+  "walk_start_s": 3.5000000000000027,
+  "stop_s": 30.49999999999944
+ }
+}

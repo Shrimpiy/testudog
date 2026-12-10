@@ -1,0 +1,34 @@
+{
+ "navigator": "runs/testudog_navigator_ft_2026-11-09/model_1498.pt",
+ "scan_size_m": 4.0,
+ "memory": false,
+ "walker": "runs/testudog_dog_hills_2026-11-08/model_14996.pt",
+ "robots": 16,
+ "seconds": 30.0,
+ "scenes": {
+  "Short wall, 1.6 m wide": {
+   "goal": 16,
+   "crash": 0,
+   "time_up": 0,
+   "mean_s_to_goal": 8.2
+  },
+  "Wall off to the left, gap on the right": {
+   "goal": 16,
+   "crash": 0,
+   "time_up": 0,
+   "mean_s_to_goal": 7.0
+  },
+  "Wide wall, 3 m": {
+   "goal": 11,
+   "crash": 3,
+   "time_up": 2,
+   "mean_s_to_goal": 18.5
+  },
+  "Very wide wall, 4.4 m": {
+   "goal": 0,
+   "crash": 0,
+   "time_up": 16,
+   "mean_s_to_goal": NaN
+  }
+ }
+}

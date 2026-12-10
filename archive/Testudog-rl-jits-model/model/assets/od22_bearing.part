@@ -1,0 +1,14 @@
+{
+    "configuration": "default",
+    "documentId": "8f45d2fb764520f919b12c63",
+    "documentMicroversion": "4985be3cd6db0e7afb2d9ca9",
+    "documentVersion": "81c4ac0480e560c26a439351",
+    "elementId": "53e7b9dfa23a723d519908fe",
+    "fullConfiguration": "default",
+    "id": "Mdf8qkhqkphAYQSxU",
+    "isStandardContent": false,
+    "name": "OD22 Bearing <1>",
+    "partId": "JFD",
+    "suppressed": false,
+    "type": "Part"
+}

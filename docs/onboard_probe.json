@@ -1,0 +1,301 @@
+{
+ "contract": {
+  "obs_width": 565,
+  "clip_q_table_model_order": 0.0,
+  "clip_qd_table_model_order": 0.0,
+  "anchor_from_true_quat": 5.434267222881317e-07,
+  "anchor_with_yaw_removed": 4.5355409383773804e-07,
+  "ang_vel_body": 0.0,
+  "joint_pos_JOINT_ORDER_true": 0.009996145963668823,
+  "joint_pos_JOINT_ORDER_biased": 0.0,
+  "joint_pos_if_model_order": 1.0509555339813232,
+  "joint_vel_JOINT_ORDER": 0.0,
+  "actions_block": 0.0,
+  "twist_block": 0.0,
+  "scan_formula": 0.058161139488220215,
+  "scan_cell0_xy": [
+   -0.5,
+   -0.4
+  ],
+  "scan_cell1_xy": [
+   -0.45,
+   -0.4
+  ],
+  "scan_cell29_xy": [
+   -0.5,
+   -0.35
+  ],
+  "scan_last_xy": [
+   0.9,
+   0.4
+  ],
+  "onnx_vs_checkpoint": 4.76837158203125e-07
+ },
+ "behaviour": {
+  "baseline_clip_pose": {
+   "fell_by_tile": [
+    0,
+    0,
+    0
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    3.61,
+    3.71,
+    3.87
+   ],
+   "tau_rms_hip_leg_knee": [
+    3.59,
+    3.25,
+    4.71
+   ],
+   "sat_pct_hip_leg_knee": [
+    1.6,
+    1.51,
+    15.14
+   ],
+   "raw_action_p50_p99_max": [
+    0.31,
+    1.4,
+    2.95
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    10.51,
+    19.58,
+    26.2
+   ]
+  },
+  "act_delay_20ms": {
+   "fell_by_tile": [
+    0,
+    0,
+    0
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    3.87,
+    3.83,
+    3.8
+   ],
+   "tau_rms_hip_leg_knee": [
+    3.42,
+    3.28,
+    4.92
+   ],
+   "sat_pct_hip_leg_knee": [
+    1.97,
+    2.58,
+    16.65
+   ],
+   "raw_action_p50_p99_max": [
+    0.3,
+    1.43,
+    3.08
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    17.01,
+    22.44,
+    35.3
+   ]
+  },
+  "act_delay_40ms": {
+   "fell_by_tile": [
+    1,
+    4,
+    3
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    1.36,
+    0.87,
+    1.02
+   ],
+   "tau_rms_hip_leg_knee": [
+    4.02,
+    5.11,
+    5.9
+   ],
+   "sat_pct_hip_leg_knee": [
+    8.48,
+    20.29,
+    35.08
+   ],
+   "raw_action_p50_p99_max": [
+    0.42,
+    2.03,
+    5.78
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    29.87,
+    32.05,
+    40.0
+   ]
+  },
+  "body_noise": {
+   "fell_by_tile": [
+    0,
+    0,
+    0
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    3.7,
+    3.74,
+    3.87
+   ],
+   "tau_rms_hip_leg_knee": [
+    3.56,
+    3.55,
+    4.88
+   ],
+   "sat_pct_hip_leg_knee": [
+    1.96,
+    3.06,
+    17.08
+   ],
+   "raw_action_p50_p99_max": [
+    0.32,
+    1.38,
+    2.75
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    9.81,
+    21.46,
+    29.19
+   ]
+  },
+  "body_noise_delay_20ms": {
+   "fell_by_tile": [
+    0,
+    0,
+    0
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    3.82,
+    3.72,
+    3.5
+   ],
+   "tau_rms_hip_leg_knee": [
+    3.43,
+    3.64,
+    5.18
+   ],
+   "sat_pct_hip_leg_knee": [
+    2.78,
+    4.49,
+    20.98
+   ],
+   "raw_action_p50_p99_max": [
+    0.32,
+    1.42,
+    4.05
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    16.93,
+    24.12,
+    35.43
+   ]
+  },
+  "start_from_home": {
+   "fell_by_tile": [
+    0,
+    0,
+    0
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    3.6,
+    3.73,
+    3.81
+   ],
+   "tau_rms_hip_leg_knee": [
+    3.61,
+    3.27,
+    4.68
+   ],
+   "sat_pct_hip_leg_knee": [
+    1.81,
+    1.84,
+    15.15
+   ],
+   "raw_action_p50_p99_max": [
+    0.31,
+    1.43,
+    3.37
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    14.14,
+    19.65,
+    31.75
+   ]
+  },
+  "zero_command": {
+   "fell_by_tile": [
+    0,
+    0,
+    0
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    0.45,
+    0.22,
+    0.4
+   ],
+   "tau_rms_hip_leg_knee": [
+    3.43,
+    2.83,
+    4.5
+   ],
+   "sat_pct_hip_leg_knee": [
+    0.85,
+    0.42,
+    13.26
+   ],
+   "raw_action_p50_p99_max": [
+    0.23,
+    1.18,
+    1.83
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    9.26,
+    15.74,
+    23.65
+   ]
+  },
+  "zero_command_from_home": {
+   "fell_by_tile": [
+    0,
+    0,
+    0
+   ],
+   "of": 8,
+   "dist_mean_by_tile": [
+    0.44,
+    0.22,
+    0.43
+   ],
+   "tau_rms_hip_leg_knee": [
+    3.44,
+    2.81,
+    4.51
+   ],
+   "sat_pct_hip_leg_knee": [
+    0.77,
+    0.3,
+    12.82
+   ],
+   "raw_action_p50_p99_max": [
+    0.23,
+    1.2,
+    1.66
+   ],
+   "joint_speed_max_hip_leg_knee": [
+    9.97,
+    16.4,
+    22.44
+   ]
+  }
+ },
+ "home_frame": 25
+}

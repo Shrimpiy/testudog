@@ -1,0 +1,102 @@
+{
+ "tiles": [
+  "flat",
+  "rough",
+  "stairs_up"
+ ],
+ "checkpoint": "runs/testudog_dog_noisy_map_2026-11-03/model_8998.pt",
+ "joint_order": [
+  "frontrighthip",
+  "frontrightleg",
+  "frontrightknee",
+  "backlefthip",
+  "backleftleg",
+  "backleftknee",
+  "backrighthip",
+  "backrightleg",
+  "backrightknee",
+  "frontlefthip",
+  "frontleftleg",
+  "frontleftknee"
+ ],
+ "walk_0.4": {
+  "phases": [
+   {
+    "seconds": 12.0,
+    "speed": 0.4,
+    "fell_in_phase_by_tile": [
+     1,
+     0,
+     1
+    ],
+    "moved_m_by_tile": [
+     3.477,
+     3.654,
+     2.758
+    ],
+    "moved_m_max": 4.422,
+    "tau_rms_hip_leg_knee": [
+     3.15,
+     5.11,
+     6.57
+    ],
+    "sat_pct_hip_leg_knee": [
+     0.04,
+     15.53,
+     32.82
+    ],
+    "joint_speed_rms_hip_leg_knee": [
+     1.68,
+     4.0,
+     6.98
+    ]
+   }
+  ],
+  "fell_by_tile": [
+   1,
+   0,
+   1
+  ],
+  "of": 8
+ },
+ "walk_0.8": {
+  "phases": [
+   {
+    "seconds": 12.0,
+    "speed": 0.8,
+    "fell_in_phase_by_tile": [
+     1,
+     2,
+     2
+    ],
+    "moved_m_by_tile": [
+     6.186,
+     4.97,
+     4.686
+    ],
+    "moved_m_max": 7.963,
+    "tau_rms_hip_leg_knee": [
+     3.05,
+     5.62,
+     6.91
+    ],
+    "sat_pct_hip_leg_knee": [
+     0.1,
+     18.15,
+     37.75
+    ],
+    "joint_speed_rms_hip_leg_knee": [
+     2.21,
+     5.21,
+     8.92
+    ]
+   }
+  ],
+  "fell_by_tile": [
+   1,
+   2,
+   2
+  ],
+  "of": 8
+ }
+}

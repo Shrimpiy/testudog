@@ -1,0 +1,115 @@
+{
+ "navigator": "/fs/nexus-scratch/sadaki/testudog_runs/testudog_navigator/2026-11-09_18-12-11/model_1498.pt",
+ "scan_size_m": 4.0,
+ "memory": false,
+ "walker": "/fs/nexus-scratch/sadaki/testudog_runs/testudog_dog_hills/2026-11-08_13-20-19/model_14996.pt",
+ "rows": [
+  0,
+  5,
+  9
+ ],
+ "robots_per_tile": 32,
+ "seconds": 30.0,
+ "by_terrain": {
+  "flat:0": {
+   "goals_per_min": 11.62,
+   "crashes_per_min": 0.31
+  },
+  "flat:5": {
+   "goals_per_min": 12.0,
+   "crashes_per_min": 0.12
+  },
+  "flat:9": {
+   "goals_per_min": 11.69,
+   "crashes_per_min": 0.12
+  },
+  "pillars:0": {
+   "goals_per_min": 8.06,
+   "crashes_per_min": 1.12
+  },
+  "pillars:5": {
+   "goals_per_min": 4.25,
+   "crashes_per_min": 2.94
+  },
+  "pillars:9": {
+   "goals_per_min": 5.25,
+   "crashes_per_min": 1.12
+  },
+  "mixed:0": {
+   "goals_per_min": 11.31,
+   "crashes_per_min": 0.5
+  },
+  "mixed:5": {
+   "goals_per_min": 3.56,
+   "crashes_per_min": 4.5
+  },
+  "mixed:9": {
+   "goals_per_min": 3.44,
+   "crashes_per_min": 2.56
+  },
+  "hills:0": {
+   "goals_per_min": 11.62,
+   "crashes_per_min": 0.06
+  },
+  "hills:5": {
+   "goals_per_min": 7.81,
+   "crashes_per_min": 0.69
+  },
+  "hills:9": {
+   "goals_per_min": 8.12,
+   "crashes_per_min": 0.31
+  },
+  "rough:0": {
+   "goals_per_min": 11.88,
+   "crashes_per_min": 0.0
+  },
+  "rough:5": {
+   "goals_per_min": 10.62,
+   "crashes_per_min": 0.06
+  },
+  "rough:9": {
+   "goals_per_min": 10.5,
+   "crashes_per_min": 0.0
+  },
+  "slope_up:0": {
+   "goals_per_min": 12.0,
+   "crashes_per_min": 0.0
+  },
+  "slope_up:5": {
+   "goals_per_min": 10.0,
+   "crashes_per_min": 0.0
+  },
+  "slope_up:9": {
+   "goals_per_min": 7.69,
+   "crashes_per_min": 0.0
+  },
+  "stairs_up:0": {
+   "goals_per_min": 11.44,
+   "crashes_per_min": 0.0
+  },
+  "stairs_up:5": {
+   "goals_per_min": 8.88,
+   "crashes_per_min": 0.19
+  },
+  "stairs_up:9": {
+   "goals_per_min": 6.69,
+   "crashes_per_min": 0.25
+  },
+  "walls:0": {
+   "goals_per_min": 10.69,
+   "crashes_per_min": 0.06
+  },
+  "walls:5": {
+   "goals_per_min": 7.31,
+   "crashes_per_min": 0.06
+  },
+  "walls:9": {
+   "goals_per_min": 7.62,
+   "crashes_per_min": 0.19
+  }
+ },
+ "all": {
+  "goals_per_min": 8.92,
+  "crashes_per_min": 0.63
+ }
+}

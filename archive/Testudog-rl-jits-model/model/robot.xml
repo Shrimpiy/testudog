@@ -1,0 +1,1709 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="testudogumd">
+  <compiler angle="radian" meshdir="assets" autolimits="true" />
+  <default>
+    <default class="testudogumd">
+      <joint frictionloss="0.13" armature="0.005" />
+      <position kp="60" dampratio="1" forcerange="-9 9" ctrlrange="-3 3" />
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom group="3" />
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <body name="body_assembly" pos="0 0 0.35" quat="1 0 0 0" childclass="testudogumd">
+      <freejoint name="root" />
+      <inertial pos="-0.000531013 0.00176499 -0.0178913" mass="8.00366" fullinertia="0.0376961 0.325981 0.340883 -6.25152e-06 0.000246659 2.28251e-06" />
+      <geom type="mesh" class="visual" pos="-0.000430667 0.0760018 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 0.0760018 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="-0.0681307 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="-0.0681307 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="-0.000109853 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_2" material="part_2_material" />
+      <geom type="mesh" class="collision" pos="-0.000109853 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_2" material="part_2_material" />
+      <geom type="mesh" class="visual" pos="-0.000773462 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__3" material="part_1__3_material" />
+      <geom type="mesh" class="collision" pos="-0.000773462 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__3" material="part_1__3_material" />
+      <geom type="mesh" class="visual" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__4" material="part_1__4_material" />
+      <geom type="mesh" class="collision" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__4" material="part_1__4_material" />
+      <geom type="mesh" class="visual" pos="0.204069 0.0760018 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="0.204069 0.0760018 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="-0.200431 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="collision" pos="-0.200431 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 0.00100176 -0.0949215" quat="0.7071068 0 0 0.7071068" mesh="part_1__6" material="part_1__6_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 0.00100176 -0.0949215" quat="0.7071068 0 0 0.7071068" mesh="part_1__6" material="part_1__6_material" />
+      <geom type="mesh" class="visual" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="collision" pos="-0.194081 0.00100176 -0.000221546" quat="0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="visual" pos="-0.0822807 0.00100176 -0.0434715" quat="0.7071068 0 0 0.7071068" mesh="part_1__8" material="part_1__8_material" />
+      <geom type="mesh" class="collision" pos="-0.0822807 0.00100176 -0.0434715" quat="0.7071068 0 0 0.7071068" mesh="part_1__8" material="part_1__8_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 -0.0739982 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 -0.0739982 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 0.0760018 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 0.0760018 -0.0422215" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="-0.0477554 0.000862572 0.0152653" quat="0.7071068 0 0 0.7071068" mesh="part_1__9" material="part_1__9_material" />
+      <geom type="mesh" class="collision" pos="-0.0477554 0.000862572 0.0152653" quat="0.7071068 0 0 0.7071068" mesh="part_1__9" material="part_1__9_material" />
+      <geom type="mesh" class="visual" pos="0.204069 -0.0739982 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="0.204069 -0.0739982 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="0.0269976 -0.0169866 0.0122653" quat="0.7071068 0 0 0.7071068" mesh="part_1__10" material="part_1__10_material" />
+      <geom type="mesh" class="collision" pos="0.0269976 -0.0169866 0.0122653" quat="0.7071068 0 0 0.7071068" mesh="part_1__10" material="part_1__10_material" />
+      <geom type="mesh" class="visual" pos="-0.0477554 0.000867572 0.0202653" quat="-0.7071068 0 0 0.7071068" mesh="part_1__11" material="part_1__11_material" />
+      <geom type="mesh" class="collision" pos="-0.0477554 0.000867572 0.0202653" quat="-0.7071068 0 0 0.7071068" mesh="part_1__11" material="part_1__11_material" />
+      <geom type="mesh" class="visual" pos="-0.000430667 -0.0739982 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="collision" pos="-0.000430667 -0.0739982 0.0417785" quat="0.7071068 0 0 0.7071068" mesh="part_1" material="part_1_material" />
+      <geom type="mesh" class="visual" pos="0.199569 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="collision" pos="0.199569 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__5" material="part_1__5_material" />
+      <geom type="mesh" class="visual" pos="0.340319 0.0760018 -0.000221546" quat="-0.5 -0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="0.340319 0.0760018 -0.000221546" quat="-0.5 -0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="visual" pos="0.209569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="collision" pos="0.209569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="visual" pos="0.349569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="collision" pos="0.349569 0.00100176 -0.000221546" quat="0.5 -0.5 -0.5 0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="visual" pos="0.340319 -0.0739982 -0.000221546" quat="-0.5 0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="0.340319 -0.0739982 -0.000221546" quat="-0.5 0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="visual" pos="-0.204931 -0.0739982 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="-0.204931 -0.0739982 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="-0.204931 0.0760018 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="collision" pos="-0.204931 0.0760018 -0.000221546" quat="0.5 0.5 0.5 0.5" mesh="od37_bearing" material="od37_bearing_material" />
+      <geom type="mesh" class="visual" pos="-0.000773462 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_1_mirrored" material="part_1_mirrored_material" />
+      <geom type="mesh" class="collision" pos="-0.000773462 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_1_mirrored" material="part_1_mirrored_material" />
+      <geom type="mesh" class="visual" pos="-0.000109853 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_2_mirrored" material="part_2_mirrored_material" />
+      <geom type="mesh" class="collision" pos="-0.000109853 -0.465298 -0.218615" quat="0 -0.7071068 0.7071068 0" mesh="part_2_mirrored" material="part_2_mirrored_material" />
+      <geom type="mesh" class="visual" pos="-0.0681307 -0.465298 -0.218615" quat="0.7071068 0 0 -0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="-0.0681307 -0.465298 -0.218615" quat="0.7071068 0 0 -0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="0.0672693 -0.465298 -0.218615" quat="-0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="0.0672693 -0.465298 -0.218615" quat="-0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="0.0672693 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="collision" pos="0.0672693 0.467302 -0.218615" quat="0.7071068 0 0 0.7071068" mesh="part_1__2" material="part_1__2_material" />
+      <geom type="mesh" class="visual" pos="0.193219 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="collision" pos="0.193219 0.00100176 -0.000221546" quat="-0.7071068 0 0 0.7071068" mesh="part_1__7" material="part_1__7_material" />
+      <geom type="mesh" class="visual" pos="0.193219 0.00100176 -0.000221546" quat="0 -0.7071068 -0.7071068 0" mesh="part_1_mirrored__2" material="part_1_mirrored__2_material" />
+      <geom type="mesh" class="collision" pos="0.193219 0.00100176 -0.000221546" quat="0 -0.7071068 -0.7071068 0" mesh="part_1_mirrored__2" material="part_1_mirrored__2_material" />
+      <geom type="mesh" class="visual" pos="-0.341181 0.0760018 -0.000221546" quat="0.5 0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="-0.341181 0.0760018 -0.000221546" quat="0.5 0.5 -0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="visual" pos="-0.210431 0.00100176 -0.000221546" quat="0.5 -0.5 0.5 -0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="collision" pos="-0.210431 0.00100176 -0.000221546" quat="0.5 -0.5 0.5 -0.5" mesh="pelvis___tailbone" material="pelvis___tailbone_material" />
+      <geom type="mesh" class="visual" pos="-0.356431 0.00100176 -0.000221546" quat="0.5 0.5 -0.5 -0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="collision" pos="-0.356431 0.00100176 -0.000221546" quat="0.5 0.5 -0.5 -0.5" mesh="pelvis___motor_plate" material="pelvis___motor_plate_material" />
+      <geom type="mesh" class="visual" pos="-0.341181 -0.0739982 -0.000221546" quat="0.5 -0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <geom type="mesh" class="collision" pos="-0.341181 -0.0739982 -0.000221546" quat="0.5 -0.5 0.5 0.5" mesh="cubemars_ak60_6" material="cubemars_ak60_6_material" />
+      <site name="imu" pos="-0 0 0" quat="-0.7071068 0 0 0.7071068" />
+      
+      
+      
+      <!-- LiDAR mount, sitting ~5cm above the trunk -->
+      <site name="lidar" pos="0 0 0.08" size="0.01" rgba="1 0 0 1"/>
+      
+      <!-- sites for lidar -->
+      <site name="lidar_ray0" pos="0 0 0.08" zaxis="0.96593 0.00000 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray1" pos="0 0 0.08" zaxis="0.95125 0.16773 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray2" pos="0 0 0.08" zaxis="0.90767 0.33037 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray3" pos="0 0 0.08" zaxis="0.83652 0.48296 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray4" pos="0 0 0.08" zaxis="0.73994 0.62089 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray5" pos="0 0 0.08" zaxis="0.62089 0.73994 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray6" pos="0 0 0.08" zaxis="0.48296 0.83652 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray7" pos="0 0 0.08" zaxis="0.33037 0.90767 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray8" pos="0 0 0.08" zaxis="0.16773 0.95125 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray9" pos="0 0 0.08" zaxis="0.00000 0.96593 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray10" pos="0 0 0.08" zaxis="-0.16773 0.95125 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray11" pos="0 0 0.08" zaxis="-0.33037 0.90767 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray12" pos="0 0 0.08" zaxis="-0.48296 0.83652 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray13" pos="0 0 0.08" zaxis="-0.62089 0.73994 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray14" pos="0 0 0.08" zaxis="-0.73994 0.62089 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray15" pos="0 0 0.08" zaxis="-0.83652 0.48296 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray16" pos="0 0 0.08" zaxis="-0.90767 0.33037 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray17" pos="0 0 0.08" zaxis="-0.95125 0.16773 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray18" pos="0 0 0.08" zaxis="-0.96593 0.00000 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray19" pos="0 0 0.08" zaxis="-0.95125 -0.16773 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray20" pos="0 0 0.08" zaxis="-0.90767 -0.33037 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray21" pos="0 0 0.08" zaxis="-0.83652 -0.48296 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray22" pos="0 0 0.08" zaxis="-0.73994 -0.62089 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray23" pos="0 0 0.08" zaxis="-0.62089 -0.73994 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray24" pos="0 0 0.08" zaxis="-0.48296 -0.83652 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray25" pos="0 0 0.08" zaxis="-0.33037 -0.90767 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray26" pos="0 0 0.08" zaxis="-0.16773 -0.95125 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray27" pos="0 0 0.08" zaxis="-0.00000 -0.96593 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray28" pos="0 0 0.08" zaxis="0.16773 -0.95125 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray29" pos="0 0 0.08" zaxis="0.33037 -0.90767 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray30" pos="0 0 0.08" zaxis="0.48296 -0.83652 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray31" pos="0 0 0.08" zaxis="0.62089 -0.73994 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray32" pos="0 0 0.08" zaxis="0.73994 -0.62089 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray33" pos="0 0 0.08" zaxis="0.83652 -0.48296 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray34" pos="0 0 0.08" zaxis="0.90767 -0.33037 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray35" pos="0 0 0.08" zaxis="0.95125 -0.16773 -0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray36" pos="0 0 0.08" zaxis="0.97437 0.00000 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray37" pos="0 0 0.08" zaxis="0.95957 0.16920 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray38" pos="0 0 0.08" zaxis="0.91561 0.33325 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray39" pos="0 0 0.08" zaxis="0.84383 0.48719 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray40" pos="0 0 0.08" zaxis="0.74641 0.62631 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray41" pos="0 0 0.08" zaxis="0.62631 0.74641 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray42" pos="0 0 0.08" zaxis="0.48719 0.84383 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray43" pos="0 0 0.08" zaxis="0.33325 0.91561 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray44" pos="0 0 0.08" zaxis="0.16920 0.95957 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray45" pos="0 0 0.08" zaxis="0.00000 0.97437 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray46" pos="0 0 0.08" zaxis="-0.16920 0.95957 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray47" pos="0 0 0.08" zaxis="-0.33325 0.91561 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray48" pos="0 0 0.08" zaxis="-0.48719 0.84383 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray49" pos="0 0 0.08" zaxis="-0.62631 0.74641 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray50" pos="0 0 0.08" zaxis="-0.74641 0.62631 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray51" pos="0 0 0.08" zaxis="-0.84383 0.48719 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray52" pos="0 0 0.08" zaxis="-0.91561 0.33325 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray53" pos="0 0 0.08" zaxis="-0.95957 0.16920 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray54" pos="0 0 0.08" zaxis="-0.97437 0.00000 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray55" pos="0 0 0.08" zaxis="-0.95957 -0.16920 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray56" pos="0 0 0.08" zaxis="-0.91561 -0.33325 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray57" pos="0 0 0.08" zaxis="-0.84383 -0.48719 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray58" pos="0 0 0.08" zaxis="-0.74641 -0.62631 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray59" pos="0 0 0.08" zaxis="-0.62631 -0.74641 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray60" pos="0 0 0.08" zaxis="-0.48719 -0.84383 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray61" pos="0 0 0.08" zaxis="-0.33325 -0.91561 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray62" pos="0 0 0.08" zaxis="-0.16920 -0.95957 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray63" pos="0 0 0.08" zaxis="-0.00000 -0.97437 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray64" pos="0 0 0.08" zaxis="0.16920 -0.95957 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray65" pos="0 0 0.08" zaxis="0.33325 -0.91561 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray66" pos="0 0 0.08" zaxis="0.48719 -0.84383 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray67" pos="0 0 0.08" zaxis="0.62631 -0.74641 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray68" pos="0 0 0.08" zaxis="0.74641 -0.62631 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray69" pos="0 0 0.08" zaxis="0.84383 -0.48719 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray70" pos="0 0 0.08" zaxis="0.91561 -0.33325 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray71" pos="0 0 0.08" zaxis="0.95957 -0.16920 -0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray72" pos="0 0 0.08" zaxis="0.98163 0.00000 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray73" pos="0 0 0.08" zaxis="0.96671 0.17046 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray74" pos="0 0 0.08" zaxis="0.92243 0.33574 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray75" pos="0 0 0.08" zaxis="0.85011 0.49081 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray76" pos="0 0 0.08" zaxis="0.75197 0.63098 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray77" pos="0 0 0.08" zaxis="0.63098 0.75197 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray78" pos="0 0 0.08" zaxis="0.49081 0.85011 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray79" pos="0 0 0.08" zaxis="0.33574 0.92243 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray80" pos="0 0 0.08" zaxis="0.17046 0.96671 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray81" pos="0 0 0.08" zaxis="0.00000 0.98163 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray82" pos="0 0 0.08" zaxis="-0.17046 0.96671 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray83" pos="0 0 0.08" zaxis="-0.33574 0.92243 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray84" pos="0 0 0.08" zaxis="-0.49081 0.85011 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray85" pos="0 0 0.08" zaxis="-0.63098 0.75197 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray86" pos="0 0 0.08" zaxis="-0.75197 0.63098 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray87" pos="0 0 0.08" zaxis="-0.85011 0.49081 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray88" pos="0 0 0.08" zaxis="-0.92243 0.33574 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray89" pos="0 0 0.08" zaxis="-0.96671 0.17046 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray90" pos="0 0 0.08" zaxis="-0.98163 0.00000 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray91" pos="0 0 0.08" zaxis="-0.96671 -0.17046 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray92" pos="0 0 0.08" zaxis="-0.92243 -0.33574 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray93" pos="0 0 0.08" zaxis="-0.85011 -0.49081 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray94" pos="0 0 0.08" zaxis="-0.75197 -0.63098 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray95" pos="0 0 0.08" zaxis="-0.63098 -0.75197 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray96" pos="0 0 0.08" zaxis="-0.49081 -0.85011 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray97" pos="0 0 0.08" zaxis="-0.33574 -0.92243 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray98" pos="0 0 0.08" zaxis="-0.17046 -0.96671 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray99" pos="0 0 0.08" zaxis="-0.00000 -0.98163 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray100" pos="0 0 0.08" zaxis="0.17046 -0.96671 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray101" pos="0 0 0.08" zaxis="0.33574 -0.92243 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray102" pos="0 0 0.08" zaxis="0.49081 -0.85011 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray103" pos="0 0 0.08" zaxis="0.63098 -0.75197 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray104" pos="0 0 0.08" zaxis="0.75197 -0.63098 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray105" pos="0 0 0.08" zaxis="0.85011 -0.49081 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray106" pos="0 0 0.08" zaxis="0.92243 -0.33574 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray107" pos="0 0 0.08" zaxis="0.96671 -0.17046 -0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray108" pos="0 0 0.08" zaxis="0.98769 0.00000 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray109" pos="0 0 0.08" zaxis="0.97268 0.17151 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray110" pos="0 0 0.08" zaxis="0.92812 0.33781 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray111" pos="0 0 0.08" zaxis="0.85536 0.49384 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray112" pos="0 0 0.08" zaxis="0.75661 0.63487 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray113" pos="0 0 0.08" zaxis="0.63487 0.75661 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray114" pos="0 0 0.08" zaxis="0.49384 0.85536 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray115" pos="0 0 0.08" zaxis="0.33781 0.92812 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray116" pos="0 0 0.08" zaxis="0.17151 0.97268 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray117" pos="0 0 0.08" zaxis="0.00000 0.98769 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray118" pos="0 0 0.08" zaxis="-0.17151 0.97268 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray119" pos="0 0 0.08" zaxis="-0.33781 0.92812 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray120" pos="0 0 0.08" zaxis="-0.49384 0.85536 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray121" pos="0 0 0.08" zaxis="-0.63487 0.75661 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray122" pos="0 0 0.08" zaxis="-0.75661 0.63487 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray123" pos="0 0 0.08" zaxis="-0.85536 0.49384 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray124" pos="0 0 0.08" zaxis="-0.92812 0.33781 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray125" pos="0 0 0.08" zaxis="-0.97268 0.17151 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray126" pos="0 0 0.08" zaxis="-0.98769 0.00000 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray127" pos="0 0 0.08" zaxis="-0.97268 -0.17151 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray128" pos="0 0 0.08" zaxis="-0.92812 -0.33781 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray129" pos="0 0 0.08" zaxis="-0.85536 -0.49384 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray130" pos="0 0 0.08" zaxis="-0.75661 -0.63487 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray131" pos="0 0 0.08" zaxis="-0.63487 -0.75661 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray132" pos="0 0 0.08" zaxis="-0.49384 -0.85536 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray133" pos="0 0 0.08" zaxis="-0.33781 -0.92812 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray134" pos="0 0 0.08" zaxis="-0.17151 -0.97268 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray135" pos="0 0 0.08" zaxis="-0.00000 -0.98769 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray136" pos="0 0 0.08" zaxis="0.17151 -0.97268 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray137" pos="0 0 0.08" zaxis="0.33781 -0.92812 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray138" pos="0 0 0.08" zaxis="0.49384 -0.85536 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray139" pos="0 0 0.08" zaxis="0.63487 -0.75661 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray140" pos="0 0 0.08" zaxis="0.75661 -0.63487 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray141" pos="0 0 0.08" zaxis="0.85536 -0.49384 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray142" pos="0 0 0.08" zaxis="0.92812 -0.33781 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray143" pos="0 0 0.08" zaxis="0.97268 -0.17151 -0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray144" pos="0 0 0.08" zaxis="0.99255 0.00000 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray145" pos="0 0 0.08" zaxis="0.97747 0.17235 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray146" pos="0 0 0.08" zaxis="0.93269 0.33947 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray147" pos="0 0 0.08" zaxis="0.85957 0.49627 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray148" pos="0 0 0.08" zaxis="0.76033 0.63800 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray149" pos="0 0 0.08" zaxis="0.63800 0.76033 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray150" pos="0 0 0.08" zaxis="0.49627 0.85957 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray151" pos="0 0 0.08" zaxis="0.33947 0.93269 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray152" pos="0 0 0.08" zaxis="0.17235 0.97747 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray153" pos="0 0 0.08" zaxis="0.00000 0.99255 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray154" pos="0 0 0.08" zaxis="-0.17235 0.97747 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray155" pos="0 0 0.08" zaxis="-0.33947 0.93269 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray156" pos="0 0 0.08" zaxis="-0.49627 0.85957 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray157" pos="0 0 0.08" zaxis="-0.63800 0.76033 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray158" pos="0 0 0.08" zaxis="-0.76033 0.63800 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray159" pos="0 0 0.08" zaxis="-0.85957 0.49627 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray160" pos="0 0 0.08" zaxis="-0.93269 0.33947 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray161" pos="0 0 0.08" zaxis="-0.97747 0.17235 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray162" pos="0 0 0.08" zaxis="-0.99255 0.00000 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray163" pos="0 0 0.08" zaxis="-0.97747 -0.17235 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray164" pos="0 0 0.08" zaxis="-0.93269 -0.33947 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray165" pos="0 0 0.08" zaxis="-0.85957 -0.49627 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray166" pos="0 0 0.08" zaxis="-0.76033 -0.63800 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray167" pos="0 0 0.08" zaxis="-0.63800 -0.76033 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray168" pos="0 0 0.08" zaxis="-0.49627 -0.85957 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray169" pos="0 0 0.08" zaxis="-0.33947 -0.93269 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray170" pos="0 0 0.08" zaxis="-0.17235 -0.97747 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray171" pos="0 0 0.08" zaxis="-0.00000 -0.99255 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray172" pos="0 0 0.08" zaxis="0.17235 -0.97747 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray173" pos="0 0 0.08" zaxis="0.33947 -0.93269 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray174" pos="0 0 0.08" zaxis="0.49627 -0.85957 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray175" pos="0 0 0.08" zaxis="0.63800 -0.76033 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray176" pos="0 0 0.08" zaxis="0.76033 -0.63800 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray177" pos="0 0 0.08" zaxis="0.85957 -0.49627 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray178" pos="0 0 0.08" zaxis="0.93269 -0.33947 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray179" pos="0 0 0.08" zaxis="0.97747 -0.17235 -0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray180" pos="0 0 0.08" zaxis="0.99619 0.00000 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray181" pos="0 0 0.08" zaxis="0.98106 0.17299 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray182" pos="0 0 0.08" zaxis="0.93612 0.34072 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray183" pos="0 0 0.08" zaxis="0.86273 0.49810 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray184" pos="0 0 0.08" zaxis="0.76313 0.64034 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray185" pos="0 0 0.08" zaxis="0.64034 0.76313 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray186" pos="0 0 0.08" zaxis="0.49810 0.86273 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray187" pos="0 0 0.08" zaxis="0.34072 0.93612 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray188" pos="0 0 0.08" zaxis="0.17299 0.98106 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray189" pos="0 0 0.08" zaxis="0.00000 0.99619 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray190" pos="0 0 0.08" zaxis="-0.17299 0.98106 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray191" pos="0 0 0.08" zaxis="-0.34072 0.93612 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray192" pos="0 0 0.08" zaxis="-0.49810 0.86273 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray193" pos="0 0 0.08" zaxis="-0.64034 0.76313 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray194" pos="0 0 0.08" zaxis="-0.76313 0.64034 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray195" pos="0 0 0.08" zaxis="-0.86273 0.49810 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray196" pos="0 0 0.08" zaxis="-0.93612 0.34072 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray197" pos="0 0 0.08" zaxis="-0.98106 0.17299 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray198" pos="0 0 0.08" zaxis="-0.99619 0.00000 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray199" pos="0 0 0.08" zaxis="-0.98106 -0.17299 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray200" pos="0 0 0.08" zaxis="-0.93612 -0.34072 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray201" pos="0 0 0.08" zaxis="-0.86273 -0.49810 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray202" pos="0 0 0.08" zaxis="-0.76313 -0.64034 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray203" pos="0 0 0.08" zaxis="-0.64034 -0.76313 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray204" pos="0 0 0.08" zaxis="-0.49810 -0.86273 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray205" pos="0 0 0.08" zaxis="-0.34072 -0.93612 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray206" pos="0 0 0.08" zaxis="-0.17299 -0.98106 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray207" pos="0 0 0.08" zaxis="-0.00000 -0.99619 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray208" pos="0 0 0.08" zaxis="0.17299 -0.98106 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray209" pos="0 0 0.08" zaxis="0.34072 -0.93612 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray210" pos="0 0 0.08" zaxis="0.49810 -0.86273 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray211" pos="0 0 0.08" zaxis="0.64034 -0.76313 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray212" pos="0 0 0.08" zaxis="0.76313 -0.64034 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray213" pos="0 0 0.08" zaxis="0.86273 -0.49810 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray214" pos="0 0 0.08" zaxis="0.93612 -0.34072 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray215" pos="0 0 0.08" zaxis="0.98106 -0.17299 -0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray216" pos="0 0 0.08" zaxis="0.99863 0.00000 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray217" pos="0 0 0.08" zaxis="0.98346 0.17341 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray218" pos="0 0 0.08" zaxis="0.93840 0.34155 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray219" pos="0 0 0.08" zaxis="0.86484 0.49931 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray220" pos="0 0 0.08" zaxis="0.76499 0.64191 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray221" pos="0 0 0.08" zaxis="0.64191 0.76499 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray222" pos="0 0 0.08" zaxis="0.49931 0.86484 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray223" pos="0 0 0.08" zaxis="0.34155 0.93840 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray224" pos="0 0 0.08" zaxis="0.17341 0.98346 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray225" pos="0 0 0.08" zaxis="0.00000 0.99863 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray226" pos="0 0 0.08" zaxis="-0.17341 0.98346 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray227" pos="0 0 0.08" zaxis="-0.34155 0.93840 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray228" pos="0 0 0.08" zaxis="-0.49931 0.86484 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray229" pos="0 0 0.08" zaxis="-0.64191 0.76499 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray230" pos="0 0 0.08" zaxis="-0.76499 0.64191 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray231" pos="0 0 0.08" zaxis="-0.86484 0.49931 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray232" pos="0 0 0.08" zaxis="-0.93840 0.34155 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray233" pos="0 0 0.08" zaxis="-0.98346 0.17341 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray234" pos="0 0 0.08" zaxis="-0.99863 0.00000 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray235" pos="0 0 0.08" zaxis="-0.98346 -0.17341 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray236" pos="0 0 0.08" zaxis="-0.93840 -0.34155 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray237" pos="0 0 0.08" zaxis="-0.86484 -0.49931 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray238" pos="0 0 0.08" zaxis="-0.76499 -0.64191 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray239" pos="0 0 0.08" zaxis="-0.64191 -0.76499 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray240" pos="0 0 0.08" zaxis="-0.49931 -0.86484 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray241" pos="0 0 0.08" zaxis="-0.34155 -0.93840 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray242" pos="0 0 0.08" zaxis="-0.17341 -0.98346 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray243" pos="0 0 0.08" zaxis="-0.00000 -0.99863 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray244" pos="0 0 0.08" zaxis="0.17341 -0.98346 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray245" pos="0 0 0.08" zaxis="0.34155 -0.93840 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray246" pos="0 0 0.08" zaxis="0.49931 -0.86484 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray247" pos="0 0 0.08" zaxis="0.64191 -0.76499 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray248" pos="0 0 0.08" zaxis="0.76499 -0.64191 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray249" pos="0 0 0.08" zaxis="0.86484 -0.49931 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray250" pos="0 0 0.08" zaxis="0.93840 -0.34155 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray251" pos="0 0 0.08" zaxis="0.98346 -0.17341 -0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray252" pos="0 0 0.08" zaxis="0.99985 0.00000 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray253" pos="0 0 0.08" zaxis="0.98466 0.17362 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray254" pos="0 0 0.08" zaxis="0.93955 0.34197 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray255" pos="0 0 0.08" zaxis="0.86589 0.49992 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray256" pos="0 0 0.08" zaxis="0.76593 0.64269 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray257" pos="0 0 0.08" zaxis="0.64269 0.76593 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray258" pos="0 0 0.08" zaxis="0.49992 0.86589 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray259" pos="0 0 0.08" zaxis="0.34197 0.93955 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray260" pos="0 0 0.08" zaxis="0.17362 0.98466 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray261" pos="0 0 0.08" zaxis="0.00000 0.99985 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray262" pos="0 0 0.08" zaxis="-0.17362 0.98466 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray263" pos="0 0 0.08" zaxis="-0.34197 0.93955 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray264" pos="0 0 0.08" zaxis="-0.49992 0.86589 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray265" pos="0 0 0.08" zaxis="-0.64269 0.76593 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray266" pos="0 0 0.08" zaxis="-0.76593 0.64269 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray267" pos="0 0 0.08" zaxis="-0.86589 0.49992 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray268" pos="0 0 0.08" zaxis="-0.93955 0.34197 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray269" pos="0 0 0.08" zaxis="-0.98466 0.17362 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray270" pos="0 0 0.08" zaxis="-0.99985 0.00000 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray271" pos="0 0 0.08" zaxis="-0.98466 -0.17362 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray272" pos="0 0 0.08" zaxis="-0.93955 -0.34197 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray273" pos="0 0 0.08" zaxis="-0.86589 -0.49992 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray274" pos="0 0 0.08" zaxis="-0.76593 -0.64269 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray275" pos="0 0 0.08" zaxis="-0.64269 -0.76593 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray276" pos="0 0 0.08" zaxis="-0.49992 -0.86589 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray277" pos="0 0 0.08" zaxis="-0.34197 -0.93955 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray278" pos="0 0 0.08" zaxis="-0.17362 -0.98466 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray279" pos="0 0 0.08" zaxis="-0.00000 -0.99985 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray280" pos="0 0 0.08" zaxis="0.17362 -0.98466 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray281" pos="0 0 0.08" zaxis="0.34197 -0.93955 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray282" pos="0 0 0.08" zaxis="0.49992 -0.86589 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray283" pos="0 0 0.08" zaxis="0.64269 -0.76593 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray284" pos="0 0 0.08" zaxis="0.76593 -0.64269 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray285" pos="0 0 0.08" zaxis="0.86589 -0.49992 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray286" pos="0 0 0.08" zaxis="0.93955 -0.34197 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray287" pos="0 0 0.08" zaxis="0.98466 -0.17362 -0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray288" pos="0 0 0.08" zaxis="0.99985 0.00000 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray289" pos="0 0 0.08" zaxis="0.98466 0.17362 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray290" pos="0 0 0.08" zaxis="0.93955 0.34197 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray291" pos="0 0 0.08" zaxis="0.86589 0.49992 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray292" pos="0 0 0.08" zaxis="0.76593 0.64269 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray293" pos="0 0 0.08" zaxis="0.64269 0.76593 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray294" pos="0 0 0.08" zaxis="0.49992 0.86589 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray295" pos="0 0 0.08" zaxis="0.34197 0.93955 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray296" pos="0 0 0.08" zaxis="0.17362 0.98466 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray297" pos="0 0 0.08" zaxis="0.00000 0.99985 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray298" pos="0 0 0.08" zaxis="-0.17362 0.98466 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray299" pos="0 0 0.08" zaxis="-0.34197 0.93955 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray300" pos="0 0 0.08" zaxis="-0.49992 0.86589 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray301" pos="0 0 0.08" zaxis="-0.64269 0.76593 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray302" pos="0 0 0.08" zaxis="-0.76593 0.64269 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray303" pos="0 0 0.08" zaxis="-0.86589 0.49992 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray304" pos="0 0 0.08" zaxis="-0.93955 0.34197 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray305" pos="0 0 0.08" zaxis="-0.98466 0.17362 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray306" pos="0 0 0.08" zaxis="-0.99985 0.00000 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray307" pos="0 0 0.08" zaxis="-0.98466 -0.17362 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray308" pos="0 0 0.08" zaxis="-0.93955 -0.34197 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray309" pos="0 0 0.08" zaxis="-0.86589 -0.49992 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray310" pos="0 0 0.08" zaxis="-0.76593 -0.64269 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray311" pos="0 0 0.08" zaxis="-0.64269 -0.76593 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray312" pos="0 0 0.08" zaxis="-0.49992 -0.86589 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray313" pos="0 0 0.08" zaxis="-0.34197 -0.93955 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray314" pos="0 0 0.08" zaxis="-0.17362 -0.98466 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray315" pos="0 0 0.08" zaxis="-0.00000 -0.99985 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray316" pos="0 0 0.08" zaxis="0.17362 -0.98466 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray317" pos="0 0 0.08" zaxis="0.34197 -0.93955 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray318" pos="0 0 0.08" zaxis="0.49992 -0.86589 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray319" pos="0 0 0.08" zaxis="0.64269 -0.76593 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray320" pos="0 0 0.08" zaxis="0.76593 -0.64269 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray321" pos="0 0 0.08" zaxis="0.86589 -0.49992 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray322" pos="0 0 0.08" zaxis="0.93955 -0.34197 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray323" pos="0 0 0.08" zaxis="0.98466 -0.17362 0.01745" size="0.003" group="3"/>
+      <site name="lidar_ray324" pos="0 0 0.08" zaxis="0.99863 0.00000 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray325" pos="0 0 0.08" zaxis="0.98346 0.17341 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray326" pos="0 0 0.08" zaxis="0.93840 0.34155 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray327" pos="0 0 0.08" zaxis="0.86484 0.49931 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray328" pos="0 0 0.08" zaxis="0.76499 0.64191 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray329" pos="0 0 0.08" zaxis="0.64191 0.76499 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray330" pos="0 0 0.08" zaxis="0.49931 0.86484 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray331" pos="0 0 0.08" zaxis="0.34155 0.93840 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray332" pos="0 0 0.08" zaxis="0.17341 0.98346 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray333" pos="0 0 0.08" zaxis="0.00000 0.99863 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray334" pos="0 0 0.08" zaxis="-0.17341 0.98346 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray335" pos="0 0 0.08" zaxis="-0.34155 0.93840 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray336" pos="0 0 0.08" zaxis="-0.49931 0.86484 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray337" pos="0 0 0.08" zaxis="-0.64191 0.76499 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray338" pos="0 0 0.08" zaxis="-0.76499 0.64191 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray339" pos="0 0 0.08" zaxis="-0.86484 0.49931 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray340" pos="0 0 0.08" zaxis="-0.93840 0.34155 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray341" pos="0 0 0.08" zaxis="-0.98346 0.17341 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray342" pos="0 0 0.08" zaxis="-0.99863 0.00000 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray343" pos="0 0 0.08" zaxis="-0.98346 -0.17341 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray344" pos="0 0 0.08" zaxis="-0.93840 -0.34155 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray345" pos="0 0 0.08" zaxis="-0.86484 -0.49931 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray346" pos="0 0 0.08" zaxis="-0.76499 -0.64191 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray347" pos="0 0 0.08" zaxis="-0.64191 -0.76499 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray348" pos="0 0 0.08" zaxis="-0.49931 -0.86484 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray349" pos="0 0 0.08" zaxis="-0.34155 -0.93840 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray350" pos="0 0 0.08" zaxis="-0.17341 -0.98346 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray351" pos="0 0 0.08" zaxis="-0.00000 -0.99863 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray352" pos="0 0 0.08" zaxis="0.17341 -0.98346 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray353" pos="0 0 0.08" zaxis="0.34155 -0.93840 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray354" pos="0 0 0.08" zaxis="0.49931 -0.86484 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray355" pos="0 0 0.08" zaxis="0.64191 -0.76499 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray356" pos="0 0 0.08" zaxis="0.76499 -0.64191 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray357" pos="0 0 0.08" zaxis="0.86484 -0.49931 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray358" pos="0 0 0.08" zaxis="0.93840 -0.34155 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray359" pos="0 0 0.08" zaxis="0.98346 -0.17341 0.05234" size="0.003" group="3"/>
+      <site name="lidar_ray360" pos="0 0 0.08" zaxis="0.99619 0.00000 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray361" pos="0 0 0.08" zaxis="0.98106 0.17299 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray362" pos="0 0 0.08" zaxis="0.93612 0.34072 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray363" pos="0 0 0.08" zaxis="0.86273 0.49810 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray364" pos="0 0 0.08" zaxis="0.76313 0.64034 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray365" pos="0 0 0.08" zaxis="0.64034 0.76313 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray366" pos="0 0 0.08" zaxis="0.49810 0.86273 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray367" pos="0 0 0.08" zaxis="0.34072 0.93612 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray368" pos="0 0 0.08" zaxis="0.17299 0.98106 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray369" pos="0 0 0.08" zaxis="0.00000 0.99619 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray370" pos="0 0 0.08" zaxis="-0.17299 0.98106 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray371" pos="0 0 0.08" zaxis="-0.34072 0.93612 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray372" pos="0 0 0.08" zaxis="-0.49810 0.86273 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray373" pos="0 0 0.08" zaxis="-0.64034 0.76313 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray374" pos="0 0 0.08" zaxis="-0.76313 0.64034 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray375" pos="0 0 0.08" zaxis="-0.86273 0.49810 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray376" pos="0 0 0.08" zaxis="-0.93612 0.34072 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray377" pos="0 0 0.08" zaxis="-0.98106 0.17299 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray378" pos="0 0 0.08" zaxis="-0.99619 0.00000 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray379" pos="0 0 0.08" zaxis="-0.98106 -0.17299 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray380" pos="0 0 0.08" zaxis="-0.93612 -0.34072 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray381" pos="0 0 0.08" zaxis="-0.86273 -0.49810 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray382" pos="0 0 0.08" zaxis="-0.76313 -0.64034 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray383" pos="0 0 0.08" zaxis="-0.64034 -0.76313 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray384" pos="0 0 0.08" zaxis="-0.49810 -0.86273 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray385" pos="0 0 0.08" zaxis="-0.34072 -0.93612 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray386" pos="0 0 0.08" zaxis="-0.17299 -0.98106 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray387" pos="0 0 0.08" zaxis="-0.00000 -0.99619 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray388" pos="0 0 0.08" zaxis="0.17299 -0.98106 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray389" pos="0 0 0.08" zaxis="0.34072 -0.93612 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray390" pos="0 0 0.08" zaxis="0.49810 -0.86273 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray391" pos="0 0 0.08" zaxis="0.64034 -0.76313 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray392" pos="0 0 0.08" zaxis="0.76313 -0.64034 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray393" pos="0 0 0.08" zaxis="0.86273 -0.49810 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray394" pos="0 0 0.08" zaxis="0.93612 -0.34072 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray395" pos="0 0 0.08" zaxis="0.98106 -0.17299 0.08716" size="0.003" group="3"/>
+      <site name="lidar_ray396" pos="0 0 0.08" zaxis="0.99255 0.00000 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray397" pos="0 0 0.08" zaxis="0.97747 0.17235 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray398" pos="0 0 0.08" zaxis="0.93269 0.33947 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray399" pos="0 0 0.08" zaxis="0.85957 0.49627 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray400" pos="0 0 0.08" zaxis="0.76033 0.63800 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray401" pos="0 0 0.08" zaxis="0.63800 0.76033 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray402" pos="0 0 0.08" zaxis="0.49627 0.85957 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray403" pos="0 0 0.08" zaxis="0.33947 0.93269 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray404" pos="0 0 0.08" zaxis="0.17235 0.97747 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray405" pos="0 0 0.08" zaxis="0.00000 0.99255 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray406" pos="0 0 0.08" zaxis="-0.17235 0.97747 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray407" pos="0 0 0.08" zaxis="-0.33947 0.93269 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray408" pos="0 0 0.08" zaxis="-0.49627 0.85957 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray409" pos="0 0 0.08" zaxis="-0.63800 0.76033 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray410" pos="0 0 0.08" zaxis="-0.76033 0.63800 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray411" pos="0 0 0.08" zaxis="-0.85957 0.49627 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray412" pos="0 0 0.08" zaxis="-0.93269 0.33947 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray413" pos="0 0 0.08" zaxis="-0.97747 0.17235 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray414" pos="0 0 0.08" zaxis="-0.99255 0.00000 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray415" pos="0 0 0.08" zaxis="-0.97747 -0.17235 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray416" pos="0 0 0.08" zaxis="-0.93269 -0.33947 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray417" pos="0 0 0.08" zaxis="-0.85957 -0.49627 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray418" pos="0 0 0.08" zaxis="-0.76033 -0.63800 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray419" pos="0 0 0.08" zaxis="-0.63800 -0.76033 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray420" pos="0 0 0.08" zaxis="-0.49627 -0.85957 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray421" pos="0 0 0.08" zaxis="-0.33947 -0.93269 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray422" pos="0 0 0.08" zaxis="-0.17235 -0.97747 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray423" pos="0 0 0.08" zaxis="-0.00000 -0.99255 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray424" pos="0 0 0.08" zaxis="0.17235 -0.97747 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray425" pos="0 0 0.08" zaxis="0.33947 -0.93269 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray426" pos="0 0 0.08" zaxis="0.49627 -0.85957 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray427" pos="0 0 0.08" zaxis="0.63800 -0.76033 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray428" pos="0 0 0.08" zaxis="0.76033 -0.63800 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray429" pos="0 0 0.08" zaxis="0.85957 -0.49627 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray430" pos="0 0 0.08" zaxis="0.93269 -0.33947 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray431" pos="0 0 0.08" zaxis="0.97747 -0.17235 0.12187" size="0.003" group="3"/>
+      <site name="lidar_ray432" pos="0 0 0.08" zaxis="0.98769 0.00000 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray433" pos="0 0 0.08" zaxis="0.97268 0.17151 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray434" pos="0 0 0.08" zaxis="0.92812 0.33781 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray435" pos="0 0 0.08" zaxis="0.85536 0.49384 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray436" pos="0 0 0.08" zaxis="0.75661 0.63487 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray437" pos="0 0 0.08" zaxis="0.63487 0.75661 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray438" pos="0 0 0.08" zaxis="0.49384 0.85536 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray439" pos="0 0 0.08" zaxis="0.33781 0.92812 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray440" pos="0 0 0.08" zaxis="0.17151 0.97268 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray441" pos="0 0 0.08" zaxis="0.00000 0.98769 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray442" pos="0 0 0.08" zaxis="-0.17151 0.97268 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray443" pos="0 0 0.08" zaxis="-0.33781 0.92812 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray444" pos="0 0 0.08" zaxis="-0.49384 0.85536 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray445" pos="0 0 0.08" zaxis="-0.63487 0.75661 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray446" pos="0 0 0.08" zaxis="-0.75661 0.63487 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray447" pos="0 0 0.08" zaxis="-0.85536 0.49384 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray448" pos="0 0 0.08" zaxis="-0.92812 0.33781 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray449" pos="0 0 0.08" zaxis="-0.97268 0.17151 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray450" pos="0 0 0.08" zaxis="-0.98769 0.00000 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray451" pos="0 0 0.08" zaxis="-0.97268 -0.17151 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray452" pos="0 0 0.08" zaxis="-0.92812 -0.33781 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray453" pos="0 0 0.08" zaxis="-0.85536 -0.49384 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray454" pos="0 0 0.08" zaxis="-0.75661 -0.63487 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray455" pos="0 0 0.08" zaxis="-0.63487 -0.75661 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray456" pos="0 0 0.08" zaxis="-0.49384 -0.85536 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray457" pos="0 0 0.08" zaxis="-0.33781 -0.92812 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray458" pos="0 0 0.08" zaxis="-0.17151 -0.97268 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray459" pos="0 0 0.08" zaxis="-0.00000 -0.98769 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray460" pos="0 0 0.08" zaxis="0.17151 -0.97268 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray461" pos="0 0 0.08" zaxis="0.33781 -0.92812 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray462" pos="0 0 0.08" zaxis="0.49384 -0.85536 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray463" pos="0 0 0.08" zaxis="0.63487 -0.75661 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray464" pos="0 0 0.08" zaxis="0.75661 -0.63487 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray465" pos="0 0 0.08" zaxis="0.85536 -0.49384 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray466" pos="0 0 0.08" zaxis="0.92812 -0.33781 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray467" pos="0 0 0.08" zaxis="0.97268 -0.17151 0.15643" size="0.003" group="3"/>
+      <site name="lidar_ray468" pos="0 0 0.08" zaxis="0.98163 0.00000 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray469" pos="0 0 0.08" zaxis="0.96671 0.17046 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray470" pos="0 0 0.08" zaxis="0.92243 0.33574 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray471" pos="0 0 0.08" zaxis="0.85011 0.49081 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray472" pos="0 0 0.08" zaxis="0.75197 0.63098 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray473" pos="0 0 0.08" zaxis="0.63098 0.75197 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray474" pos="0 0 0.08" zaxis="0.49081 0.85011 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray475" pos="0 0 0.08" zaxis="0.33574 0.92243 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray476" pos="0 0 0.08" zaxis="0.17046 0.96671 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray477" pos="0 0 0.08" zaxis="0.00000 0.98163 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray478" pos="0 0 0.08" zaxis="-0.17046 0.96671 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray479" pos="0 0 0.08" zaxis="-0.33574 0.92243 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray480" pos="0 0 0.08" zaxis="-0.49081 0.85011 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray481" pos="0 0 0.08" zaxis="-0.63098 0.75197 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray482" pos="0 0 0.08" zaxis="-0.75197 0.63098 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray483" pos="0 0 0.08" zaxis="-0.85011 0.49081 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray484" pos="0 0 0.08" zaxis="-0.92243 0.33574 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray485" pos="0 0 0.08" zaxis="-0.96671 0.17046 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray486" pos="0 0 0.08" zaxis="-0.98163 0.00000 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray487" pos="0 0 0.08" zaxis="-0.96671 -0.17046 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray488" pos="0 0 0.08" zaxis="-0.92243 -0.33574 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray489" pos="0 0 0.08" zaxis="-0.85011 -0.49081 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray490" pos="0 0 0.08" zaxis="-0.75197 -0.63098 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray491" pos="0 0 0.08" zaxis="-0.63098 -0.75197 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray492" pos="0 0 0.08" zaxis="-0.49081 -0.85011 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray493" pos="0 0 0.08" zaxis="-0.33574 -0.92243 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray494" pos="0 0 0.08" zaxis="-0.17046 -0.96671 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray495" pos="0 0 0.08" zaxis="-0.00000 -0.98163 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray496" pos="0 0 0.08" zaxis="0.17046 -0.96671 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray497" pos="0 0 0.08" zaxis="0.33574 -0.92243 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray498" pos="0 0 0.08" zaxis="0.49081 -0.85011 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray499" pos="0 0 0.08" zaxis="0.63098 -0.75197 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray500" pos="0 0 0.08" zaxis="0.75197 -0.63098 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray501" pos="0 0 0.08" zaxis="0.85011 -0.49081 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray502" pos="0 0 0.08" zaxis="0.92243 -0.33574 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray503" pos="0 0 0.08" zaxis="0.96671 -0.17046 0.19081" size="0.003" group="3"/>
+      <site name="lidar_ray504" pos="0 0 0.08" zaxis="0.97437 0.00000 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray505" pos="0 0 0.08" zaxis="0.95957 0.16920 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray506" pos="0 0 0.08" zaxis="0.91561 0.33325 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray507" pos="0 0 0.08" zaxis="0.84383 0.48719 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray508" pos="0 0 0.08" zaxis="0.74641 0.62631 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray509" pos="0 0 0.08" zaxis="0.62631 0.74641 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray510" pos="0 0 0.08" zaxis="0.48719 0.84383 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray511" pos="0 0 0.08" zaxis="0.33325 0.91561 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray512" pos="0 0 0.08" zaxis="0.16920 0.95957 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray513" pos="0 0 0.08" zaxis="0.00000 0.97437 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray514" pos="0 0 0.08" zaxis="-0.16920 0.95957 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray515" pos="0 0 0.08" zaxis="-0.33325 0.91561 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray516" pos="0 0 0.08" zaxis="-0.48719 0.84383 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray517" pos="0 0 0.08" zaxis="-0.62631 0.74641 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray518" pos="0 0 0.08" zaxis="-0.74641 0.62631 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray519" pos="0 0 0.08" zaxis="-0.84383 0.48719 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray520" pos="0 0 0.08" zaxis="-0.91561 0.33325 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray521" pos="0 0 0.08" zaxis="-0.95957 0.16920 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray522" pos="0 0 0.08" zaxis="-0.97437 0.00000 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray523" pos="0 0 0.08" zaxis="-0.95957 -0.16920 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray524" pos="0 0 0.08" zaxis="-0.91561 -0.33325 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray525" pos="0 0 0.08" zaxis="-0.84383 -0.48719 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray526" pos="0 0 0.08" zaxis="-0.74641 -0.62631 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray527" pos="0 0 0.08" zaxis="-0.62631 -0.74641 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray528" pos="0 0 0.08" zaxis="-0.48719 -0.84383 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray529" pos="0 0 0.08" zaxis="-0.33325 -0.91561 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray530" pos="0 0 0.08" zaxis="-0.16920 -0.95957 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray531" pos="0 0 0.08" zaxis="-0.00000 -0.97437 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray532" pos="0 0 0.08" zaxis="0.16920 -0.95957 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray533" pos="0 0 0.08" zaxis="0.33325 -0.91561 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray534" pos="0 0 0.08" zaxis="0.48719 -0.84383 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray535" pos="0 0 0.08" zaxis="0.62631 -0.74641 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray536" pos="0 0 0.08" zaxis="0.74641 -0.62631 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray537" pos="0 0 0.08" zaxis="0.84383 -0.48719 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray538" pos="0 0 0.08" zaxis="0.91561 -0.33325 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray539" pos="0 0 0.08" zaxis="0.95957 -0.16920 0.22495" size="0.003" group="3"/>
+      <site name="lidar_ray540" pos="0 0 0.08" zaxis="0.96593 0.00000 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray541" pos="0 0 0.08" zaxis="0.95125 0.16773 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray542" pos="0 0 0.08" zaxis="0.90767 0.33037 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray543" pos="0 0 0.08" zaxis="0.83652 0.48296 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray544" pos="0 0 0.08" zaxis="0.73994 0.62089 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray545" pos="0 0 0.08" zaxis="0.62089 0.73994 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray546" pos="0 0 0.08" zaxis="0.48296 0.83652 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray547" pos="0 0 0.08" zaxis="0.33037 0.90767 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray548" pos="0 0 0.08" zaxis="0.16773 0.95125 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray549" pos="0 0 0.08" zaxis="0.00000 0.96593 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray550" pos="0 0 0.08" zaxis="-0.16773 0.95125 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray551" pos="0 0 0.08" zaxis="-0.33037 0.90767 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray552" pos="0 0 0.08" zaxis="-0.48296 0.83652 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray553" pos="0 0 0.08" zaxis="-0.62089 0.73994 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray554" pos="0 0 0.08" zaxis="-0.73994 0.62089 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray555" pos="0 0 0.08" zaxis="-0.83652 0.48296 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray556" pos="0 0 0.08" zaxis="-0.90767 0.33037 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray557" pos="0 0 0.08" zaxis="-0.95125 0.16773 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray558" pos="0 0 0.08" zaxis="-0.96593 0.00000 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray559" pos="0 0 0.08" zaxis="-0.95125 -0.16773 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray560" pos="0 0 0.08" zaxis="-0.90767 -0.33037 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray561" pos="0 0 0.08" zaxis="-0.83652 -0.48296 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray562" pos="0 0 0.08" zaxis="-0.73994 -0.62089 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray563" pos="0 0 0.08" zaxis="-0.62089 -0.73994 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray564" pos="0 0 0.08" zaxis="-0.48296 -0.83652 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray565" pos="0 0 0.08" zaxis="-0.33037 -0.90767 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray566" pos="0 0 0.08" zaxis="-0.16773 -0.95125 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray567" pos="0 0 0.08" zaxis="-0.00000 -0.96593 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray568" pos="0 0 0.08" zaxis="0.16773 -0.95125 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray569" pos="0 0 0.08" zaxis="0.33037 -0.90767 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray570" pos="0 0 0.08" zaxis="0.48296 -0.83652 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray571" pos="0 0 0.08" zaxis="0.62089 -0.73994 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray572" pos="0 0 0.08" zaxis="0.73994 -0.62089 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray573" pos="0 0 0.08" zaxis="0.83652 -0.48296 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray574" pos="0 0 0.08" zaxis="0.90767 -0.33037 0.25882" size="0.003" group="3"/>
+      <site name="lidar_ray575" pos="0 0 0.08" zaxis="0.95125 -0.16773 0.25882" size="0.003" group="3"/>
+      <!-- sites for lidar -->
+      
+      
+      
+      <camera name="track" pos="0 -2 0.8" xyaxes="1 0 0 0 0.3 1" mode="trackcom" />
+      <body name="leg_front_left" pos="0.320569 0.0760018 -0.000221546" quat="-0.5 0.5 -0.5 0.5">
+        <joint axis="0 0 1" name="frontrlefthip" type="hinge" />
+        <inertial pos="0.00343497 0.0028114 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 -3.84855e-06 -8.26412e-07 -6.76357e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="collision" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="visual" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <geom type="mesh" class="collision" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <body name="upper_leg_front_left" pos="-0.01525 0 -0.055" quat="0.5 -0.5 0.5 -0.5">
+          <joint axis="0 0 1" name="frontleftleg" type="hinge" />
+          <inertial pos="-0.020679 -0.0010702 -0.0407258" mass="0.717988" fullinertia="0.00056483 0.0021393 0.00215695 1.93938e-05 -0.000279537 3.10116e-05" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.707107 -0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.707107 -0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0715" quat="0 -0 0.707107 -0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0715" quat="0 -0 0.707107 -0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="0 -0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 -0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <body name="lower_leg_front_left" pos="-0.1625 -0 -0.0485" quat="0 0.707107 -0.707107 0">
+            <joint axis="0 0 1" name="frontleftknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="-0 -0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="-0 -0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="-0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="-0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+          </body>
+        </body>
+      </body>
+      <body name="leg_back_left" pos="-0.321431 0.0760018 -0.000221546" quat="0.5 0.5 -0.5 -0.5">
+        <joint axis="0 0 1" name="backlefthip" type="hinge" />
+        <inertial pos="0.00343497 -0.00281139 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 3.84856e-06 -8.26407e-07 6.76349e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="collision" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="visual" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <geom type="mesh" class="collision" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <body name="upper_leg_back_left" pos="-0.01525 -0 -0.055" quat="0.5 0.5 0.5 0.5">
+          <joint axis="0 0 1" name="backleftleg" type="hinge" />
+          <inertial pos="-0.020679 -0.0010702 -0.0407258" mass="0.717988" fullinertia="0.00056483 0.0021393 0.00215695 1.93938e-05 -0.000279537 3.10116e-05" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0505" quat="0 1 0 -0" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0525" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0208___thigh_plate_b" material="dog_25_p_0208___thigh_plate_b_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0595" quat="0 0.707107 0.707107 -0" mesh="od22_bearing__2" material="od22_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.707107 0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.707107 0 0 0.707107" mesh="dog_25_p_0206___hip_pulley___test__2" material="dog_25_p_0206___hip_pulley___test__2_material" />
+          <geom type="mesh" class="visual" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 -0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0.1625 -0 -0.0685" quat="0.707107 -0 -0 -0.707107" mesh="od27_bearing__2" material="od27_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0580121 0.0189175 -0.0715" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0202___belt_tensioner_clamp__2" material="dog_25_p_0202___belt_tensioner_clamp__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.071" quat="0 -0 -0 -1" mesh="od37_bearing__3" material="od37_bearing__3_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="collision" pos="-0.0510121 0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner__2" material="dog_25_p_0203___belt_tensioner__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0715" quat="0 0 -0.707107 0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0715" quat="0 0 -0.707107 0.707107" mesh="dog_25_p_0204___bearing_retainer_cap__2" material="dog_25_p_0204___bearing_retainer_cap__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0595" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0205___mid_thigh_structure__2" material="dog_25_p_0205___mid_thigh_structure__2_material" />
+          <geom type="mesh" class="visual" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="collision" pos="-0 -0 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a__2" material="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.005" quat="1 0 0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.005" quat="1 0 0 -0" mesh="dog_25_p_0401___hip_plate__2" material="dog_25_p_0401___hip_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate__2" material="dog_25_p_0402___connector_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="0 0 -1 0" mesh="dog_25_p_0403___knee_plate__2" material="dog_25_p_0403___knee_plate__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__5" material="cubemars_ak60_6__5_material" />
+          <body name="lower_leg_back_left" pos="-0.1625 -0 -0.0485" quat="0 0.707107 -0.707107 0">
+            <joint axis="0 0 1" name="backleftknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 -1 0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 -0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 -0.707107 0 -0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 -1 0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+          </body>
+        </body>
+      </body>
+      <body name="leg_front_right" pos="0.320569 -0.0739982 -0.000221546" quat="0.5 0.5 0.5 0.5">
+        <joint axis="0 0 1" name="frontrighthip" type="hinge" />
+        <inertial pos="0.00343497 -0.00281139 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 3.84856e-06 -8.26407e-07 6.76349e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="collision" pos="0.0045 -0 -0.055" quat="0.5 -0.5 -0.5 -0.5" mesh="cubemars_ak60_6__2" material="cubemars_ak60_6__2_material" />
+        <geom type="mesh" class="visual" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <geom type="mesh" class="collision" pos="0.01375 -0 -0.055" quat="0 1 0 0" mesh="dog_25_p_0405___main_mount" material="dog_25_p_0405___main_mount_material" />
+        <body name="upper_leg_front_right" pos="-0.01525 -0 -0.055" quat="0.5 -0.5 0.5 -0.5">
+          <joint axis="0 0 1" name="frontrightleg" type="hinge" />
+          <inertial pos="0.0206704 -0.00145764 -0.0406901" mass="0.718171" fullinertia="0.000563199 0.00213823 0.00215624 -1.81801e-05 0.000278434 2.57488e-05" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.015" quat="1 0 -0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.015" quat="1 0 -0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.02925" quat="0 0 -0.707107 -0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.071" quat="0 1 0 0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.071" quat="0 1 0 0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.005" quat="1 -0 -0 -0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="1 -0 0 0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="1 -0 0 0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.015" quat="0 -0 -1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.015" quat="0 -0 -1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="visual" pos="0.0440121 -0.0189175 -0.0595" quat="0 0.707107 -0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.0440121 -0.0189175 -0.0595" quat="0 0.707107 -0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0685" quat="1 -0 0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0685" quat="1 -0 0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="collision" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0505" quat="1 -0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0505" quat="1 -0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <body name="lower_leg_front_right" pos="0.1625 0 -0.0705" quat="0.707107 -0 -0 -0.707107">
+            <joint axis="0 0 1" name="frontrightknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 -1 0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="0 0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 -1 0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+          </body>
+        </body>
+      </body>
+      <body name="leg_back_right" pos="-0.321431 -0.0739982 -0.000221546" quat="0.5 -0.5 -0.5 0.5">
+        <joint axis="0 0 1" name="backrighthip" type="hinge" />
+        <inertial pos="0.00343497 0.0028114 -0.0555153" mass="0.466897" fullinertia="0.000444381 0.000307054 0.000236528 -3.84855e-06 -8.26412e-07 -6.76357e-07" />
+        <geom type="mesh" class="visual" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="collision" pos="0.0045 0 -0.055" quat="0.5 0.5 0.5 -0.5" mesh="cubemars_ak60_6__4" material="cubemars_ak60_6__4_material" />
+        <geom type="mesh" class="visual" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <geom type="mesh" class="collision" pos="0.01375 0 -0.055" quat="1 0 0 0" mesh="dog_25_p_0405___main_mount_mirrored" material="dog_25_p_0405___main_mount_mirrored_material" />
+        <body name="upper_leg_back_right" pos="-0.01525 0 -0.055" quat="0.5 0.5 0.5 0.5">
+          <joint axis="0 0 1" name="backrightleg" type="hinge" />
+          <inertial pos="0.0206704 -0.00145764 -0.0406901" mass="0.718171" fullinertia="0.000563199 0.00213823 0.00215624 -1.81801e-05 0.000278434 2.57488e-05" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0525" quat="0.5 -0.5 0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored" material="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0525" quat="0.5 0.5 0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.02925" quat="0 -0 0.707107 0.707107" mesh="cubemars_ak60_6__3" material="cubemars_ak60_6__3_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.071" quat="0 1 -0 -0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.071" quat="0 1 -0 -0" mesh="od37_bearing__2" material="od37_bearing__2_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.005" quat="1 -0 -0 0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.005" quat="1 -0 -0 0" mesh="dog_25_p_0401___hip_plate" material="dog_25_p_0401___hip_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="1 -0 0 -0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="1 -0 0 -0" mesh="dog_25_p_0206___hip_pulley___test" material="dog_25_p_0206___hip_pulley___test_material" />
+          <geom type="mesh" class="visual" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="collision" pos="0 0 -0.01" quat="1 -0 0 0" mesh="dog_25_p_0402___connector_plate" material="dog_25_p_0402___connector_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.015" quat="0 0 1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.015" quat="0 0 1 0" mesh="dog_25_p_0403___knee_plate" material="dog_25_p_0403___knee_plate_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0595" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0205___mid_thigh_structure" material="dog_25_p_0205___mid_thigh_structure_material" />
+          <geom type="mesh" class="visual" pos="0.0440121 -0.0189175 -0.0595" quat="0 -0.707107 0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.0440121 -0.0189175 -0.0595" quat="0 -0.707107 0.707107 0" mesh="od22_bearing" material="od22_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0685" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0685" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="collision" pos="0.0580121 -0.0189175 -0.0475" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0202___belt_tensioner_clamp" material="dog_25_p_0202___belt_tensioner_clamp_material" />
+          <geom type="mesh" class="visual" pos="0.1625 0 -0.0505" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="collision" pos="0.1625 0 -0.0505" quat="1 0 -0 -0" mesh="od27_bearing" material="od27_bearing_material" />
+          <geom type="mesh" class="visual" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="collision" pos="0.0510121 -0.0189175 -0.0665" quat="0.5 -0.5 -0.5 -0.5" mesh="dog_25_p_0203___belt_tensioner" material="dog_25_p_0203___belt_tensioner_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0665" quat="0.5 0.5 -0.5 0.5" mesh="dog_25_p_0207___upper_leg___thigh_plate_a" material="dog_25_p_0207___upper_leg___thigh_plate_a_material" />
+          <geom type="mesh" class="visual" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <geom type="mesh" class="collision" pos="-0 0 -0.0715" quat="0.5 -0.5 0.5 -0.5" mesh="dog_25_p_0204___bearing_retainer_cap" material="dog_25_p_0204___bearing_retainer_cap_material" />
+          <body name="lower_leg_back_right" pos="0.1625 0 -0.0705" quat="0.707107 0 0 -0.707107">
+            <joint axis="0 0 1" name="backrightknee" type="hinge" />
+            <inertial pos="-0.0346585 0.0637987 0.00610529" mass="0.523124" fullinertia="0.000663626 0.000158554 0.000747476 0.000151828 -1.35567e-05 1.36699e-05" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 0.0289" quat="0 1 -0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 0.0289" quat="0 1 -0 0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.035 -0.002" quat="0 1 -0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.035 -0.002" quat="0 1 -0 -0" mesh="dog_25_p_0303___knee_plate" material="dog_25_p_0303___knee_plate_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0301___foot" material="dog_25_p_0301___foot_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1855 0.0109" quat="0 -0.707107 0 0.707107" mesh="dog_25_p_0305___calf_rod" material="dog_25_p_0305___calf_rod_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.1995 0.0109" quat="0.707107 0 0.707107 -0" mesh="9541k83_no_threads_threaded_stud_bumper" material="9541k83_no_threads_threaded_stud_bumper_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.011" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy" material="dog_25_p_0302___knee_joint___copy_material" />
+            <geom type="mesh" class="visual" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="collision" pos="-0.04 0.0695 0.0109" quat="0 0.707107 -0 0.707107" mesh="dog_25_p_0302___knee_joint___copy__2" material="dog_25_p_0302___knee_joint___copy__2_material" />
+            <geom type="mesh" class="visual" pos="0 -0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="collision" pos="0 -0 0.011" quat="0 1 -0 -0" mesh="dog_25_p_0304___knee_pulley" material="dog_25_p_0304___knee_pulley_material" />
+            <geom type="mesh" class="visual" pos="0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="collision" pos="0 -0 0.011" quat="0 1 0 0" mesh="dog_25_p_0304___knee_pulley__2" material="dog_25_p_0304___knee_pulley__2_material" />
+            <geom type="mesh" class="visual" pos="-0 0 0.0109" quat="0 1 -0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+            <geom type="mesh" class="collision" pos="-0 0 0.0109" quat="0 1 -0 0" mesh="dog_25_p_0304___knee_pulley__3" material="dog_25_p_0304___knee_pulley__3_material" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <asset>
+    <mesh file="dog_25_p_0205___mid_thigh_structure.stl" />
+    <mesh file="pelvis___tailbone.stl" />
+    <mesh file="part_1__11.stl" />
+    <mesh file="dog_25_p_0302___knee_joint___copy.stl" />
+    <mesh file="dog_25_p_0302___knee_joint___copy__2.stl" />
+    <mesh file="od37_bearing__2.stl" />
+    <mesh file="part_1__2.stl" />
+    <mesh file="part_1_mirrored.stl" />
+    <mesh file="cubemars_ak60_6__4.stl" />
+    <mesh file="dog_25_p_0202___belt_tensioner_clamp__2.stl" />
+    <mesh file="dog_25_p_0402___connector_plate__2.stl" />
+    <mesh file="cubemars_ak60_6__5.stl" />
+    <mesh file="dog_25_p_0203___belt_tensioner__2.stl" />
+    <mesh file="od22_bearing.stl" />
+    <mesh file="od37_bearing.stl" />
+    <mesh file="dog_25_p_0405___main_mount.stl" />
+    <mesh file="dog_25_p_0202___belt_tensioner_clamp.stl" />
+    <mesh file="od27_bearing__2.stl" />
+    <mesh file="dog_25_p_0401___hip_plate__2.stl" />
+    <mesh file="dog_25_p_0304___knee_pulley.stl" />
+    <mesh file="part_1__9.stl" />
+    <mesh file="part_1__8.stl" />
+    <mesh file="od37_bearing__3.stl" />
+    <mesh file="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored.stl" />
+    <mesh file="dog_25_p_0403___knee_plate__2.stl" />
+    <mesh file="part_2_mirrored.stl" />
+    <mesh file="dog_25_p_0204___bearing_retainer_cap__2.stl" />
+    <mesh file="dog_25_p_0303___knee_plate.stl" />
+    <mesh file="part_1_mirrored__2.stl" />
+    <mesh file="dog_25_p_0207___upper_leg___thigh_plate_a.stl" />
+    <mesh file="9541k83_no_threads_threaded_stud_bumper.stl" />
+    <mesh file="part_1__4.stl" />
+    <mesh file="part_1.stl" />
+    <mesh file="part_1__5.stl" />
+    <mesh file="dog_25_p_0301___foot.stl" />
+    <mesh file="dog_25_p_0405___main_mount_mirrored.stl" />
+    <mesh file="cubemars_ak60_6.stl" />
+    <mesh file="dog_25_p_0401___hip_plate.stl" />
+    <mesh file="dog_25_p_0304___knee_pulley__2.stl" />
+    <mesh file="dog_25_p_0208___thigh_plate_b.stl" />
+    <mesh file="dog_25_p_0403___knee_plate.stl" />
+    <mesh file="dog_25_p_0206___hip_pulley___test.stl" />
+    <mesh file="dog_25_p_0305___calf_rod.stl" />
+    <mesh file="cubemars_ak60_6__3.stl" />
+    <mesh file="od22_bearing__2.stl" />
+    <mesh file="dog_25_p_0207___upper_leg___thigh_plate_a__2.stl" />
+    <mesh file="part_2.stl" />
+    <mesh file="part_1__6.stl" />
+    <mesh file="dog_25_p_0203___belt_tensioner.stl" />
+    <mesh file="dog_25_p_0205___mid_thigh_structure__2.stl" />
+    <mesh file="part_1__10.stl" />
+    <mesh file="part_1__3.stl" />
+    <mesh file="od27_bearing.stl" />
+    <mesh file="part_1__7.stl" />
+    <mesh file="dog_25_p_0402___connector_plate.stl" />
+    <mesh file="cubemars_ak60_6__2.stl" />
+    <mesh file="dog_25_p_0204___bearing_retainer_cap.stl" />
+    <mesh file="dog_25_p_0304___knee_pulley__3.stl" />
+    <mesh file="dog_25_p_0206___hip_pulley___test__2.stl" />
+    <mesh file="pelvis___motor_plate.stl" />
+    <material name="part_1_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="part_1__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__3_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__4_material" rgba="1 1 1 1" />
+    <material name="od37_bearing_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="part_1__5_material" rgba="1 1 1 1" />
+    <material name="part_1__6_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__7_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="part_1__8_material" rgba="0.372549 0.654902 0.239216 1" />
+    <material name="part_1__9_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__10_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1__11_material" rgba="0.372549 0.654902 0.239216 1" />
+    <material name="cubemars_ak60_6_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="pelvis___tailbone_material" rgba="1 1 1 1" />
+    <material name="pelvis___motor_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="part_1_mirrored_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_2_mirrored_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="part_1_mirrored__2_material" rgba="1 1 1 1" />
+    <material name="cubemars_ak60_6__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0405___main_mount_material" rgba="1 1 1 1" />
+    <material name="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0203___belt_tensioner_material" rgba="1 0 0 1" />
+    <material name="dog_25_p_0402___connector_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="cubemars_ak60_6__3_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="od37_bearing__2_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0401___hip_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0206___hip_pulley___test_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0403___knee_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0205___mid_thigh_structure_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="od22_bearing_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="od27_bearing_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0202___belt_tensioner_clamp_material" rgba="1 0 0 1" />
+    <material name="dog_25_p_0207___upper_leg___thigh_plate_a_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0204___bearing_retainer_cap_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0303___knee_plate_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0301___foot_material" rgba="0.501961 0 0 1" />
+    <material name="dog_25_p_0305___calf_rod_material" rgba="0 0 0 0.501961" />
+    <material name="9541k83_no_threads_threaded_stud_bumper_material" rgba="0.776471 0.756863 0.737255 1" />
+    <material name="dog_25_p_0302___knee_joint___copy_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0302___knee_joint___copy__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0304___knee_pulley_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0304___knee_pulley__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0304___knee_pulley__3_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="cubemars_ak60_6__4_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0405___main_mount_mirrored_material" rgba="1 1 1 1" />
+    <material name="od27_bearing__2_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0208___thigh_plate_b_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="od22_bearing__2_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0206___hip_pulley___test__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0202___belt_tensioner_clamp__2_material" rgba="1 0 0 1" />
+    <material name="od37_bearing__3_material" rgba="0.639216 0.666667 0.678431 1" />
+    <material name="dog_25_p_0203___belt_tensioner__2_material" rgba="1 0 0 1" />
+    <material name="dog_25_p_0204___bearing_retainer_cap__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0205___mid_thigh_structure__2_material" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="dog_25_p_0207___upper_leg___thigh_plate_a__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0401___hip_plate__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0402___connector_plate__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="dog_25_p_0403___knee_plate__2_material" rgba="0.752941 0.752941 0.752941 1" />
+    <material name="cubemars_ak60_6__5_material" rgba="0.25098 0.25098 0.25098 1" />
+  </asset>
+  <actuator>
+    <position class="testudogumd" name="frontrlefthip" joint="frontrlefthip" />
+    <position class="testudogumd" name="frontleftleg" joint="frontleftleg" />
+    <position class="testudogumd" name="frontleftknee" joint="frontleftknee" />
+    <position class="testudogumd" name="backlefthip" joint="backlefthip" />
+    <position class="testudogumd" name="backleftleg" joint="backleftleg" />
+    <position class="testudogumd" name="backleftknee" joint="backleftknee" />
+    <position class="testudogumd" name="frontrighthip" joint="frontrighthip" />
+    <position class="testudogumd" name="frontrightleg" joint="frontrightleg" />
+    <position class="testudogumd" name="frontrightknee" joint="frontrightknee" />
+    <position class="testudogumd" name="backrighthip" joint="backrighthip" />
+    <position class="testudogumd" name="backrightleg" joint="backrightleg" />
+    <position class="testudogumd" name="backrightknee" joint="backrightknee" />
+  </actuator>
+  <sensor>
+      <!-- range finder for lidar-->
+      <rangefinder site="lidar_ray0" name="lidar_range0"/>
+      <rangefinder site="lidar_ray1" name="lidar_range1"/>
+      <rangefinder site="lidar_ray2" name="lidar_range2"/>
+      <rangefinder site="lidar_ray3" name="lidar_range3"/>
+      <rangefinder site="lidar_ray4" name="lidar_range4"/>
+      <rangefinder site="lidar_ray5" name="lidar_range5"/>
+      <rangefinder site="lidar_ray6" name="lidar_range6"/>
+      <rangefinder site="lidar_ray7" name="lidar_range7"/>
+      <rangefinder site="lidar_ray8" name="lidar_range8"/>
+      <rangefinder site="lidar_ray9" name="lidar_range9"/>
+      <rangefinder site="lidar_ray10" name="lidar_range10"/>
+      <rangefinder site="lidar_ray11" name="lidar_range11"/>
+      <rangefinder site="lidar_ray12" name="lidar_range12"/>
+      <rangefinder site="lidar_ray13" name="lidar_range13"/>
+      <rangefinder site="lidar_ray14" name="lidar_range14"/>
+      <rangefinder site="lidar_ray15" name="lidar_range15"/>
+      <rangefinder site="lidar_ray16" name="lidar_range16"/>
+      <rangefinder site="lidar_ray17" name="lidar_range17"/>
+      <rangefinder site="lidar_ray18" name="lidar_range18"/>
+      <rangefinder site="lidar_ray19" name="lidar_range19"/>
+      <rangefinder site="lidar_ray20" name="lidar_range20"/>
+      <rangefinder site="lidar_ray21" name="lidar_range21"/>
+      <rangefinder site="lidar_ray22" name="lidar_range22"/>
+      <rangefinder site="lidar_ray23" name="lidar_range23"/>
+      <rangefinder site="lidar_ray24" name="lidar_range24"/>
+      <rangefinder site="lidar_ray25" name="lidar_range25"/>
+      <rangefinder site="lidar_ray26" name="lidar_range26"/>
+      <rangefinder site="lidar_ray27" name="lidar_range27"/>
+      <rangefinder site="lidar_ray28" name="lidar_range28"/>
+      <rangefinder site="lidar_ray29" name="lidar_range29"/>
+      <rangefinder site="lidar_ray30" name="lidar_range30"/>
+      <rangefinder site="lidar_ray31" name="lidar_range31"/>
+      <rangefinder site="lidar_ray32" name="lidar_range32"/>
+      <rangefinder site="lidar_ray33" name="lidar_range33"/>
+      <rangefinder site="lidar_ray34" name="lidar_range34"/>
+      <rangefinder site="lidar_ray35" name="lidar_range35"/>
+      <rangefinder site="lidar_ray36" name="lidar_range36"/>
+      <rangefinder site="lidar_ray37" name="lidar_range37"/>
+      <rangefinder site="lidar_ray38" name="lidar_range38"/>
+      <rangefinder site="lidar_ray39" name="lidar_range39"/>
+      <rangefinder site="lidar_ray40" name="lidar_range40"/>
+      <rangefinder site="lidar_ray41" name="lidar_range41"/>
+      <rangefinder site="lidar_ray42" name="lidar_range42"/>
+      <rangefinder site="lidar_ray43" name="lidar_range43"/>
+      <rangefinder site="lidar_ray44" name="lidar_range44"/>
+      <rangefinder site="lidar_ray45" name="lidar_range45"/>
+      <rangefinder site="lidar_ray46" name="lidar_range46"/>
+      <rangefinder site="lidar_ray47" name="lidar_range47"/>
+      <rangefinder site="lidar_ray48" name="lidar_range48"/>
+      <rangefinder site="lidar_ray49" name="lidar_range49"/>
+      <rangefinder site="lidar_ray50" name="lidar_range50"/>
+      <rangefinder site="lidar_ray51" name="lidar_range51"/>
+      <rangefinder site="lidar_ray52" name="lidar_range52"/>
+      <rangefinder site="lidar_ray53" name="lidar_range53"/>
+      <rangefinder site="lidar_ray54" name="lidar_range54"/>
+      <rangefinder site="lidar_ray55" name="lidar_range55"/>
+      <rangefinder site="lidar_ray56" name="lidar_range56"/>
+      <rangefinder site="lidar_ray57" name="lidar_range57"/>
+      <rangefinder site="lidar_ray58" name="lidar_range58"/>
+      <rangefinder site="lidar_ray59" name="lidar_range59"/>
+      <rangefinder site="lidar_ray60" name="lidar_range60"/>
+      <rangefinder site="lidar_ray61" name="lidar_range61"/>
+      <rangefinder site="lidar_ray62" name="lidar_range62"/>
+      <rangefinder site="lidar_ray63" name="lidar_range63"/>
+      <rangefinder site="lidar_ray64" name="lidar_range64"/>
+      <rangefinder site="lidar_ray65" name="lidar_range65"/>
+      <rangefinder site="lidar_ray66" name="lidar_range66"/>
+      <rangefinder site="lidar_ray67" name="lidar_range67"/>
+      <rangefinder site="lidar_ray68" name="lidar_range68"/>
+      <rangefinder site="lidar_ray69" name="lidar_range69"/>
+      <rangefinder site="lidar_ray70" name="lidar_range70"/>
+      <rangefinder site="lidar_ray71" name="lidar_range71"/>
+      <rangefinder site="lidar_ray72" name="lidar_range72"/>
+      <rangefinder site="lidar_ray73" name="lidar_range73"/>
+      <rangefinder site="lidar_ray74" name="lidar_range74"/>
+      <rangefinder site="lidar_ray75" name="lidar_range75"/>
+      <rangefinder site="lidar_ray76" name="lidar_range76"/>
+      <rangefinder site="lidar_ray77" name="lidar_range77"/>
+      <rangefinder site="lidar_ray78" name="lidar_range78"/>
+      <rangefinder site="lidar_ray79" name="lidar_range79"/>
+      <rangefinder site="lidar_ray80" name="lidar_range80"/>
+      <rangefinder site="lidar_ray81" name="lidar_range81"/>
+      <rangefinder site="lidar_ray82" name="lidar_range82"/>
+      <rangefinder site="lidar_ray83" name="lidar_range83"/>
+      <rangefinder site="lidar_ray84" name="lidar_range84"/>
+      <rangefinder site="lidar_ray85" name="lidar_range85"/>
+      <rangefinder site="lidar_ray86" name="lidar_range86"/>
+      <rangefinder site="lidar_ray87" name="lidar_range87"/>
+      <rangefinder site="lidar_ray88" name="lidar_range88"/>
+      <rangefinder site="lidar_ray89" name="lidar_range89"/>
+      <rangefinder site="lidar_ray90" name="lidar_range90"/>
+      <rangefinder site="lidar_ray91" name="lidar_range91"/>
+      <rangefinder site="lidar_ray92" name="lidar_range92"/>
+      <rangefinder site="lidar_ray93" name="lidar_range93"/>
+      <rangefinder site="lidar_ray94" name="lidar_range94"/>
+      <rangefinder site="lidar_ray95" name="lidar_range95"/>
+      <rangefinder site="lidar_ray96" name="lidar_range96"/>
+      <rangefinder site="lidar_ray97" name="lidar_range97"/>
+      <rangefinder site="lidar_ray98" name="lidar_range98"/>
+      <rangefinder site="lidar_ray99" name="lidar_range99"/>
+      <rangefinder site="lidar_ray100" name="lidar_range100"/>
+      <rangefinder site="lidar_ray101" name="lidar_range101"/>
+      <rangefinder site="lidar_ray102" name="lidar_range102"/>
+      <rangefinder site="lidar_ray103" name="lidar_range103"/>
+      <rangefinder site="lidar_ray104" name="lidar_range104"/>
+      <rangefinder site="lidar_ray105" name="lidar_range105"/>
+      <rangefinder site="lidar_ray106" name="lidar_range106"/>
+      <rangefinder site="lidar_ray107" name="lidar_range107"/>
+      <rangefinder site="lidar_ray108" name="lidar_range108"/>
+      <rangefinder site="lidar_ray109" name="lidar_range109"/>
+      <rangefinder site="lidar_ray110" name="lidar_range110"/>
+      <rangefinder site="lidar_ray111" name="lidar_range111"/>
+      <rangefinder site="lidar_ray112" name="lidar_range112"/>
+      <rangefinder site="lidar_ray113" name="lidar_range113"/>
+      <rangefinder site="lidar_ray114" name="lidar_range114"/>
+      <rangefinder site="lidar_ray115" name="lidar_range115"/>
+      <rangefinder site="lidar_ray116" name="lidar_range116"/>
+      <rangefinder site="lidar_ray117" name="lidar_range117"/>
+      <rangefinder site="lidar_ray118" name="lidar_range118"/>
+      <rangefinder site="lidar_ray119" name="lidar_range119"/>
+      <rangefinder site="lidar_ray120" name="lidar_range120"/>
+      <rangefinder site="lidar_ray121" name="lidar_range121"/>
+      <rangefinder site="lidar_ray122" name="lidar_range122"/>
+      <rangefinder site="lidar_ray123" name="lidar_range123"/>
+      <rangefinder site="lidar_ray124" name="lidar_range124"/>
+      <rangefinder site="lidar_ray125" name="lidar_range125"/>
+      <rangefinder site="lidar_ray126" name="lidar_range126"/>
+      <rangefinder site="lidar_ray127" name="lidar_range127"/>
+      <rangefinder site="lidar_ray128" name="lidar_range128"/>
+      <rangefinder site="lidar_ray129" name="lidar_range129"/>
+      <rangefinder site="lidar_ray130" name="lidar_range130"/>
+      <rangefinder site="lidar_ray131" name="lidar_range131"/>
+      <rangefinder site="lidar_ray132" name="lidar_range132"/>
+      <rangefinder site="lidar_ray133" name="lidar_range133"/>
+      <rangefinder site="lidar_ray134" name="lidar_range134"/>
+      <rangefinder site="lidar_ray135" name="lidar_range135"/>
+      <rangefinder site="lidar_ray136" name="lidar_range136"/>
+      <rangefinder site="lidar_ray137" name="lidar_range137"/>
+      <rangefinder site="lidar_ray138" name="lidar_range138"/>
+      <rangefinder site="lidar_ray139" name="lidar_range139"/>
+      <rangefinder site="lidar_ray140" name="lidar_range140"/>
+      <rangefinder site="lidar_ray141" name="lidar_range141"/>
+      <rangefinder site="lidar_ray142" name="lidar_range142"/>
+      <rangefinder site="lidar_ray143" name="lidar_range143"/>
+      <rangefinder site="lidar_ray144" name="lidar_range144"/>
+      <rangefinder site="lidar_ray145" name="lidar_range145"/>
+      <rangefinder site="lidar_ray146" name="lidar_range146"/>
+      <rangefinder site="lidar_ray147" name="lidar_range147"/>
+      <rangefinder site="lidar_ray148" name="lidar_range148"/>
+      <rangefinder site="lidar_ray149" name="lidar_range149"/>
+      <rangefinder site="lidar_ray150" name="lidar_range150"/>
+      <rangefinder site="lidar_ray151" name="lidar_range151"/>
+      <rangefinder site="lidar_ray152" name="lidar_range152"/>
+      <rangefinder site="lidar_ray153" name="lidar_range153"/>
+      <rangefinder site="lidar_ray154" name="lidar_range154"/>
+      <rangefinder site="lidar_ray155" name="lidar_range155"/>
+      <rangefinder site="lidar_ray156" name="lidar_range156"/>
+      <rangefinder site="lidar_ray157" name="lidar_range157"/>
+      <rangefinder site="lidar_ray158" name="lidar_range158"/>
+      <rangefinder site="lidar_ray159" name="lidar_range159"/>
+      <rangefinder site="lidar_ray160" name="lidar_range160"/>
+      <rangefinder site="lidar_ray161" name="lidar_range161"/>
+      <rangefinder site="lidar_ray162" name="lidar_range162"/>
+      <rangefinder site="lidar_ray163" name="lidar_range163"/>
+      <rangefinder site="lidar_ray164" name="lidar_range164"/>
+      <rangefinder site="lidar_ray165" name="lidar_range165"/>
+      <rangefinder site="lidar_ray166" name="lidar_range166"/>
+      <rangefinder site="lidar_ray167" name="lidar_range167"/>
+      <rangefinder site="lidar_ray168" name="lidar_range168"/>
+      <rangefinder site="lidar_ray169" name="lidar_range169"/>
+      <rangefinder site="lidar_ray170" name="lidar_range170"/>
+      <rangefinder site="lidar_ray171" name="lidar_range171"/>
+      <rangefinder site="lidar_ray172" name="lidar_range172"/>
+      <rangefinder site="lidar_ray173" name="lidar_range173"/>
+      <rangefinder site="lidar_ray174" name="lidar_range174"/>
+      <rangefinder site="lidar_ray175" name="lidar_range175"/>
+      <rangefinder site="lidar_ray176" name="lidar_range176"/>
+      <rangefinder site="lidar_ray177" name="lidar_range177"/>
+      <rangefinder site="lidar_ray178" name="lidar_range178"/>
+      <rangefinder site="lidar_ray179" name="lidar_range179"/>
+      <rangefinder site="lidar_ray180" name="lidar_range180"/>
+      <rangefinder site="lidar_ray181" name="lidar_range181"/>
+      <rangefinder site="lidar_ray182" name="lidar_range182"/>
+      <rangefinder site="lidar_ray183" name="lidar_range183"/>
+      <rangefinder site="lidar_ray184" name="lidar_range184"/>
+      <rangefinder site="lidar_ray185" name="lidar_range185"/>
+      <rangefinder site="lidar_ray186" name="lidar_range186"/>
+      <rangefinder site="lidar_ray187" name="lidar_range187"/>
+      <rangefinder site="lidar_ray188" name="lidar_range188"/>
+      <rangefinder site="lidar_ray189" name="lidar_range189"/>
+      <rangefinder site="lidar_ray190" name="lidar_range190"/>
+      <rangefinder site="lidar_ray191" name="lidar_range191"/>
+      <rangefinder site="lidar_ray192" name="lidar_range192"/>
+      <rangefinder site="lidar_ray193" name="lidar_range193"/>
+      <rangefinder site="lidar_ray194" name="lidar_range194"/>
+      <rangefinder site="lidar_ray195" name="lidar_range195"/>
+      <rangefinder site="lidar_ray196" name="lidar_range196"/>
+      <rangefinder site="lidar_ray197" name="lidar_range197"/>
+      <rangefinder site="lidar_ray198" name="lidar_range198"/>
+      <rangefinder site="lidar_ray199" name="lidar_range199"/>
+      <rangefinder site="lidar_ray200" name="lidar_range200"/>
+      <rangefinder site="lidar_ray201" name="lidar_range201"/>
+      <rangefinder site="lidar_ray202" name="lidar_range202"/>
+      <rangefinder site="lidar_ray203" name="lidar_range203"/>
+      <rangefinder site="lidar_ray204" name="lidar_range204"/>
+      <rangefinder site="lidar_ray205" name="lidar_range205"/>
+      <rangefinder site="lidar_ray206" name="lidar_range206"/>
+      <rangefinder site="lidar_ray207" name="lidar_range207"/>
+      <rangefinder site="lidar_ray208" name="lidar_range208"/>
+      <rangefinder site="lidar_ray209" name="lidar_range209"/>
+      <rangefinder site="lidar_ray210" name="lidar_range210"/>
+      <rangefinder site="lidar_ray211" name="lidar_range211"/>
+      <rangefinder site="lidar_ray212" name="lidar_range212"/>
+      <rangefinder site="lidar_ray213" name="lidar_range213"/>
+      <rangefinder site="lidar_ray214" name="lidar_range214"/>
+      <rangefinder site="lidar_ray215" name="lidar_range215"/>
+      <rangefinder site="lidar_ray216" name="lidar_range216"/>
+      <rangefinder site="lidar_ray217" name="lidar_range217"/>
+      <rangefinder site="lidar_ray218" name="lidar_range218"/>
+      <rangefinder site="lidar_ray219" name="lidar_range219"/>
+      <rangefinder site="lidar_ray220" name="lidar_range220"/>
+      <rangefinder site="lidar_ray221" name="lidar_range221"/>
+      <rangefinder site="lidar_ray222" name="lidar_range222"/>
+      <rangefinder site="lidar_ray223" name="lidar_range223"/>
+      <rangefinder site="lidar_ray224" name="lidar_range224"/>
+      <rangefinder site="lidar_ray225" name="lidar_range225"/>
+      <rangefinder site="lidar_ray226" name="lidar_range226"/>
+      <rangefinder site="lidar_ray227" name="lidar_range227"/>
+      <rangefinder site="lidar_ray228" name="lidar_range228"/>
+      <rangefinder site="lidar_ray229" name="lidar_range229"/>
+      <rangefinder site="lidar_ray230" name="lidar_range230"/>
+      <rangefinder site="lidar_ray231" name="lidar_range231"/>
+      <rangefinder site="lidar_ray232" name="lidar_range232"/>
+      <rangefinder site="lidar_ray233" name="lidar_range233"/>
+      <rangefinder site="lidar_ray234" name="lidar_range234"/>
+      <rangefinder site="lidar_ray235" name="lidar_range235"/>
+      <rangefinder site="lidar_ray236" name="lidar_range236"/>
+      <rangefinder site="lidar_ray237" name="lidar_range237"/>
+      <rangefinder site="lidar_ray238" name="lidar_range238"/>
+      <rangefinder site="lidar_ray239" name="lidar_range239"/>
+      <rangefinder site="lidar_ray240" name="lidar_range240"/>
+      <rangefinder site="lidar_ray241" name="lidar_range241"/>
+      <rangefinder site="lidar_ray242" name="lidar_range242"/>
+      <rangefinder site="lidar_ray243" name="lidar_range243"/>
+      <rangefinder site="lidar_ray244" name="lidar_range244"/>
+      <rangefinder site="lidar_ray245" name="lidar_range245"/>
+      <rangefinder site="lidar_ray246" name="lidar_range246"/>
+      <rangefinder site="lidar_ray247" name="lidar_range247"/>
+      <rangefinder site="lidar_ray248" name="lidar_range248"/>
+      <rangefinder site="lidar_ray249" name="lidar_range249"/>
+      <rangefinder site="lidar_ray250" name="lidar_range250"/>
+      <rangefinder site="lidar_ray251" name="lidar_range251"/>
+      <rangefinder site="lidar_ray252" name="lidar_range252"/>
+      <rangefinder site="lidar_ray253" name="lidar_range253"/>
+      <rangefinder site="lidar_ray254" name="lidar_range254"/>
+      <rangefinder site="lidar_ray255" name="lidar_range255"/>
+      <rangefinder site="lidar_ray256" name="lidar_range256"/>
+      <rangefinder site="lidar_ray257" name="lidar_range257"/>
+      <rangefinder site="lidar_ray258" name="lidar_range258"/>
+      <rangefinder site="lidar_ray259" name="lidar_range259"/>
+      <rangefinder site="lidar_ray260" name="lidar_range260"/>
+      <rangefinder site="lidar_ray261" name="lidar_range261"/>
+      <rangefinder site="lidar_ray262" name="lidar_range262"/>
+      <rangefinder site="lidar_ray263" name="lidar_range263"/>
+      <rangefinder site="lidar_ray264" name="lidar_range264"/>
+      <rangefinder site="lidar_ray265" name="lidar_range265"/>
+      <rangefinder site="lidar_ray266" name="lidar_range266"/>
+      <rangefinder site="lidar_ray267" name="lidar_range267"/>
+      <rangefinder site="lidar_ray268" name="lidar_range268"/>
+      <rangefinder site="lidar_ray269" name="lidar_range269"/>
+      <rangefinder site="lidar_ray270" name="lidar_range270"/>
+      <rangefinder site="lidar_ray271" name="lidar_range271"/>
+      <rangefinder site="lidar_ray272" name="lidar_range272"/>
+      <rangefinder site="lidar_ray273" name="lidar_range273"/>
+      <rangefinder site="lidar_ray274" name="lidar_range274"/>
+      <rangefinder site="lidar_ray275" name="lidar_range275"/>
+      <rangefinder site="lidar_ray276" name="lidar_range276"/>
+      <rangefinder site="lidar_ray277" name="lidar_range277"/>
+      <rangefinder site="lidar_ray278" name="lidar_range278"/>
+      <rangefinder site="lidar_ray279" name="lidar_range279"/>
+      <rangefinder site="lidar_ray280" name="lidar_range280"/>
+      <rangefinder site="lidar_ray281" name="lidar_range281"/>
+      <rangefinder site="lidar_ray282" name="lidar_range282"/>
+      <rangefinder site="lidar_ray283" name="lidar_range283"/>
+      <rangefinder site="lidar_ray284" name="lidar_range284"/>
+      <rangefinder site="lidar_ray285" name="lidar_range285"/>
+      <rangefinder site="lidar_ray286" name="lidar_range286"/>
+      <rangefinder site="lidar_ray287" name="lidar_range287"/>
+      <rangefinder site="lidar_ray288" name="lidar_range288"/>
+      <rangefinder site="lidar_ray289" name="lidar_range289"/>
+      <rangefinder site="lidar_ray290" name="lidar_range290"/>
+      <rangefinder site="lidar_ray291" name="lidar_range291"/>
+      <rangefinder site="lidar_ray292" name="lidar_range292"/>
+      <rangefinder site="lidar_ray293" name="lidar_range293"/>
+      <rangefinder site="lidar_ray294" name="lidar_range294"/>
+      <rangefinder site="lidar_ray295" name="lidar_range295"/>
+      <rangefinder site="lidar_ray296" name="lidar_range296"/>
+      <rangefinder site="lidar_ray297" name="lidar_range297"/>
+      <rangefinder site="lidar_ray298" name="lidar_range298"/>
+      <rangefinder site="lidar_ray299" name="lidar_range299"/>
+      <rangefinder site="lidar_ray300" name="lidar_range300"/>
+      <rangefinder site="lidar_ray301" name="lidar_range301"/>
+      <rangefinder site="lidar_ray302" name="lidar_range302"/>
+      <rangefinder site="lidar_ray303" name="lidar_range303"/>
+      <rangefinder site="lidar_ray304" name="lidar_range304"/>
+      <rangefinder site="lidar_ray305" name="lidar_range305"/>
+      <rangefinder site="lidar_ray306" name="lidar_range306"/>
+      <rangefinder site="lidar_ray307" name="lidar_range307"/>
+      <rangefinder site="lidar_ray308" name="lidar_range308"/>
+      <rangefinder site="lidar_ray309" name="lidar_range309"/>
+      <rangefinder site="lidar_ray310" name="lidar_range310"/>
+      <rangefinder site="lidar_ray311" name="lidar_range311"/>
+      <rangefinder site="lidar_ray312" name="lidar_range312"/>
+      <rangefinder site="lidar_ray313" name="lidar_range313"/>
+      <rangefinder site="lidar_ray314" name="lidar_range314"/>
+      <rangefinder site="lidar_ray315" name="lidar_range315"/>
+      <rangefinder site="lidar_ray316" name="lidar_range316"/>
+      <rangefinder site="lidar_ray317" name="lidar_range317"/>
+      <rangefinder site="lidar_ray318" name="lidar_range318"/>
+      <rangefinder site="lidar_ray319" name="lidar_range319"/>
+      <rangefinder site="lidar_ray320" name="lidar_range320"/>
+      <rangefinder site="lidar_ray321" name="lidar_range321"/>
+      <rangefinder site="lidar_ray322" name="lidar_range322"/>
+      <rangefinder site="lidar_ray323" name="lidar_range323"/>
+      <rangefinder site="lidar_ray324" name="lidar_range324"/>
+      <rangefinder site="lidar_ray325" name="lidar_range325"/>
+      <rangefinder site="lidar_ray326" name="lidar_range326"/>
+      <rangefinder site="lidar_ray327" name="lidar_range327"/>
+      <rangefinder site="lidar_ray328" name="lidar_range328"/>
+      <rangefinder site="lidar_ray329" name="lidar_range329"/>
+      <rangefinder site="lidar_ray330" name="lidar_range330"/>
+      <rangefinder site="lidar_ray331" name="lidar_range331"/>
+      <rangefinder site="lidar_ray332" name="lidar_range332"/>
+      <rangefinder site="lidar_ray333" name="lidar_range333"/>
+      <rangefinder site="lidar_ray334" name="lidar_range334"/>
+      <rangefinder site="lidar_ray335" name="lidar_range335"/>
+      <rangefinder site="lidar_ray336" name="lidar_range336"/>
+      <rangefinder site="lidar_ray337" name="lidar_range337"/>
+      <rangefinder site="lidar_ray338" name="lidar_range338"/>
+      <rangefinder site="lidar_ray339" name="lidar_range339"/>
+      <rangefinder site="lidar_ray340" name="lidar_range340"/>
+      <rangefinder site="lidar_ray341" name="lidar_range341"/>
+      <rangefinder site="lidar_ray342" name="lidar_range342"/>
+      <rangefinder site="lidar_ray343" name="lidar_range343"/>
+      <rangefinder site="lidar_ray344" name="lidar_range344"/>
+      <rangefinder site="lidar_ray345" name="lidar_range345"/>
+      <rangefinder site="lidar_ray346" name="lidar_range346"/>
+      <rangefinder site="lidar_ray347" name="lidar_range347"/>
+      <rangefinder site="lidar_ray348" name="lidar_range348"/>
+      <rangefinder site="lidar_ray349" name="lidar_range349"/>
+      <rangefinder site="lidar_ray350" name="lidar_range350"/>
+      <rangefinder site="lidar_ray351" name="lidar_range351"/>
+      <rangefinder site="lidar_ray352" name="lidar_range352"/>
+      <rangefinder site="lidar_ray353" name="lidar_range353"/>
+      <rangefinder site="lidar_ray354" name="lidar_range354"/>
+      <rangefinder site="lidar_ray355" name="lidar_range355"/>
+      <rangefinder site="lidar_ray356" name="lidar_range356"/>
+      <rangefinder site="lidar_ray357" name="lidar_range357"/>
+      <rangefinder site="lidar_ray358" name="lidar_range358"/>
+      <rangefinder site="lidar_ray359" name="lidar_range359"/>
+      <rangefinder site="lidar_ray360" name="lidar_range360"/>
+      <rangefinder site="lidar_ray361" name="lidar_range361"/>
+      <rangefinder site="lidar_ray362" name="lidar_range362"/>
+      <rangefinder site="lidar_ray363" name="lidar_range363"/>
+      <rangefinder site="lidar_ray364" name="lidar_range364"/>
+      <rangefinder site="lidar_ray365" name="lidar_range365"/>
+      <rangefinder site="lidar_ray366" name="lidar_range366"/>
+      <rangefinder site="lidar_ray367" name="lidar_range367"/>
+      <rangefinder site="lidar_ray368" name="lidar_range368"/>
+      <rangefinder site="lidar_ray369" name="lidar_range369"/>
+      <rangefinder site="lidar_ray370" name="lidar_range370"/>
+      <rangefinder site="lidar_ray371" name="lidar_range371"/>
+      <rangefinder site="lidar_ray372" name="lidar_range372"/>
+      <rangefinder site="lidar_ray373" name="lidar_range373"/>
+      <rangefinder site="lidar_ray374" name="lidar_range374"/>
+      <rangefinder site="lidar_ray375" name="lidar_range375"/>
+      <rangefinder site="lidar_ray376" name="lidar_range376"/>
+      <rangefinder site="lidar_ray377" name="lidar_range377"/>
+      <rangefinder site="lidar_ray378" name="lidar_range378"/>
+      <rangefinder site="lidar_ray379" name="lidar_range379"/>
+      <rangefinder site="lidar_ray380" name="lidar_range380"/>
+      <rangefinder site="lidar_ray381" name="lidar_range381"/>
+      <rangefinder site="lidar_ray382" name="lidar_range382"/>
+      <rangefinder site="lidar_ray383" name="lidar_range383"/>
+      <rangefinder site="lidar_ray384" name="lidar_range384"/>
+      <rangefinder site="lidar_ray385" name="lidar_range385"/>
+      <rangefinder site="lidar_ray386" name="lidar_range386"/>
+      <rangefinder site="lidar_ray387" name="lidar_range387"/>
+      <rangefinder site="lidar_ray388" name="lidar_range388"/>
+      <rangefinder site="lidar_ray389" name="lidar_range389"/>
+      <rangefinder site="lidar_ray390" name="lidar_range390"/>
+      <rangefinder site="lidar_ray391" name="lidar_range391"/>
+      <rangefinder site="lidar_ray392" name="lidar_range392"/>
+      <rangefinder site="lidar_ray393" name="lidar_range393"/>
+      <rangefinder site="lidar_ray394" name="lidar_range394"/>
+      <rangefinder site="lidar_ray395" name="lidar_range395"/>
+      <rangefinder site="lidar_ray396" name="lidar_range396"/>
+      <rangefinder site="lidar_ray397" name="lidar_range397"/>
+      <rangefinder site="lidar_ray398" name="lidar_range398"/>
+      <rangefinder site="lidar_ray399" name="lidar_range399"/>
+      <rangefinder site="lidar_ray400" name="lidar_range400"/>
+      <rangefinder site="lidar_ray401" name="lidar_range401"/>
+      <rangefinder site="lidar_ray402" name="lidar_range402"/>
+      <rangefinder site="lidar_ray403" name="lidar_range403"/>
+      <rangefinder site="lidar_ray404" name="lidar_range404"/>
+      <rangefinder site="lidar_ray405" name="lidar_range405"/>
+      <rangefinder site="lidar_ray406" name="lidar_range406"/>
+      <rangefinder site="lidar_ray407" name="lidar_range407"/>
+      <rangefinder site="lidar_ray408" name="lidar_range408"/>
+      <rangefinder site="lidar_ray409" name="lidar_range409"/>
+      <rangefinder site="lidar_ray410" name="lidar_range410"/>
+      <rangefinder site="lidar_ray411" name="lidar_range411"/>
+      <rangefinder site="lidar_ray412" name="lidar_range412"/>
+      <rangefinder site="lidar_ray413" name="lidar_range413"/>
+      <rangefinder site="lidar_ray414" name="lidar_range414"/>
+      <rangefinder site="lidar_ray415" name="lidar_range415"/>
+      <rangefinder site="lidar_ray416" name="lidar_range416"/>
+      <rangefinder site="lidar_ray417" name="lidar_range417"/>
+      <rangefinder site="lidar_ray418" name="lidar_range418"/>
+      <rangefinder site="lidar_ray419" name="lidar_range419"/>
+      <rangefinder site="lidar_ray420" name="lidar_range420"/>
+      <rangefinder site="lidar_ray421" name="lidar_range421"/>
+      <rangefinder site="lidar_ray422" name="lidar_range422"/>
+      <rangefinder site="lidar_ray423" name="lidar_range423"/>
+      <rangefinder site="lidar_ray424" name="lidar_range424"/>
+      <rangefinder site="lidar_ray425" name="lidar_range425"/>
+      <rangefinder site="lidar_ray426" name="lidar_range426"/>
+      <rangefinder site="lidar_ray427" name="lidar_range427"/>
+      <rangefinder site="lidar_ray428" name="lidar_range428"/>
+      <rangefinder site="lidar_ray429" name="lidar_range429"/>
+      <rangefinder site="lidar_ray430" name="lidar_range430"/>
+      <rangefinder site="lidar_ray431" name="lidar_range431"/>
+      <rangefinder site="lidar_ray432" name="lidar_range432"/>
+      <rangefinder site="lidar_ray433" name="lidar_range433"/>
+      <rangefinder site="lidar_ray434" name="lidar_range434"/>
+      <rangefinder site="lidar_ray435" name="lidar_range435"/>
+      <rangefinder site="lidar_ray436" name="lidar_range436"/>
+      <rangefinder site="lidar_ray437" name="lidar_range437"/>
+      <rangefinder site="lidar_ray438" name="lidar_range438"/>
+      <rangefinder site="lidar_ray439" name="lidar_range439"/>
+      <rangefinder site="lidar_ray440" name="lidar_range440"/>
+      <rangefinder site="lidar_ray441" name="lidar_range441"/>
+      <rangefinder site="lidar_ray442" name="lidar_range442"/>
+      <rangefinder site="lidar_ray443" name="lidar_range443"/>
+      <rangefinder site="lidar_ray444" name="lidar_range444"/>
+      <rangefinder site="lidar_ray445" name="lidar_range445"/>
+      <rangefinder site="lidar_ray446" name="lidar_range446"/>
+      <rangefinder site="lidar_ray447" name="lidar_range447"/>
+      <rangefinder site="lidar_ray448" name="lidar_range448"/>
+      <rangefinder site="lidar_ray449" name="lidar_range449"/>
+      <rangefinder site="lidar_ray450" name="lidar_range450"/>
+      <rangefinder site="lidar_ray451" name="lidar_range451"/>
+      <rangefinder site="lidar_ray452" name="lidar_range452"/>
+      <rangefinder site="lidar_ray453" name="lidar_range453"/>
+      <rangefinder site="lidar_ray454" name="lidar_range454"/>
+      <rangefinder site="lidar_ray455" name="lidar_range455"/>
+      <rangefinder site="lidar_ray456" name="lidar_range456"/>
+      <rangefinder site="lidar_ray457" name="lidar_range457"/>
+      <rangefinder site="lidar_ray458" name="lidar_range458"/>
+      <rangefinder site="lidar_ray459" name="lidar_range459"/>
+      <rangefinder site="lidar_ray460" name="lidar_range460"/>
+      <rangefinder site="lidar_ray461" name="lidar_range461"/>
+      <rangefinder site="lidar_ray462" name="lidar_range462"/>
+      <rangefinder site="lidar_ray463" name="lidar_range463"/>
+      <rangefinder site="lidar_ray464" name="lidar_range464"/>
+      <rangefinder site="lidar_ray465" name="lidar_range465"/>
+      <rangefinder site="lidar_ray466" name="lidar_range466"/>
+      <rangefinder site="lidar_ray467" name="lidar_range467"/>
+      <rangefinder site="lidar_ray468" name="lidar_range468"/>
+      <rangefinder site="lidar_ray469" name="lidar_range469"/>
+      <rangefinder site="lidar_ray470" name="lidar_range470"/>
+      <rangefinder site="lidar_ray471" name="lidar_range471"/>
+      <rangefinder site="lidar_ray472" name="lidar_range472"/>
+      <rangefinder site="lidar_ray473" name="lidar_range473"/>
+      <rangefinder site="lidar_ray474" name="lidar_range474"/>
+      <rangefinder site="lidar_ray475" name="lidar_range475"/>
+      <rangefinder site="lidar_ray476" name="lidar_range476"/>
+      <rangefinder site="lidar_ray477" name="lidar_range477"/>
+      <rangefinder site="lidar_ray478" name="lidar_range478"/>
+      <rangefinder site="lidar_ray479" name="lidar_range479"/>
+      <rangefinder site="lidar_ray480" name="lidar_range480"/>
+      <rangefinder site="lidar_ray481" name="lidar_range481"/>
+      <rangefinder site="lidar_ray482" name="lidar_range482"/>
+      <rangefinder site="lidar_ray483" name="lidar_range483"/>
+      <rangefinder site="lidar_ray484" name="lidar_range484"/>
+      <rangefinder site="lidar_ray485" name="lidar_range485"/>
+      <rangefinder site="lidar_ray486" name="lidar_range486"/>
+      <rangefinder site="lidar_ray487" name="lidar_range487"/>
+      <rangefinder site="lidar_ray488" name="lidar_range488"/>
+      <rangefinder site="lidar_ray489" name="lidar_range489"/>
+      <rangefinder site="lidar_ray490" name="lidar_range490"/>
+      <rangefinder site="lidar_ray491" name="lidar_range491"/>
+      <rangefinder site="lidar_ray492" name="lidar_range492"/>
+      <rangefinder site="lidar_ray493" name="lidar_range493"/>
+      <rangefinder site="lidar_ray494" name="lidar_range494"/>
+      <rangefinder site="lidar_ray495" name="lidar_range495"/>
+      <rangefinder site="lidar_ray496" name="lidar_range496"/>
+      <rangefinder site="lidar_ray497" name="lidar_range497"/>
+      <rangefinder site="lidar_ray498" name="lidar_range498"/>
+      <rangefinder site="lidar_ray499" name="lidar_range499"/>
+      <rangefinder site="lidar_ray500" name="lidar_range500"/>
+      <rangefinder site="lidar_ray501" name="lidar_range501"/>
+      <rangefinder site="lidar_ray502" name="lidar_range502"/>
+      <rangefinder site="lidar_ray503" name="lidar_range503"/>
+      <rangefinder site="lidar_ray504" name="lidar_range504"/>
+      <rangefinder site="lidar_ray505" name="lidar_range505"/>
+      <rangefinder site="lidar_ray506" name="lidar_range506"/>
+      <rangefinder site="lidar_ray507" name="lidar_range507"/>
+      <rangefinder site="lidar_ray508" name="lidar_range508"/>
+      <rangefinder site="lidar_ray509" name="lidar_range509"/>
+      <rangefinder site="lidar_ray510" name="lidar_range510"/>
+      <rangefinder site="lidar_ray511" name="lidar_range511"/>
+      <rangefinder site="lidar_ray512" name="lidar_range512"/>
+      <rangefinder site="lidar_ray513" name="lidar_range513"/>
+      <rangefinder site="lidar_ray514" name="lidar_range514"/>
+      <rangefinder site="lidar_ray515" name="lidar_range515"/>
+      <rangefinder site="lidar_ray516" name="lidar_range516"/>
+      <rangefinder site="lidar_ray517" name="lidar_range517"/>
+      <rangefinder site="lidar_ray518" name="lidar_range518"/>
+      <rangefinder site="lidar_ray519" name="lidar_range519"/>
+      <rangefinder site="lidar_ray520" name="lidar_range520"/>
+      <rangefinder site="lidar_ray521" name="lidar_range521"/>
+      <rangefinder site="lidar_ray522" name="lidar_range522"/>
+      <rangefinder site="lidar_ray523" name="lidar_range523"/>
+      <rangefinder site="lidar_ray524" name="lidar_range524"/>
+      <rangefinder site="lidar_ray525" name="lidar_range525"/>
+      <rangefinder site="lidar_ray526" name="lidar_range526"/>
+      <rangefinder site="lidar_ray527" name="lidar_range527"/>
+      <rangefinder site="lidar_ray528" name="lidar_range528"/>
+      <rangefinder site="lidar_ray529" name="lidar_range529"/>
+      <rangefinder site="lidar_ray530" name="lidar_range530"/>
+      <rangefinder site="lidar_ray531" name="lidar_range531"/>
+      <rangefinder site="lidar_ray532" name="lidar_range532"/>
+      <rangefinder site="lidar_ray533" name="lidar_range533"/>
+      <rangefinder site="lidar_ray534" name="lidar_range534"/>
+      <rangefinder site="lidar_ray535" name="lidar_range535"/>
+      <rangefinder site="lidar_ray536" name="lidar_range536"/>
+      <rangefinder site="lidar_ray537" name="lidar_range537"/>
+      <rangefinder site="lidar_ray538" name="lidar_range538"/>
+      <rangefinder site="lidar_ray539" name="lidar_range539"/>
+      <rangefinder site="lidar_ray540" name="lidar_range540"/>
+      <rangefinder site="lidar_ray541" name="lidar_range541"/>
+      <rangefinder site="lidar_ray542" name="lidar_range542"/>
+      <rangefinder site="lidar_ray543" name="lidar_range543"/>
+      <rangefinder site="lidar_ray544" name="lidar_range544"/>
+      <rangefinder site="lidar_ray545" name="lidar_range545"/>
+      <rangefinder site="lidar_ray546" name="lidar_range546"/>
+      <rangefinder site="lidar_ray547" name="lidar_range547"/>
+      <rangefinder site="lidar_ray548" name="lidar_range548"/>
+      <rangefinder site="lidar_ray549" name="lidar_range549"/>
+      <rangefinder site="lidar_ray550" name="lidar_range550"/>
+      <rangefinder site="lidar_ray551" name="lidar_range551"/>
+      <rangefinder site="lidar_ray552" name="lidar_range552"/>
+      <rangefinder site="lidar_ray553" name="lidar_range553"/>
+      <rangefinder site="lidar_ray554" name="lidar_range554"/>
+      <rangefinder site="lidar_ray555" name="lidar_range555"/>
+      <rangefinder site="lidar_ray556" name="lidar_range556"/>
+      <rangefinder site="lidar_ray557" name="lidar_range557"/>
+      <rangefinder site="lidar_ray558" name="lidar_range558"/>
+      <rangefinder site="lidar_ray559" name="lidar_range559"/>
+      <rangefinder site="lidar_ray560" name="lidar_range560"/>
+      <rangefinder site="lidar_ray561" name="lidar_range561"/>
+      <rangefinder site="lidar_ray562" name="lidar_range562"/>
+      <rangefinder site="lidar_ray563" name="lidar_range563"/>
+      <rangefinder site="lidar_ray564" name="lidar_range564"/>
+      <rangefinder site="lidar_ray565" name="lidar_range565"/>
+      <rangefinder site="lidar_ray566" name="lidar_range566"/>
+      <rangefinder site="lidar_ray567" name="lidar_range567"/>
+      <rangefinder site="lidar_ray568" name="lidar_range568"/>
+      <rangefinder site="lidar_ray569" name="lidar_range569"/>
+      <rangefinder site="lidar_ray570" name="lidar_range570"/>
+      <rangefinder site="lidar_ray571" name="lidar_range571"/>
+      <rangefinder site="lidar_ray572" name="lidar_range572"/>
+      <rangefinder site="lidar_ray573" name="lidar_range573"/>
+      <rangefinder site="lidar_ray574" name="lidar_range574"/>
+      <rangefinder site="lidar_ray575" name="lidar_range575"/>
+    <!-- -->
+    
+    
+    <jointpos joint="frontrlefthip" name="frontrlefthip_pos" />
+    <jointpos joint="frontleftleg" name="frontleftleg_pos" />
+    <jointpos joint="frontleftknee" name="frontleftknee_pos" />
+    <jointpos joint="backlefthip" name="backlefthip_pos" />
+    <jointpos joint="backleftleg" name="backleftleg_pos" />
+    <jointpos joint="backleftknee" name="backleftknee_pos" />
+    <jointpos joint="frontrighthip" name="frontrighthip_pos" />
+    <jointpos joint="frontrightleg" name="frontrightleg_pos" />
+    <jointpos joint="frontrightknee" name="frontrightknee_pos" />
+    <jointpos joint="backrighthip" name="backrighthip_pos" />
+    <jointpos joint="backrightleg" name="backrightleg_pos" />
+    <jointpos joint="backrightknee" name="backrightknee_pos" />
+    <jointvel joint="frontrlefthip" name="frontrlefthip_vel" />
+    <jointvel joint="frontleftleg" name="frontleftleg_vel" />
+    <jointvel joint="frontleftknee" name="frontleftknee_vel" />
+    <jointvel joint="backlefthip" name="backlefthip_vel" />
+    <jointvel joint="backleftleg" name="backleftleg_vel" />
+    <jointvel joint="backleftknee" name="backleftknee_vel" />
+    <jointvel joint="frontrighthip" name="frontrighthip_vel" />
+    <jointvel joint="frontrightleg" name="frontrightleg_vel" />
+    <jointvel joint="frontrightknee" name="frontrightknee_vel" />
+    <jointvel joint="backrighthip" name="backrighthip_vel" />
+    <jointvel joint="backrightleg" name="backrightleg_vel" />
+    <jointvel joint="backrightknee" name="backrightknee_vel" />
+    <gyro site="imu" name="gyro" />
+    <accelerometer site="imu" name="accelerometer" />
+    <framequat objtype="site" objname="imu" name="orientation" />
+    <framepos objtype="site" objname="imu" name="global_position" />
+    <framelinvel objtype="site" objname="imu" name="global_linvel" />
+    <frameangvel objtype="site" objname="imu" name="global_angvel" />
+  </sensor>
+</mujoco>

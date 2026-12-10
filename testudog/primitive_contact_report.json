@@ -1,0 +1,92 @@
+{
+  "geoms": 146,
+  "plane_directions": 2054,
+  "bodies": {
+    "base": {
+      "geoms": 30,
+      "max_early_contact_mm": 6.177889490897092,
+      "p95_early_contact_mm": 3.8900976833868754,
+      "max_late_contact_mm": 0.0
+    },
+    "frontright_shoulder": {
+      "geoms": 10,
+      "max_early_contact_mm": 11.566310121196127,
+      "p95_early_contact_mm": 8.06700513963018,
+      "max_late_contact_mm": 0.0
+    },
+    "frontright_thigh": {
+      "geoms": 14,
+      "max_early_contact_mm": 8.529461977324848,
+      "p95_early_contact_mm": 6.972265431181226,
+      "max_late_contact_mm": 0.0
+    },
+    "frontright_shin": {
+      "geoms": 4,
+      "max_early_contact_mm": 5.754027476483937,
+      "p95_early_contact_mm": 4.212336675042536,
+      "max_late_contact_mm": 0.802348243253953
+    },
+    "backleft_shoulder": {
+      "geoms": 10,
+      "max_early_contact_mm": 11.566310121196127,
+      "p95_early_contact_mm": 8.06700513963018,
+      "max_late_contact_mm": 0.0
+    },
+    "backleft_thigh": {
+      "geoms": 14,
+      "max_early_contact_mm": 12.069804749957793,
+      "p95_early_contact_mm": 10.03243087967604,
+      "max_late_contact_mm": 0.0
+    },
+    "backleft_shin": {
+      "geoms": 4,
+      "max_early_contact_mm": 5.754027476778854,
+      "p95_early_contact_mm": 4.212336674949179,
+      "max_late_contact_mm": 0.8023485606367675
+    },
+    "backright_shoulder": {
+      "geoms": 10,
+      "max_early_contact_mm": 11.145696608388263,
+      "p95_early_contact_mm": 7.975569599156191,
+      "max_late_contact_mm": 0.0
+    },
+    "backright_thigh": {
+      "geoms": 14,
+      "max_early_contact_mm": 8.529461977324848,
+      "p95_early_contact_mm": 6.972265431181226,
+      "max_late_contact_mm": 0.0
+    },
+    "backright_shin": {
+      "geoms": 4,
+      "max_early_contact_mm": 5.754027476483937,
+      "p95_early_contact_mm": 4.212336675042536,
+      "max_late_contact_mm": 0.802348243253953
+    },
+    "frontleft_shoulder": {
+      "geoms": 10,
+      "max_early_contact_mm": 11.145696608388263,
+      "p95_early_contact_mm": 7.975569599156191,
+      "max_late_contact_mm": 0.0
+    },
+    "frontleft_thigh": {
+      "geoms": 14,
+      "max_early_contact_mm": 12.069804749957793,
+      "p95_early_contact_mm": 10.03243087967604,
+      "max_late_contact_mm": 0.0
+    },
+    "frontleft_shin": {
+      "geoms": 4,
+      "max_early_contact_mm": 5.754027476778854,
+      "p95_early_contact_mm": 4.212336674949179,
+      "max_late_contact_mm": 0.8023485606367675
+    },
+    "lidar": {
+      "geoms": 4,
+      "max_early_contact_mm": 4.711506044570032,
+      "p95_early_contact_mm": 3.391353678763277,
+      "max_late_contact_mm": 0.0
+    }
+  },
+  "max_early_contact_mm": 12.069804749957793,
+  "mean_p95_early_contact_mm": 6.444667154387204
+}

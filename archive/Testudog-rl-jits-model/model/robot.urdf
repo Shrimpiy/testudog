@@ -1,0 +1,2621 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://testudogumd.onshape.com/documents/ca1e7940a72e00c2782bedb3/w/16f0056540f240a50d21b71b/e/7364afd50039bbd7e572d025 -->
+<robot name="testudogumd">
+  <!-- Link body_assembly -->
+  <link name="body_assembly">
+    <inertial>
+      <origin xyz="0.00176499 0.000531013 -0.0178913" rpy="0 0 0"/>
+      <mass value="8.00366"/>
+      <inertia ixx="0.325981" ixy="6.25152e-06" ixz="2.28251e-06" iyy="0.0376961" iyz="-0.000246659" izz="0.340883"/>
+    </inertial>
+    <!-- Part part_1 -->
+    <visual>
+      <origin xyz="0.0767742 -0.0020796 0.0410989" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+      <material name="part_1_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0767742 -0.0020796 0.0410989" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_2 -->
+    <visual>
+      <origin xyz="0.468074 0.0656204 -0.219294" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+      <material name="part_1_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.468074 0.0656204 -0.219294" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_2 -->
+    <visual>
+      <origin xyz="0.468074 -0.00240041 -0.219294" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_2.stl"/>
+      </geometry>
+      <material name="part_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.468074 -0.00240041 -0.219294" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_3 -->
+    <visual>
+      <origin xyz="0.468074 -0.0017368 -0.219294" rpy="0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__3.stl"/>
+      </geometry>
+      <material name="part_1_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.468074 -0.0017368 -0.219294" rpy="0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__3.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_4 -->
+    <visual>
+      <origin xyz="0.00177421 0.19157 -0.000901147" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__4.stl"/>
+      </geometry>
+      <material name="part_1_4_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 0.19157 -0.000901147" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__4.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing -->
+    <visual>
+      <origin xyz="0.0767742 -0.20658 -0.000901147" rpy="-1.5708 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+      <material name="od37_bearing_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0767742 -0.20658 -0.000901147" rpy="-1.5708 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_5 -->
+    <visual>
+      <origin xyz="0.00177421 0.19792 -0.000901147" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__5.stl"/>
+      </geometry>
+      <material name="part_1_5_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 0.19792 -0.000901147" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__5.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_6 -->
+    <visual>
+      <origin xyz="0.00177421 -0.0020796 -0.0956011" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__6.stl"/>
+      </geometry>
+      <material name="part_1_6_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 -0.0020796 -0.0956011" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__6.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_7 -->
+    <visual>
+      <origin xyz="0.00177421 0.19157 -0.000901147" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__7.stl"/>
+      </geometry>
+      <material name="part_1_7_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 0.19157 -0.000901147" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__7.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_8 -->
+    <visual>
+      <origin xyz="0.00177421 0.0797704 -0.0441511" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__8.stl"/>
+      </geometry>
+      <material name="part_1_8_material">
+        <color rgba="0.372549 0.654902 0.239216 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 0.0797704 -0.0441511" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__8.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_9 -->
+    <visual>
+      <origin xyz="-0.0732258 -0.0020796 -0.0429011" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+      <material name="part_1_9_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0732258 -0.0020796 -0.0429011" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_10 -->
+    <visual>
+      <origin xyz="0.0767742 -0.0020796 -0.0429011" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+      <material name="part_1_10_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0767742 -0.0020796 -0.0429011" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_11 -->
+    <visual>
+      <origin xyz="0.00163502 0.0452451 0.0145857" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__9.stl"/>
+      </geometry>
+      <material name="part_1_11_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00163502 0.0452451 0.0145857" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__9.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing_2 -->
+    <visual>
+      <origin xyz="-0.0732258 -0.20658 -0.000901147" rpy="-1.5708 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+      <material name="od37_bearing_2_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0732258 -0.20658 -0.000901147" rpy="-1.5708 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_12 -->
+    <visual>
+      <origin xyz="-0.0162142 -0.0295079 0.0115857" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__10.stl"/>
+      </geometry>
+      <material name="part_1_12_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0162142 -0.0295079 0.0115857" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__10.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_13 -->
+    <visual>
+      <origin xyz="0.00164002 0.0452451 0.0195857" rpy="-0 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__11.stl"/>
+      </geometry>
+      <material name="part_1_13_material">
+        <color rgba="0.372549 0.654902 0.239216 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00164002 0.0452451 0.0195857" rpy="-0 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__11.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_14 -->
+    <visual>
+      <origin xyz="-0.0732258 -0.0020796 0.0410989" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+      <material name="part_1_14_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0732258 -0.0020796 0.0410989" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_15 -->
+    <visual>
+      <origin xyz="0.00177421 -0.20208 -0.000901147" rpy="0 -0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__5.stl"/>
+      </geometry>
+      <material name="part_1_15_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 -0.20208 -0.000901147" rpy="0 -0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__5.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6 -->
+    <visual>
+      <origin xyz="0.0767742 -0.34283 -0.000901147" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0767742 -0.34283 -0.000901147" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part pelvis___tailbone -->
+    <visual>
+      <origin xyz="0.00177421 -0.21208 -0.000901147" rpy="-1.5708 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___tailbone.stl"/>
+      </geometry>
+      <material name="pelvis___tailbone_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 -0.21208 -0.000901147" rpy="-1.5708 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___tailbone.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part pelvis___motor_plate -->
+    <visual>
+      <origin xyz="0.00177421 -0.35208 -0.000901147" rpy="-1.5708 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___motor_plate.stl"/>
+      </geometry>
+      <material name="pelvis___motor_plate_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 -0.35208 -0.000901147" rpy="-1.5708 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___motor_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6_2 -->
+    <visual>
+      <origin xyz="-0.0732258 -0.34283 -0.000901147" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0732258 -0.34283 -0.000901147" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing_3 -->
+    <visual>
+      <origin xyz="-0.0732258 0.20242 -0.000901147" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+      <material name="od37_bearing_3_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0732258 0.20242 -0.000901147" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing_4 -->
+    <visual>
+      <origin xyz="0.0767742 0.20242 -0.000901147" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+      <material name="od37_bearing_4_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0767742 0.20242 -0.000901147" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_mirrored -->
+    <visual>
+      <origin xyz="-0.464526 -0.0017368 -0.219294" rpy="3.14159 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1_mirrored.stl"/>
+      </geometry>
+      <material name="part_1_mirrored_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.464526 -0.0017368 -0.219294" rpy="3.14159 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1_mirrored.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_2_mirrored -->
+    <visual>
+      <origin xyz="-0.464526 -0.00240041 -0.219294" rpy="3.14159 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_2_mirrored.stl"/>
+      </geometry>
+      <material name="part_2_mirrored_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.464526 -0.00240041 -0.219294" rpy="3.14159 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_2_mirrored.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_16 -->
+    <visual>
+      <origin xyz="-0.464526 0.0656204 -0.219294" rpy="-0 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+      <material name="part_1_16_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.464526 0.0656204 -0.219294" rpy="-0 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_17 -->
+    <visual>
+      <origin xyz="-0.464526 -0.0697796 -0.219294" rpy="-0 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+      <material name="part_1_17_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.464526 -0.0697796 -0.219294" rpy="-0 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_18 -->
+    <visual>
+      <origin xyz="0.468074 -0.0697796 -0.219294" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+      <material name="part_1_18_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.468074 -0.0697796 -0.219294" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_19 -->
+    <visual>
+      <origin xyz="0.00177421 -0.19573 -0.000901147" rpy="0 -0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__7.stl"/>
+      </geometry>
+      <material name="part_1_19_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 -0.19573 -0.000901147" rpy="0 -0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/part_1__7.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1_mirrored_2 -->
+    <visual>
+      <origin xyz="0.00177421 -0.19573 -0.000901147" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1_mirrored__2.stl"/>
+      </geometry>
+      <material name="part_1_mirrored_2_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 -0.19573 -0.000901147" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/part_1_mirrored__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6_3 -->
+    <visual>
+      <origin xyz="0.0767742 0.33867 -0.000901147" rpy="-0 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0767742 0.33867 -0.000901147" rpy="-0 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part pelvis___tailbone_2 -->
+    <visual>
+      <origin xyz="0.00177421 0.20792 -0.000901147" rpy="-1.5708 1.304e-09 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___tailbone.stl"/>
+      </geometry>
+      <material name="pelvis___tailbone_2_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 0.20792 -0.000901147" rpy="-1.5708 1.304e-09 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___tailbone.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part pelvis___motor_plate_2 -->
+    <visual>
+      <origin xyz="0.00177421 0.35392 -0.000901147" rpy="1.5708 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___motor_plate.stl"/>
+      </geometry>
+      <material name="pelvis___motor_plate_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00177421 0.35392 -0.000901147" rpy="1.5708 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/pelvis___motor_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6_4 -->
+    <visual>
+      <origin xyz="-0.0732258 0.33867 -0.000901147" rpy="0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_4_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0732258 0.33867 -0.000901147" rpy="0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link shoulder___left -->
+  <link name="shoulder___left">
+    <inertial>
+      <origin xyz="0.00343497 -0.00281139 -0.0555153" rpy="0 0 0"/>
+      <mass value="0.466897"/>
+      <inertia ixx="0.000444381" ixy="3.84856e-06" ixz="-8.26407e-07" iyy="0.000307054" iyz="6.76349e-07" izz="0.000236528"/>
+    </inertial>
+    <!-- Part cubemars_ak60_6_5 -->
+    <visual>
+      <origin xyz="0.0045 -0 -0.055" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__2.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_5_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0045 -0 -0.055" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0405___main_mount -->
+    <visual>
+      <origin xyz="0.01375 -0 -0.055" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount.stl"/>
+      </geometry>
+      <material name="dog_25_p_0405___main_mount_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01375 -0 -0.055" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link upper_leg___left -->
+  <link name="upper_leg___left">
+    <inertial>
+      <origin xyz="0.0206704 -0.00145764 -0.0406901" rpy="0 0 0"/>
+      <mass value="0.718171"/>
+      <inertia ixx="0.000563199" ixy="-1.81801e-05" ixz="0.000278434" iyy="0.00213823" iyz="2.57488e-05" izz="0.00215624"/>
+    </inertial>
+    <!-- Part dog_25_p_0207___upper_leg___thigh_plate_a_mirrored -->
+    <visual>
+      <origin xyz="0 0 -0.0525" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a_mirrored.stl"/>
+      </geometry>
+      <material name="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0525" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a_mirrored.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner -->
+    <visual>
+      <origin xyz="0.0510121 -0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0510121 -0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate -->
+    <visual>
+      <origin xyz="0 0 -0.015" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.015" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6_6 -->
+    <visual>
+      <origin xyz="-0 0 -0.02925" rpy="1.5708 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__3.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_6_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02925" rpy="1.5708 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__3.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing_5 -->
+    <visual>
+      <origin xyz="0 0 -0.071" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__2.stl"/>
+      </geometry>
+      <material name="od37_bearing_5_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.071" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0401___hip_plate -->
+    <visual>
+      <origin xyz="0 0 -0.005" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0401___hip_plate_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.005" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0206___hip_pulley___test -->
+    <visual>
+      <origin xyz="0 0 -0.0595" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test.stl"/>
+      </geometry>
+      <material name="dog_25_p_0206___hip_pulley___test_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0595" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate_2 -->
+    <visual>
+      <origin xyz="0 0 -0.01" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.01" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0403___knee_plate -->
+    <visual>
+      <origin xyz="0 0 -0.015" rpy="-3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0403___knee_plate_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.015" rpy="-3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0205___mid_thigh_structure -->
+    <visual>
+      <origin xyz="0 0 -0.0595" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure.stl"/>
+      </geometry>
+      <material name="dog_25_p_0205___mid_thigh_structure_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0595" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od22_bearing -->
+    <visual>
+      <origin xyz="0.0440121 -0.0189175 -0.0595" rpy="3.14159 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing.stl"/>
+      </geometry>
+      <material name="od22_bearing_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0440121 -0.0189175 -0.0595" rpy="3.14159 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od27_bearing -->
+    <visual>
+      <origin xyz="0.1625 0 -0.0685" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+      <material name="od27_bearing_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1625 0 -0.0685" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0202___belt_tensioner_clamp -->
+    <visual>
+      <origin xyz="0.0580121 -0.0189175 -0.0475" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp.stl"/>
+      </geometry>
+      <material name="dog_25_p_0202___belt_tensioner_clamp_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0580121 -0.0189175 -0.0475" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od27_bearing_2 -->
+    <visual>
+      <origin xyz="0.1625 0 -0.0505" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+      <material name="od27_bearing_2_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1625 0 -0.0505" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner_2 -->
+    <visual>
+      <origin xyz="0.0510121 -0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_2_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0510121 -0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0207___upper_leg___thigh_plate_a -->
+    <visual>
+      <origin xyz="0 0 -0.0665" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a.stl"/>
+      </geometry>
+      <material name="dog_25_p_0207___upper_leg___thigh_plate_a_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0665" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0204___bearing_retainer_cap -->
+    <visual>
+      <origin xyz="0 0 -0.0715" rpy="-1.5708 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap.stl"/>
+      </geometry>
+      <material name="dog_25_p_0204___bearing_retainer_cap_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0715" rpy="-1.5708 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link lower_leg -->
+  <link name="lower_leg">
+    <inertial>
+      <origin xyz="-0.0346585 0.0637987 0.00610529" rpy="0 0 0"/>
+      <mass value="0.523124"/>
+      <inertia ixx="0.000663626" ixy="0.000151828" ixz="-1.35567e-05" iyy="0.000158554" iyz="1.36699e-05" izz="0.000747476"/>
+    </inertial>
+    <!-- Part dog_25_p_0303___knee_plate -->
+    <visual>
+      <origin xyz="-0.04 0.035 0.0289" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 0.0289" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0303___knee_plate_2 -->
+    <visual>
+      <origin xyz="-0.04 0.035 -0.002" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 -0.002" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0301___foot -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+      <material name="dog_25_p_0301___foot_material">
+        <color rgba="0.501961 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0305___calf_rod -->
+    <visual>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+      <material name="dog_25_p_0305___calf_rod_material">
+        <color rgba="0 0 0 0.501961"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part 9541k83_no_threads_threaded_stud_bumper -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+      <material name="9541k83_no_threads_threaded_stud_bumper_material">
+        <color rgba="0.776471 0.756863 0.737255 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.011" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.011" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy_2 -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley -->
+    <visual>
+      <origin xyz="0 0 0.011" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.011" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_2 -->
+    <visual>
+      <origin xyz="0 0 0.011" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.011" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_3 -->
+    <visual>
+      <origin xyz="-0 0 0.0109" rpy="-3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 0.0109" rpy="-3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from upper_leg___left to lower_leg -->
+  <joint name="frontrightknee" type="revolute">
+    <origin xyz="0.1625 0 -0.0705" rpy="0 0 -1.5708"/>
+    <parent link="upper_leg___left"/>
+    <child link="lower_leg"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from shoulder___left to upper_leg___left -->
+  <joint name="frontrightleg" type="revolute">
+    <origin xyz="-0.01525 -0 -0.055" rpy="-1.5708 -0 -1.5708"/>
+    <parent link="shoulder___left"/>
+    <child link="upper_leg___left"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from body_assembly to shoulder___left -->
+  <joint name="frontrighthip" type="revolute">
+    <origin xyz="-0.0732258 -0.32308 -0.000901147" rpy="1.5708 0 0"/>
+    <parent link="body_assembly"/>
+    <child link="shoulder___left"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Link shoulder___right -->
+  <link name="shoulder___right">
+    <inertial>
+      <origin xyz="0.00343497 0.0028114 -0.0555153" rpy="0 0 0"/>
+      <mass value="0.466897"/>
+      <inertia ixx="0.000444381" ixy="-3.84855e-06" ixz="-8.26412e-07" iyy="0.000307054" iyz="-6.76357e-07" izz="0.000236528"/>
+    </inertial>
+    <!-- Part cubemars_ak60_6_7 -->
+    <visual>
+      <origin xyz="0.0045 0 -0.055" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__4.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_7_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0045 0 -0.055" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__4.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0405___main_mount_mirrored -->
+    <visual>
+      <origin xyz="0.01375 0 -0.055" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount_mirrored.stl"/>
+      </geometry>
+      <material name="dog_25_p_0405___main_mount_mirrored_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01375 0 -0.055" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount_mirrored.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link upper_leg -->
+  <link name="upper_leg">
+    <inertial>
+      <origin xyz="-0.020679 -0.0010702 -0.0407258" rpy="0 0 0"/>
+      <mass value="0.717988"/>
+      <inertia ixx="0.00056483" ixy="1.93938e-05" ixz="-0.000279537" iyy="0.0021393" iyz="3.10116e-05" izz="0.00215695"/>
+    </inertial>
+    <!-- Part od27_bearing_3 -->
+    <visual>
+      <origin xyz="-0.1625 -0 -0.0505" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+      <material name="od27_bearing_3_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1625 -0 -0.0505" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0208___thigh_plate_b -->
+    <visual>
+      <origin xyz="-0 -0 -0.0525" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0208___thigh_plate_b.stl"/>
+      </geometry>
+      <material name="dog_25_p_0208___thigh_plate_b_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.0525" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0208___thigh_plate_b.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od22_bearing_2 -->
+    <visual>
+      <origin xyz="-0.0580121 0.0189175 -0.0595" rpy="-3.14159 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing__2.stl"/>
+      </geometry>
+      <material name="od22_bearing_2_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0580121 0.0189175 -0.0595" rpy="-3.14159 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0206___hip_pulley___test_2 -->
+    <visual>
+      <origin xyz="-0 -0 -0.0595" rpy="-0 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0206___hip_pulley___test_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.0595" rpy="-0 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od27_bearing_4 -->
+    <visual>
+      <origin xyz="-0.1625 -0 -0.0685" rpy="-0 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+      <material name="od27_bearing_4_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1625 -0 -0.0685" rpy="-0 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0202___belt_tensioner_clamp_2 -->
+    <visual>
+      <origin xyz="-0.0580121 0.0189175 -0.0715" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0202___belt_tensioner_clamp_2_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0580121 0.0189175 -0.0715" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing_6 -->
+    <visual>
+      <origin xyz="-0 -0 -0.071" rpy="0 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__3.stl"/>
+      </geometry>
+      <material name="od37_bearing_6_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.071" rpy="0 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__3.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner_3 -->
+    <visual>
+      <origin xyz="-0.0510121 0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_3_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0510121 0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner_4 -->
+    <visual>
+      <origin xyz="-0.0510121 0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_4_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0510121 0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0204___bearing_retainer_cap_2 -->
+    <visual>
+      <origin xyz="-0 -0 -0.0715" rpy="-1.5708 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0204___bearing_retainer_cap_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.0715" rpy="-1.5708 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0205___mid_thigh_structure_2 -->
+    <visual>
+      <origin xyz="-0 -0 -0.0595" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0205___mid_thigh_structure_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.0595" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0207___upper_leg___thigh_plate_a_2 -->
+    <visual>
+      <origin xyz="-0 -0 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0207___upper_leg___thigh_plate_a_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0401___hip_plate_2 -->
+    <visual>
+      <origin xyz="0 0 -0.005" rpy="-0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0401___hip_plate_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.005" rpy="-0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.015" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_3_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.015" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate_4 -->
+    <visual>
+      <origin xyz="-0 0 -0.01" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_4_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.01" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0403___knee_plate_2 -->
+    <visual>
+      <origin xyz="-0 0 -0.015" rpy="-3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0403___knee_plate_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.015" rpy="-3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6_8 -->
+    <visual>
+      <origin xyz="-0 -0 -0.02925" rpy="1.5708 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__5.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_8_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.02925" rpy="1.5708 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link lower_leg_2 -->
+  <link name="lower_leg_2">
+    <inertial>
+      <origin xyz="-0.0346585 0.0637987 0.00610529" rpy="0 0 0"/>
+      <mass value="0.523124"/>
+      <inertia ixx="0.000663626" ixy="0.000151828" ixz="-1.35567e-05" iyy="0.000158554" iyz="1.36699e-05" izz="0.000747476"/>
+    </inertial>
+    <!-- Part dog_25_p_0303___knee_plate_3 -->
+    <visual>
+      <origin xyz="-0.04 0.035 0.0289" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_3_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 0.0289" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0303___knee_plate_4 -->
+    <visual>
+      <origin xyz="-0.04 0.035 -0.002" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_4_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 -0.002" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0301___foot_2 -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+      <material name="dog_25_p_0301___foot_2_material">
+        <color rgba="0.501961 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0305___calf_rod_2 -->
+    <visual>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+      <material name="dog_25_p_0305___calf_rod_2_material">
+        <color rgba="0 0 0 0.501961"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part 9541k83_no_threads_threaded_stud_bumper_2 -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+      <material name="9541k83_no_threads_threaded_stud_bumper_2_material">
+        <color rgba="0.776471 0.756863 0.737255 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy_3 -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.011" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.011" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy_4 -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_4_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_4 -->
+    <visual>
+      <origin xyz="-0 -0 0.011" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_4_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 0.011" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_5 -->
+    <visual>
+      <origin xyz="-0 -0 0.011" rpy="-3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_5_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 0.011" rpy="-3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_6 -->
+    <visual>
+      <origin xyz="-0 0 0.0109" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_6_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 0.0109" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from upper_leg to lower_leg_2 -->
+  <joint name="frontleftknee" type="revolute">
+    <origin xyz="-0.1625 -0 -0.0485" rpy="3.14159 -0 -1.5708"/>
+    <parent link="upper_leg"/>
+    <child link="lower_leg_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from shoulder___right to upper_leg -->
+  <joint name="frontleftleg" type="revolute">
+    <origin xyz="-0.01525 0 -0.055" rpy="-1.5708 -0 -1.5708"/>
+    <parent link="shoulder___right"/>
+    <child link="upper_leg"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from body_assembly to shoulder___right -->
+  <joint name="frontrlefthip" type="revolute">
+    <origin xyz="0.0767742 -0.32308 -0.000901147" rpy="-1.5708 -0 3.14159"/>
+    <parent link="body_assembly"/>
+    <child link="shoulder___right"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Link shoulder___left_2 -->
+  <link name="shoulder___left_2">
+    <inertial>
+      <origin xyz="0.00343497 -0.00281139 -0.0555153" rpy="0 0 0"/>
+      <mass value="0.466897"/>
+      <inertia ixx="0.000444381" ixy="3.84856e-06" ixz="-8.26407e-07" iyy="0.000307054" iyz="6.76349e-07" izz="0.000236528"/>
+    </inertial>
+    <!-- Part cubemars_ak60_6_9 -->
+    <visual>
+      <origin xyz="0.0045 -0 -0.055" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__2.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_9_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0045 -0 -0.055" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0405___main_mount_2 -->
+    <visual>
+      <origin xyz="0.01375 -0 -0.055" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount.stl"/>
+      </geometry>
+      <material name="dog_25_p_0405___main_mount_2_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01375 -0 -0.055" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link upper_leg_2 -->
+  <link name="upper_leg_2">
+    <inertial>
+      <origin xyz="-0.020679 -0.0010702 -0.0407258" rpy="0 0 0"/>
+      <mass value="0.717988"/>
+      <inertia ixx="0.00056483" ixy="1.93938e-05" ixz="-0.000279537" iyy="0.0021393" iyz="3.10116e-05" izz="0.00215695"/>
+    </inertial>
+    <!-- Part od27_bearing_5 -->
+    <visual>
+      <origin xyz="-0.1625 -0 -0.0505" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+      <material name="od27_bearing_5_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1625 -0 -0.0505" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0208___thigh_plate_b_2 -->
+    <visual>
+      <origin xyz="-0 0 -0.0525" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0208___thigh_plate_b.stl"/>
+      </geometry>
+      <material name="dog_25_p_0208___thigh_plate_b_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0525" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0208___thigh_plate_b.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od22_bearing_3 -->
+    <visual>
+      <origin xyz="-0.0580121 0.0189175 -0.0595" rpy="-3.14159 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing__2.stl"/>
+      </geometry>
+      <material name="od22_bearing_3_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0580121 0.0189175 -0.0595" rpy="-3.14159 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0206___hip_pulley___test_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.0595" rpy="-0 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0206___hip_pulley___test_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0595" rpy="-0 0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od27_bearing_6 -->
+    <visual>
+      <origin xyz="-0.1625 -0 -0.0685" rpy="-0 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+      <material name="od27_bearing_6_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1625 -0 -0.0685" rpy="-0 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0202___belt_tensioner_clamp_3 -->
+    <visual>
+      <origin xyz="-0.0580121 0.0189175 -0.0715" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0202___belt_tensioner_clamp_3_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0580121 0.0189175 -0.0715" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing_7 -->
+    <visual>
+      <origin xyz="-0 0 -0.071" rpy="0 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__3.stl"/>
+      </geometry>
+      <material name="od37_bearing_7_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.071" rpy="0 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__3.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner_5 -->
+    <visual>
+      <origin xyz="-0.0510121 0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_5_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0510121 0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner_6 -->
+    <visual>
+      <origin xyz="-0.0510121 0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_6_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0510121 0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0204___bearing_retainer_cap_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.0715" rpy="-1.5708 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0204___bearing_retainer_cap_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0715" rpy="-1.5708 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0205___mid_thigh_structure_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.0595" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0205___mid_thigh_structure_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0595" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0207___upper_leg___thigh_plate_a_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0207___upper_leg___thigh_plate_a_3_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0401___hip_plate_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.005" rpy="-0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0401___hip_plate_3_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.005" rpy="-0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate_5 -->
+    <visual>
+      <origin xyz="-0 0 -0.015" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_5_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.015" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate_6 -->
+    <visual>
+      <origin xyz="-0 0 -0.01" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_6_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.01" rpy="-0 0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0403___knee_plate_3 -->
+    <visual>
+      <origin xyz="-0 0 -0.015" rpy="-3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0403___knee_plate_3_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.015" rpy="-3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6_10 -->
+    <visual>
+      <origin xyz="-0 0 -0.02925" rpy="1.5708 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__5.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_10_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02925" rpy="1.5708 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link lower_leg_3 -->
+  <link name="lower_leg_3">
+    <inertial>
+      <origin xyz="-0.0346585 0.0637987 0.00610529" rpy="0 0 0"/>
+      <mass value="0.523124"/>
+      <inertia ixx="0.000663626" ixy="0.000151828" ixz="-1.35567e-05" iyy="0.000158554" iyz="1.36699e-05" izz="0.000747476"/>
+    </inertial>
+    <!-- Part dog_25_p_0303___knee_plate_5 -->
+    <visual>
+      <origin xyz="-0.04 0.035 0.0289" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_5_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 0.0289" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0303___knee_plate_6 -->
+    <visual>
+      <origin xyz="-0.04 0.035 -0.002" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_6_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 -0.002" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0301___foot_3 -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+      <material name="dog_25_p_0301___foot_3_material">
+        <color rgba="0.501961 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0305___calf_rod_3 -->
+    <visual>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+      <material name="dog_25_p_0305___calf_rod_3_material">
+        <color rgba="0 0 0 0.501961"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part 9541k83_no_threads_threaded_stud_bumper_3 -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+      <material name="9541k83_no_threads_threaded_stud_bumper_3_material">
+        <color rgba="0.776471 0.756863 0.737255 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy_5 -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.011" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_5_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.011" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy_6 -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_6_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_7 -->
+    <visual>
+      <origin xyz="0 0 0.011" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_7_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.011" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_8 -->
+    <visual>
+      <origin xyz="0 0 0.011" rpy="-3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_8_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.011" rpy="-3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_9 -->
+    <visual>
+      <origin xyz="0 0 0.0109" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_9_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0109" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from upper_leg_2 to lower_leg_3 -->
+  <joint name="backleftknee" type="revolute">
+    <origin xyz="-0.1625 -0 -0.0485" rpy="3.14159 -0 -1.5708"/>
+    <parent link="upper_leg_2"/>
+    <child link="lower_leg_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from shoulder___left_2 to upper_leg_2 -->
+  <joint name="backleftleg" type="revolute">
+    <origin xyz="-0.01525 -0 -0.055" rpy="1.5708 0 1.5708"/>
+    <parent link="shoulder___left_2"/>
+    <child link="upper_leg_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from body_assembly to shoulder___left_2 -->
+  <joint name="backlefthip" type="revolute">
+    <origin xyz="0.0767742 0.31892 -0.000901147" rpy="1.5708 -0 3.14159"/>
+    <parent link="body_assembly"/>
+    <child link="shoulder___left_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Link shoulder___right_2 -->
+  <link name="shoulder___right_2">
+    <inertial>
+      <origin xyz="0.00343497 0.0028114 -0.0555153" rpy="0 0 0"/>
+      <mass value="0.466897"/>
+      <inertia ixx="0.000444381" ixy="-3.84855e-06" ixz="-8.26412e-07" iyy="0.000307054" iyz="-6.76357e-07" izz="0.000236528"/>
+    </inertial>
+    <!-- Part cubemars_ak60_6_11 -->
+    <visual>
+      <origin xyz="0.0045 0 -0.055" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__4.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_11_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0045 0 -0.055" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__4.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0405___main_mount_mirrored_2 -->
+    <visual>
+      <origin xyz="0.01375 0 -0.055" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount_mirrored.stl"/>
+      </geometry>
+      <material name="dog_25_p_0405___main_mount_mirrored_2_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01375 0 -0.055" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0405___main_mount_mirrored.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link upper_leg___left_2 -->
+  <link name="upper_leg___left_2">
+    <inertial>
+      <origin xyz="0.0206704 -0.00145764 -0.0406901" rpy="0 0 0"/>
+      <mass value="0.718171"/>
+      <inertia ixx="0.000563199" ixy="-1.81801e-05" ixz="0.000278434" iyy="0.00213823" iyz="2.57488e-05" izz="0.00215624"/>
+    </inertial>
+    <!-- Part dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_2 -->
+    <visual>
+      <origin xyz="-0 0 -0.0525" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a_mirrored.stl"/>
+      </geometry>
+      <material name="dog_25_p_0207___upper_leg___thigh_plate_a_mirrored_2_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0525" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a_mirrored.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner_7 -->
+    <visual>
+      <origin xyz="0.0510121 -0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_7_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0510121 -0.0189175 -0.0525" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate_7 -->
+    <visual>
+      <origin xyz="0 0 -0.015" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_7_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.015" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cubemars_ak60_6_12 -->
+    <visual>
+      <origin xyz="-0 0 -0.02925" rpy="1.5708 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__3.stl"/>
+      </geometry>
+      <material name="cubemars_ak60_6_12_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.02925" rpy="1.5708 0 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/cubemars_ak60_6__3.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od37_bearing_8 -->
+    <visual>
+      <origin xyz="-0 0 -0.071" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__2.stl"/>
+      </geometry>
+      <material name="od37_bearing_8_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.071" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od37_bearing__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0401___hip_plate_4 -->
+    <visual>
+      <origin xyz="0 0 -0.005" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0401___hip_plate_4_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.005" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0401___hip_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0206___hip_pulley___test_4 -->
+    <visual>
+      <origin xyz="0 0 -0.0595" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test.stl"/>
+      </geometry>
+      <material name="dog_25_p_0206___hip_pulley___test_4_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0595" rpy="-0 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0206___hip_pulley___test.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0402___connector_plate_8 -->
+    <visual>
+      <origin xyz="0 0 -0.01" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0402___connector_plate_8_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.01" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0402___connector_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0403___knee_plate_4 -->
+    <visual>
+      <origin xyz="0 0 -0.015" rpy="-3.14159 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0403___knee_plate_4_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.015" rpy="-3.14159 0 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0403___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0205___mid_thigh_structure_4 -->
+    <visual>
+      <origin xyz="-0 0 -0.0595" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure.stl"/>
+      </geometry>
+      <material name="dog_25_p_0205___mid_thigh_structure_4_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0595" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0205___mid_thigh_structure.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od22_bearing_4 -->
+    <visual>
+      <origin xyz="0.0440121 -0.0189175 -0.0595" rpy="-3.14159 0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing.stl"/>
+      </geometry>
+      <material name="od22_bearing_4_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0440121 -0.0189175 -0.0595" rpy="-3.14159 0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/od22_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od27_bearing_7 -->
+    <visual>
+      <origin xyz="0.1625 -0 -0.0685" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+      <material name="od27_bearing_7_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1625 -0 -0.0685" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0202___belt_tensioner_clamp_4 -->
+    <visual>
+      <origin xyz="0.0580121 -0.0189175 -0.0475" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp.stl"/>
+      </geometry>
+      <material name="dog_25_p_0202___belt_tensioner_clamp_4_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0580121 -0.0189175 -0.0475" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0202___belt_tensioner_clamp.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part od27_bearing_8 -->
+    <visual>
+      <origin xyz="0.1625 -0 -0.0505" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+      <material name="od27_bearing_8_material">
+        <color rgba="0.639216 0.666667 0.678431 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1625 -0 -0.0505" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/od27_bearing.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0203___belt_tensioner_8 -->
+    <visual>
+      <origin xyz="0.0510121 -0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+      <material name="dog_25_p_0203___belt_tensioner_8_material">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0510121 -0.0189175 -0.0665" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0203___belt_tensioner.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0207___upper_leg___thigh_plate_a_4 -->
+    <visual>
+      <origin xyz="-0 0 -0.0665" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a.stl"/>
+      </geometry>
+      <material name="dog_25_p_0207___upper_leg___thigh_plate_a_4_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0665" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0207___upper_leg___thigh_plate_a.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0204___bearing_retainer_cap_4 -->
+    <visual>
+      <origin xyz="-0 0 -0.0715" rpy="-1.5708 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap.stl"/>
+      </geometry>
+      <material name="dog_25_p_0204___bearing_retainer_cap_4_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0715" rpy="-1.5708 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0204___bearing_retainer_cap.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link lower_leg_4 -->
+  <link name="lower_leg_4">
+    <inertial>
+      <origin xyz="-0.0346585 0.0637987 0.00610529" rpy="0 0 0"/>
+      <mass value="0.523124"/>
+      <inertia ixx="0.000663626" ixy="0.000151828" ixz="-1.35567e-05" iyy="0.000158554" iyz="1.36699e-05" izz="0.000747476"/>
+    </inertial>
+    <!-- Part dog_25_p_0303___knee_plate_7 -->
+    <visual>
+      <origin xyz="-0.04 0.035 0.0289" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_7_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 0.0289" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0303___knee_plate_8 -->
+    <visual>
+      <origin xyz="-0.04 0.035 -0.002" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+      <material name="dog_25_p_0303___knee_plate_8_material">
+        <color rgba="0.752941 0.752941 0.752941 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.035 -0.002" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0303___knee_plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0301___foot_4 -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+      <material name="dog_25_p_0301___foot_4_material">
+        <color rgba="0.501961 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0301___foot.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0305___calf_rod_4 -->
+    <visual>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+      <material name="dog_25_p_0305___calf_rod_4_material">
+        <color rgba="0 0 0 0.501961"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1855 0.0109" rpy="3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0305___calf_rod.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part 9541k83_no_threads_threaded_stud_bumper_4 -->
+    <visual>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+      <material name="9541k83_no_threads_threaded_stud_bumper_4_material">
+        <color rgba="0.776471 0.756863 0.737255 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.1995 0.0109" rpy="-0 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/9541k83_no_threads_threaded_stud_bumper.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy_7 -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.011" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_7_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.011" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0302___knee_joint___copy_8 -->
+    <visual>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0302___knee_joint___copy_8_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04 0.0695 0.0109" rpy="-3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0302___knee_joint___copy__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_10 -->
+    <visual>
+      <origin xyz="0 0 0.011" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_10_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.011" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_11 -->
+    <visual>
+      <origin xyz="0 0 0.011" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_11_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.011" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dog_25_p_0304___knee_pulley_12 -->
+    <visual>
+      <origin xyz="0 0 0.0109" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+      <material name="dog_25_p_0304___knee_pulley_12_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0109" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="package://assets/dog_25_p_0304___knee_pulley__3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from upper_leg___left_2 to lower_leg_4 -->
+  <joint name="backrightknee" type="revolute">
+    <origin xyz="0.1625 -0 -0.0705" rpy="0 0 -1.5708"/>
+    <parent link="upper_leg___left_2"/>
+    <child link="lower_leg_4"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from shoulder___right_2 to upper_leg___left_2 -->
+  <joint name="backrightleg" type="revolute">
+    <origin xyz="-0.01525 0 -0.055" rpy="1.5708 0.00273185 1.5708"/>
+    <parent link="shoulder___right_2"/>
+    <child link="upper_leg___left_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+  <!-- Joint from body_assembly to shoulder___right_2 -->
+  <joint name="backrighthip" type="revolute">
+    <origin xyz="-0.0732258 0.31892 -0.000901147" rpy="-1.5708 0 -0"/>
+    <parent link="body_assembly"/>
+    <child link="shoulder___right_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+</robot>

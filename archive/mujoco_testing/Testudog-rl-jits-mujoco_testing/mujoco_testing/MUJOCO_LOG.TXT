@@ -1,0 +1,54 @@
+Fri Feb  6 23:17:39 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Fri Feb  6 23:33:34 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Fri Feb  6 23:35:30 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 00:00:54 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 00:39:19 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 00:54:23 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 00:56:11 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 01:12:17 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 01:21:36 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 01:28:48 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 01:38:29 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 01:51:39 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 01:58:57 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 02:04:47 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 02:11:58 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 02:14:49 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 02:17:27 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
+Sat Feb  7 02:19:41 2026
+WARNING: OpenGL error 0x502 in or before mjr_makeContext
+
