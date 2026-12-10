@@ -76,15 +76,186 @@ Check jobs with `squeue -u sadaki` (on the cluster, not the Mac).
 
 ## Status
 
-- Stage 1 (privileged teacher on rough terrain): run 2 training on the cluster, job 7939449, warm-started from run 1's `model_1700.pt` with heading commands, speed-gated gait rewards and a 0.05-1.0 noise range. Expected to finish around 2026-10-22 06:30, at iteration 12,001. Outputs in `testudog_rough_teacher_v2/`.
-  - Run 1 (job 7933278, started 2026-10-20 19:11) was cancelled at iteration ~1,700: it walked on flat ground but stalled at stairs. Its checkpoints are kept in `testudog_rough_teacher/2026-10-20_19-11-06/`.
-  - Fine-tune (run 3) prepared, not submitted: task `Testudog-Velocity-Rough-Teacher-FT`, job script `cluster/finetune_rough_teacher.sbatch`. Adds a step-aware foot lift (swing target rises by the step ahead, up to +10 cm) and scattered boxes in place of the box grid, which had a trench the robot would not cross. Starts from run 2's final checkpoint.
-- Stage 2 (student with a noisy height map, the version that can run on the robot): trained (job 8069221, 3,000 iterations, teacher fine-tune 4 `model_23996`); student `testudog_student/2026-10-29_20-44-08/model_2999.pt`, copy on this Mac in `runs/testudog_student/`. `rl/mjlab/env_cfg_student.py` (student and teacher inputs, L2 map-noise model in `mdp.noisy_height_scan`), `rl/mjlab/distill.py` (DAgger with rsl_rl's Distillation; GRU student), `cluster/distill_student.sbatch`. Evaluated against the teacher with `cluster/eval_student_vs_teacher.sbatch` (job 8073037, results in `runs/eval/*_8073037.json`): 90 % success overall with full L2 map noise vs the teacher's 92 % with an exact map; same 90 % with a clean map; 77 % with the map blanked. Weakest: stairs up 10.3 cm (78 % vs 97 %) and fast descents of 12.8-14 cm stairs (34 % falls at 0.8 m/s).
-  - Continued to 6,000 iterations at full map noise (job 8095715): `testudog_student/2026-11-01_01-07-10/model_5998.pt`. Eval job 8106466 (`runs/eval/*_8106466.json`): 91 % with full noise (teacher 92 %), 92 % clean map, 79 % blanked. Stairs up 10.3 cm 78 % -> 88 %; stairs down 12.8 cm at 0.5 m/s 94 % -> 84 %. Copy loss levelled off (0.20 -> 0.19), so more distillation alone gives little.
-  - Stage 2b, student PPO fine-tune (job 8107032, 3,000 iterations, ~3 h, started 2026-11-01 15:15): task `Testudog-Velocity-Rough-Student-PPO` (fine-tune 4's stairs-heavy mix, student input at full map noise). Warm start `testudog_student_ppo/warmstart/model_0.pt` from `rl/mjlab/student_to_ppo.py`: model_5998 as the GRU actor, the teacher's critic. Job script `cluster/finetune_rough_teacher.sbatch` with `TASK=Testudog-Velocity-Rough-Student-PPO,WARMSTART=model_0.pt`. Result `testudog_student_ppo/2026-11-01_15-16-28/model_2999.pt` (copy in `runs/testudog_student_ppo/`), eval job 8112667 (`runs/eval/*_8112667.json`): 92 % with full map noise (= teacher), 93 % clean map, 83 % blanked. Stairs down 14 cm 78 % -> 91 %; at 0.8 m/s falls on stairs 12-47 % -> 0-12 %. Still fails stairs up of 12.8 cm and more (16 %, 0 %). Exploration noise grew 0.10 -> 0.48 during training (the eval uses the mean action).
-  - Stage 2c, stairs fine-tune (job 8147025, 3,000 iterations from Stage 2b's model_2999, ~3 h, started 2026-11-03 15:13): task `Testudog-Velocity-Rough-Student-Stairs` (since removed; its settings were replaced by the climb tasks below). Diagnosis behind it: 12.8 cm steps up succeed 0 / 16 / 53 % at 0.3 / 0.5 / 0.8 m/s, so the robot climbs on momentum; swing height does not grow before taller steps, and neither motor torque nor leg reach is the limit. Fixes: the swing-arc reward stays on while a step >= 4 cm is ahead (it was gated off when stalled), 40 % of commands on stair tiles are slow and straight (0.15-0.5 m/s, `rl/mjlab/commands.py`), and raw actions past +-1 are penalised (the knees ran bang-bang at ~+-5). The clip moved from rsl_rl into the action term; exploration noise capped at 0.3. **Result: worse, do not use.** `testudog_student_stairs/2026-11-03_15-13-58/model_5998.pt` (copy in `runs/testudog_student_stairs/`), eval job 8150891 (`runs/eval/*_8150891.json`): 90 % overall, but stairs up 10.3 cm 100 % -> 22 % and 12.8 cm at 0.8 m/s 53 % -> 3 %. It stops at the first riser (~1.1 m) and steps in place: lifting the gate brought back run 1's trotting in place, and swing height did not grow. Knee at the clip 95 % -> 81 %. The best student is still Stage 2b's `model_2999`.
-  - Stage 2d, climb reward (2026-11-04, 3,000 iterations each from Stage 2b's model_2999, ~3 h): `env_cfg_student.testudog_student_climb_env_cfg`. Adds `mdp.climb_progress`, which pays only for new height the stance feet reach (stepping in place earns nothing), keeps the action clip in the env and the penalty on raw actions past it, and drops Stage 2c's ungated swing reward. Two runs: `Testudog-Velocity-Rough-Student-Climb` (job 8167286) and `...-Climb-Slow` (job 8167288, adds 40 % slow straight commands on stair tiles). Outputs `testudog_student_climb{,_slow}/2026-11-04_20-19-00/model_5998.pt` (copies in `runs/`), eval jobs 8180112 / 8180115 (`runs/eval/`). **Result: small gain, not a fix.** Overall 93 % / 93 % with full map noise (model_2999: 92 %). Stairs up 12.8 cm at 0.5 m/s 16 % -> 38 % / 34 %; 14 cm still 0-3 %; at 0.3 m/s 12.8 cm still 0-3 %, so slow commands in training did not teach a slow climb. Costs: slow stairs down 12.8-14 cm 50 % -> 3-16 % (stalls, few falls; distance 2.4-2.5 m -> 1.7-2.1 m. At 0.3 m/s a success needs 2.5 of the 3.0 m commanded, so 0.3 m/s success rates exaggerate small slowdowns), stairs down 14 cm at 0.5 m/s 91 % -> 78 % with 22 % falls (Climb), more falls at 0.8 m/s. 32 robots per tile, so differences under ~15 points are noise. The best all-round student is still Stage 2b's `model_2999`.
-- Stairs-up probes (2026-11-08): is 12.8-14 cm a motor limit? The teacher never passed 12.8 cm steps up at 0.5 m/s more than 38 % of the time (fine-tune 3; fine-tune 4: 16 %), and during climbs the knee and thigh sit at the 1.5 Nm motor cap. Two 1,000-iteration runs from `model_23996` on 10-15 cm stairs up only (`env_cfg_rough.testudog_rough_teacher_probe_env_cfg`): `Testudog-Velocity-Rough-Teacher-Probe` (real motors, job 8281279) and `...-Probe-Strong` (1.5x torque, job 8281281). Each is evaluated with `cluster/eval_stairs_compare.sbatch` (`TASK=ft2_strong` for the strong one) beside `model_23996` on the same motors. `evaluate.py` now also reports `rise_m`, the highest the base got above its start (on stairs, rise / step height = steps climbed). If only the strong run learns, the motors are the limit and a teacher retrain will not fix it. **Result: not a motor limit.** 1,000 iterations (28 min) on tall stairs alone taught the real-motor teacher to climb: at 0.5 m/s, 12.8 cm 19 % -> 72 % and 14 cm 0 % -> 44 %; at 0.8 m/s 38 % -> 94 % and 16 % -> 72 %, with falls 41 % -> 6 % on 12.8 cm. The 1.5x-torque run did no better (53 %, 38 % at 0.5 m/s), and 1.5x torque alone does not help `model_23996` (19 % -> 6 %). So fine-tune 4 failed for lack of training time on tall steps, not torque, and the knee at its limit is not what blocks it. Cost of stairs-only training: stairs down got worse (14 cm at 0.5 m/s 88 % -> 72 %, falls 12 % -> 25 %). Checkpoints `runs/testudog_rough_teacher_probe{,_strong}/model_24995.pt`, results `runs/eval/stairs_*_8281676.json` (real motors) and `*_8281678.json` (1.5x).
-- Turning and navigation (2026-11-08): `rl/mjlab/eval_turning.py` tests spinning in place, walking an arc and a 90 degree corner on every terrain (evaluate.py only walks straight). `rl/mjlab/nav_course.py` runs the planner in `testudog/nav/` on top of the Stage 2b student over pillar fields, mixed-height blocks and rolling hills (`--mode straight` drives straight at the goal for comparison). Hill tiles need `sim.nconmax` 256: at the teacher's 96 MuJoCo Warp crashed on the CPU. Course results (6 robots per tile, 30 s, `runs/eval/nav_*_student_ppo_2999.json`): planner 83 % reached, 12 % fell; straight at the goal 53 % reached, 40 % fell. Pillars and mixed blocks: planner 83-100 % per tile vs 17-67 % straight. Hills rows 0-1 (typical slope 7-15 deg) 83-100 % both ways; rows 2-3 (22-28 deg) 0 % both ways, 67-83 % fell: the cost map passes them (under 25 deg averaged over 0.6 m), but the walking policy falls on curved hills of that steepness, which it never trained on. Paths walked are 1.5-1.8x the straight distance vs 1.0-1.3x for the shortest path (turning overshoot, see eval_turning). Turning (8 robots per tile, rows 3/6/9, `runs/eval/turning_*.json`): almost no falls (0 % except a few on the hardest stairs and obstacles), but loose yaw tracking, the same for the teacher (model_23996) and the student: turning in place ends 83-111 % of the commanded angle on average (62-65 % of robots within +-25 %), and a 90 degree corner 28-183 % (10-11 % within +-25 %): with a yaw-rate command of 0 after the turn, heading drifts. The planner closes the loop on heading, so this costs path length rather than goals.
-- Teacher fine-tune 5 (run 7): task `Testudog-Velocity-Rough-Teacher-FT5` (`env_cfg_rough.testudog_rough_teacher_ft5_env_cfg`), from the stairs-up probe's `model_24995` (loads unchanged; same actions and observations as fine-tune 4). Fine-tune 4's mix plus wave hills (10 % of tiles, `sim.nconmax` 256), yaw tracking weight 1 -> 2, and stairs-up rows at 6-15 cm (were 3-14 cm). An earlier version from model_23996 with the climb reward and an in-env action clip and penalty was submitted (smoke 8282217) and replaced before its full run started: the probes showed neither is needed. Full run 8282292 finished as `model_27994` (reward 86; hills curriculum level 3.3 -> 2.2). Evaluated beside `model_23996`, both in the FT5 task (jobs 8319119-8319129, `runs/eval/model_2{3996,7994}_v*_8319*.json`, `turning_model_*_83191*.json`). **Result: no gain, do not distill from it.** Overall with the map 87 % -> 85 % at 0.5 m/s, 87 % -> 87 % at 0.8 m/s. Hills 37 % -> 40 % / 35 % -> 41 %, still with 22-98 % falls from row 1 up. Stairs up got worse: 64 % -> 48 % at 0.5 m/s (rows 4-6 94/88/52 % -> 56/30/4 %), so the probe's climbing was lost in the mixed curriculum. Turning unchanged despite the doubled yaw weight (spin 60 % -> 60 %, arc 28 % -> 30 %, corner 10 % -> 9 % within +-25 %). The best student is still Stage 2b's `model_2999`.
-- Real L2 height map on the robot (driver, odometry, elevation mapping): not started.
+<p align="center">
+  <img src="docs/media/presentation/1_stairs_noisy_lidar.gif" width="49%" alt="Best student climbing stairs with a noisy height map">
+  <img src="docs/media/presentation/2_nav_around_wall.gif" width="49%" alt="The robot navigating around a wall">
+</p>
+<p align="center"><sub>Left: the best student (Stage 2b, <code>model_2999</code>) on stairs with a noisy height map. Right: navigating around a wall.</sub></p>
+
+### At a glance
+
+| | Stage | State | Best result |
+|---|---|---|---|
+| ✅ | **1. Teacher** (exact height map, rough terrain) | Trained; fine-tunes 1-5 done | `model_23996` (fine-tune 4): 92 % success |
+| ✅ | **2. Student** (noisy height map, runs on the robot) | Trained | **Stage 2b `model_2999`: 92 % with full map noise, same as the teacher** |
+| ⚠️ | Stairs **up** of 12.8 cm and more | Still the weak spot | Not a motor limit (see the probes); needs more training on tall steps |
+| ✅ | **Navigation** (A* planner on the student) | Works in simulation | 83 % of goals reached vs 53 % walking straight at them |
+| ⬜ | **Real L2 height map on the robot** (driver, odometry, elevation mapping) | Not started | |
+
+> **Use this checkpoint:** `testudog_student_ppo/2026-11-01_15-16-28/model_2999.pt` (copy in `runs/testudog_student_ppo/`). Every later student and teacher run was compared against it, and none did better all round.
+
+---
+
+### Stage 1: privileged teacher on rough terrain
+
+<p align="center">
+  <img src="docs/media/readme/teacher_stairs.gif" width="70%" alt="Teacher climbing stairs, with its height map">
+</p>
+<p align="center"><sub>Teacher <code>model_20997</code> climbing stairs (row 7, 0.5 m/s); right panel: the height map it sees.</sub></p>
+
+| Run | Job | What changed | Outcome |
+|---|---|---|---|
+| Run 1 | 7933278 | First run (started 2026-10-20 19:11) | Cancelled at ~1,700 iterations: walked on flat ground, stalled at stairs. Kept in `testudog_rough_teacher/2026-10-20_19-11-06/` |
+| Run 2 | 7939449 | Warm start from run 1's `model_1700.pt`; heading commands, speed-gated gait rewards, 0.05-1.0 noise range; 12,001 iterations | Outputs in `testudog_rough_teacher_v2/` |
+| Run 3 (fine-tune) | not submitted | Step-aware foot lift (swing target rises with the step ahead, up to +10 cm); scattered boxes instead of the box grid, whose trench the robot would not cross | Prepared: task `Testudog-Velocity-Rough-Teacher-FT`, `cluster/finetune_rough_teacher.sbatch` |
+| Fine-tune 4 | | Stairs-heavy mix | **`model_23996`**: the teacher the student was distilled from |
+| Fine-tune 5 | 8282292 | See below | No gain; don't distill from it |
+
+---
+
+### Stage 2: student with a noisy height map
+
+The student sees the same terrain as the teacher, but through a height map with the L2 lidar's noise (`mdp.noisy_height_scan`). It is trained by DAgger (rsl_rl's Distillation, GRU student) and then fine-tuned with PPO.
+
+<p align="center">
+  <img src="docs/media/presentation/teacher_vs_noisy_map.png" width="70%" alt="Exact height map seen by the teacher vs noisy map seen by the student">
+</p>
+
+**Code:** `rl/mjlab/env_cfg_student.py` (inputs and noise model), `rl/mjlab/distill.py`, `cluster/distill_student.sbatch`, evaluated with `cluster/eval_student_vs_teacher.sbatch`.
+
+#### Results
+
+Success rate across all terrains (the teacher scores 92 % with an exact map):
+
+| Version | Full map noise | Clean map | Map blanked | Notes |
+|---|:---:|:---:|:---:|---|
+| 2a, distilled 3,000 it. | 90 % | 90 % | 77 % | Weakest: stairs up 10.3 cm (78 %), fast 12.8-14 cm descents (34 % falls at 0.8 m/s) |
+| 2a, distilled 6,000 it. | 91 % | 92 % | 79 % | Copy loss levelled off (0.20 → 0.19): more distillation alone gives little |
+| **2b, PPO fine-tune** ⭐ | **92 %** | **93 %** | **83 %** | Stairs down 14 cm 78 → 91 %; falls at 0.8 m/s 12-47 → 0-12 %. Still fails stairs up ≥ 12.8 cm |
+| 2c, stairs fine-tune ❌ | 90 % | | | Worse: stops at the first riser and steps in place (stairs up 10.3 cm 100 → 22 %) |
+| 2d, climb reward | 93 % | | | Small gain on 12.8 cm stairs up (16 → 38 %), but slow stair descents got much worse |
+
+> 32 robots per terrain tile, so differences under about 15 points are noise.
+
+<details>
+<summary><b>Details: every Stage 2 run</b> (jobs, checkpoints, per-terrain numbers)</summary>
+
+**2a: distillation** (job 8069221, 3,000 iterations from teacher `model_23996`)
+- Checkpoint `testudog_student/2026-10-29_20-44-08/model_2999.pt` (copy in `runs/testudog_student/`).
+- Eval job 8073037 (`runs/eval/*_8073037.json`).
+- Continued to 6,000 iterations at full map noise (job 8095715): `testudog_student/2026-11-01_01-07-10/model_5998.pt`, eval job 8106466. Stairs up 10.3 cm 78 → 88 %; stairs down 12.8 cm at 0.5 m/s 94 → 84 %.
+
+**2b: student PPO fine-tune** ⭐ (job 8107032, 3,000 iterations, ~3 h, started 2026-11-01)
+- Task `Testudog-Velocity-Rough-Student-PPO`: fine-tune 4's stairs-heavy terrain mix, student inputs at full map noise.
+- Warm start `testudog_student_ppo/warmstart/model_0.pt`, made by `rl/mjlab/student_to_ppo.py`: `model_5998` as the GRU actor plus the teacher's critic.
+- Run with `cluster/finetune_rough_teacher.sbatch`, `TASK=Testudog-Velocity-Rough-Student-PPO,WARMSTART=model_0.pt`.
+- Result `testudog_student_ppo/2026-11-01_15-16-28/model_2999.pt`, eval job 8112667.
+- Stairs up 12.8 cm still 16 %, 14 cm 0 %. Exploration noise grew 0.10 → 0.48 during training (evals use the mean action).
+
+**2c: stairs fine-tune** ❌ (job 8147025, from 2b, started 2026-11-03)
+- *Diagnosis:* 12.8 cm steps up succeed 0 / 16 / 53 % at 0.3 / 0.5 / 0.8 m/s, so the robot climbs on momentum. Swing height doesn't grow before taller steps, and neither motor torque nor leg reach is the limit.
+- *Fixes tried:* swing-arc reward kept on while a step ≥ 4 cm is ahead; 40 % slow, straight commands on stair tiles (0.15-0.5 m/s, `rl/mjlab/commands.py`); raw actions past ±1 penalised (knees ran bang-bang at about ±5); action clip moved into the action term; exploration noise capped at 0.3.
+- *Result:* `testudog_student_stairs/2026-11-03_15-13-58/model_5998.pt`, eval job 8150891. Stairs up 12.8 cm at 0.8 m/s 53 → 3 %. Lifting the gate brought back run 1's trotting in place. Knee at the clip 95 → 81 %.
+- The task (`Testudog-Velocity-Rough-Student-Stairs`) has since been removed.
+
+**2d: climb reward** (2026-11-04, 3,000 iterations each from 2b)
+- `env_cfg_student.testudog_student_climb_env_cfg` adds `mdp.climb_progress`: it pays only for new height the stance feet reach, so stepping in place earns nothing. It keeps the in-env action clip and penalty and drops 2c's ungated swing reward.
+- Two runs: `Testudog-Velocity-Rough-Student-Climb` (job 8167286) and `...-Climb-Slow` (job 8167288, adds 40 % slow commands on stairs). Outputs in `testudog_student_climb{,_slow}/2026-11-04_20-19-00/model_5998.pt`; eval jobs 8180112 / 8180115.
+- Stairs up 12.8 cm at 0.5 m/s 16 → 38 % / 34 %; 14 cm still 0-3 %; at 0.3 m/s 12.8 cm still 0-3 %, so slow training commands didn't teach a slow climb.
+- Costs: slow stairs down 12.8-14 cm 50 → 3-16 % (mostly stalls: distance 2.4-2.5 → 1.7-2.1 m; at 0.3 m/s a success needs 2.5 of the 3.0 m commanded, which exaggerates small slowdowns). Stairs down 14 cm at 0.5 m/s 91 → 78 % with 22 % falls (Climb), and more falls at 0.8 m/s.
+
+</details>
+
+---
+
+### Stairs-up probes: is it the motors?
+
+**No.** During climbs the knee and thigh sit at the 1.5 Nm motor cap, so we tested whether the motors limit steps of 12.8-14 cm. Two 1,000-iteration runs from `model_23996` were trained on 10-15 cm stairs up only (`env_cfg_rough.testudog_rough_teacher_probe_env_cfg`), one with the real motors and one with 1.5x torque.
+
+| Stairs up | `model_23996` | Probe, real motors | Probe, 1.5x torque |
+|---|:---:|:---:|:---:|
+| 12.8 cm at 0.5 m/s | 19 % | **72 %** | 53 % |
+| 14 cm at 0.5 m/s | 0 % | **44 %** | 38 % |
+| 12.8 cm at 0.8 m/s | 38 % | **94 %** (falls 41 → 6 %) | |
+| 14 cm at 0.8 m/s | 16 % | **72 %** | |
+
+- 28 minutes of training on tall stairs taught the real-motor teacher to climb. Extra torque didn't help, and 1.5x torque alone even hurt `model_23996` (19 → 6 %).
+- **Conclusion:** fine-tune 4 failed for lack of training time on tall steps, not torque.
+- Cost: stairs down got worse (14 cm at 0.5 m/s 88 → 72 %, falls 12 → 25 %).
+
+<details>
+<summary>Jobs and files</summary>
+
+- Tasks `Testudog-Velocity-Rough-Teacher-Probe` (job 8281279) and `...-Probe-Strong` (job 8281281).
+- Evaluated with `cluster/eval_stairs_compare.sbatch` (`TASK=ft2_strong` for the strong one) beside `model_23996` on the same motors.
+- `evaluate.py` now also reports `rise_m`, the highest the base got above its start (on stairs, rise ÷ step height = steps climbed).
+- Checkpoints `runs/testudog_rough_teacher_probe{,_strong}/model_24995.pt`. Results `runs/eval/stairs_*_8281676.json` (real motors) and `*_8281678.json` (1.5x).
+
+</details>
+
+---
+
+### Turning and navigation
+
+<p align="center">
+  <img src="docs/media/presentation/4_astar_planner_around_wall.gif" width="49%" alt="With the planner: goes around the wall">
+  <img src="docs/media/presentation/5_no_planner_hits_wall.gif" width="49%" alt="Without the planner: walks into the wall">
+</p>
+<p align="center"><sub>With the A* planner (left) vs driving straight at the goal (right).</sub></p>
+
+The planner in `testudog/nav/` runs on top of the Stage 2b student (`rl/mjlab/nav_course.py`, 6 robots per tile, 30 s per run):
+
+| Course | Planner | Straight at goal |
+|---|:---:|:---:|
+| **Overall reached** | **83 %** (12 % fell) | 53 % (40 % fell) |
+| Pillars and mixed blocks | 83-100 % | 17-67 % |
+| Gentle hills (7-15°) | 83-100 % | 83-100 % |
+| Steep hills (22-28°) | 0 % (67-83 % fell) | 0 % |
+
+- **Steep hills:** the cost map lets them through (under 25° averaged over 0.6 m), but the walking policy never trained on curved hills that steep and falls.
+- **Path length:** paths walked are 1.5-1.8x the straight distance, against 1.0-1.3x for the shortest path, because of turning overshoot.
+- **Turning** (`rl/mjlab/eval_turning.py`, 8 robots per tile): almost no falls, but loose yaw tracking for both teacher and student. Turning in place reaches 83-111 % of the commanded angle on average (62-65 % of robots within ±25 %). A 90° corner reaches 28-183 % (10-11 % within ±25 %), because heading drifts once the yaw-rate command returns to 0. The planner corrects heading, so this costs path length rather than goals.
+
+<details>
+<summary>Files and setup</summary>
+
+- Results: `runs/eval/nav_*_student_ppo_2999.json` and `runs/eval/turning_*.json` (rows 3/6/9).
+- `--mode straight` drives straight at the goal for comparison.
+- Hill tiles need `sim.nconmax` 256: at the teacher's 96, MuJoCo Warp crashed on the CPU.
+
+</details>
+
+---
+
+### Teacher fine-tune 5 (run 7) ❌
+
+<p align="center">
+  <img src="docs/media/readme/teacher_hills.gif" width="70%" alt="Teacher on wave hills">
+</p>
+<p align="center"><sub>Teacher <code>model_23996</code> on the wave hills added in fine-tune 5.</sub></p>
+
+**Result: no gain; don't distill from it.** Started from the probe's `model_24995`, it used fine-tune 4's mix plus wave hills (10 % of tiles), doubled the yaw-tracking weight (1 → 2) and set stairs-up rows to 6-15 cm.
+
+| | `model_23996` | FT5 `model_27994` |
+|---|:---:|:---:|
+| Overall with map, 0.5 m/s | 87 % | 85 % |
+| Overall with map, 0.8 m/s | 87 % | 87 % |
+| Hills, 0.5 / 0.8 m/s | 37 % / 35 % | 40 % / 41 % (22-98 % falls from row 1 up) |
+| Stairs up, 0.5 m/s | 64 % | **48 %** (the probe's climbing was lost in the mixed curriculum) |
+| Turning within ±25 %: spin / arc / corner | 60 / 28 / 10 % | 60 / 30 / 9 % |
+
+<details>
+<summary>Jobs and files</summary>
+
+- Task `Testudog-Velocity-Rough-Teacher-FT5` (`env_cfg_rough.testudog_rough_teacher_ft5_env_cfg`); same actions and observations as fine-tune 4, so `model_24995` loads unchanged.
+- An earlier version from `model_23996` with the climb reward and an in-env action clip was submitted (smoke 8282217), then replaced before its full run: the probes showed neither is needed.
+- Full run 8282292 finished as `model_27994` (reward 86; hills curriculum level 3.3 → 2.2).
+- Evaluated beside `model_23996` in the FT5 task: jobs 8319119-8319129, `runs/eval/model_2{3996,7994}_v*_8319*.json`, `turning_model_*_83191*.json`.
+
+</details>
+
+---
+
+### Next: real L2 height map on the robot ⬜
+
+Driver, odometry and elevation mapping: not started.
