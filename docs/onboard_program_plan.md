@@ -166,6 +166,35 @@ The clip table has one extra frame, the home pose, after its 984 frames. `Policy
 (`stand_frame`), and `ObservationBuilder.set_standing` selects it at exactly zero command and resumes at frame 25,
 the same rule as `StandingMotionCommand`. Without this, `start_frame` would have become 984.
 
+## Phase 1 tools: built, not run on hardware
+
+- `onboard/ak60.py`: the AK60-6 MIT frames from the CubeMars manual (ranges P +-12.5 rad, V +-45 rad/s,
+  T +-15 N m, kp 0-500, kd 0-5; reply temperature byte minus 40).
+- `onboard/can_robot.py`: `CanRobot`, the `RobotIO` for the robot. SocketCAN through python-can, one
+  thread doing motor I/O at 200 Hz on both buses, the controller's `write` only replaces the held command.
+  Clamps targets to the MJCF joint limits, goes limp (kp 0, kd 1) on a non-finite command or 100 ms without
+  one, reports the stalest motor's reply age, temperatures and driver error codes. A non-zero error code is
+  now a controller fault too.
+- `onboard/hardware.json`: bus, driver ID, direction and offset per joint. **Placeholders**: front legs
+  on can0, back on can1, IDs 1-12 in `JOINT_ORDER`. Edit the IDs to the real wiring first.
+- `onboard/check_phase1.py`: limp-motor bench checks, run in this order:
+
+```bash
+python -m testudog.onboard.check_phase1 sign --write   # flips wrong directions; run again until it passes
+python -m testudog.onboard.check_phase1 zero --write   # offsets from the zero pose; run again without --write
+python -m testudog.onboard.check_phase1 imu --imu <module:function>
+python -m testudog.onboard.check_phase1 all --imu <module:function> --out docs/phase1_results.json
+```
+
+The sign check names the joint that moved, so a swapped ID shows up as "X moved instead". The zero check
+flags an error near 60 deg as a rotor-turn slip (a 6:1 gear on one rotor encoder can power up a turn off).
+The IMU check expects body axes at the base origin, x forward, y left, z up, and checks three held poses
+and the sign of three rotations. Tests: `pytest tests/onboard` (fake motors on a fake bus, 26 tests).
+
+Still open for Phase 1: the IMU driver (`ImuSource`, which IMU is undecided), the real wiring and IDs,
+and checking the manual's ranges and temperature offset against this unit's firmware (a wrong velocity
+or torque range shows as scaled readings; a wrong temperature offset fails the plausibility check).
+
 ## Needed from the hardware side before Phase 1
 
 Onboard computer (the docs assume Jetson Orin class for `elevation_mapping_cupy`), CAN adapter and bus split,
