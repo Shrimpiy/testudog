@@ -1,0 +1,91 @@
+{
+  "measured": false,
+  "notes": "Placeholders: bus split front/back and driver IDs 1-12 in JOINT_ORDER are a proposal, not the wiring. Set the IDs to match the robot, then run check_phase1 sign and zero, which fill direction and offset.",
+  "temperature_offset_c": -40.0,
+  "joints": [
+    {
+      "joint": "frontlefthip",
+      "bus": "can0",
+      "motor_id": 1,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "frontleftleg",
+      "bus": "can0",
+      "motor_id": 2,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "frontleftknee",
+      "bus": "can0",
+      "motor_id": 3,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "frontrighthip",
+      "bus": "can0",
+      "motor_id": 4,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "frontrightleg",
+      "bus": "can0",
+      "motor_id": 5,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "frontrightknee",
+      "bus": "can0",
+      "motor_id": 6,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "backrighthip",
+      "bus": "can1",
+      "motor_id": 7,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "backrightleg",
+      "bus": "can1",
+      "motor_id": 8,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "backrightknee",
+      "bus": "can1",
+      "motor_id": 9,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "backlefthip",
+      "bus": "can1",
+      "motor_id": 10,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "backleftleg",
+      "bus": "can1",
+      "motor_id": 11,
+      "direction": 1,
+      "offset": 0.0
+    },
+    {
+      "joint": "backleftknee",
+      "bus": "can1",
+      "motor_id": 12,
+      "direction": 1,
+      "offset": 0.0
+    }
+  ]
+}

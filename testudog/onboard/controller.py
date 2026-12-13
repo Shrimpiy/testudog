@@ -12,7 +12,7 @@ import enum
 
 import numpy as np
 
-from testudog.control_law import HOME_POSES
+from testudog.control_law import HOME_POSES, JOINT_ORDER
 from testudog.onboard import contract
 from testudog.onboard.attitude import TiltFilter, up_in_body
 from testudog.onboard.observation import ObservationBuilder
@@ -87,6 +87,9 @@ class Controller:
             return "non-finite sensor reading"
         if sensors.age > MAX_SENSOR_AGE_S:
             return f"motor replies {sensors.age * 1000:.0f} ms old"
+        if sensors.motor_error is not None and sensors.motor_error.any():
+            joint = int(np.flatnonzero(sensors.motor_error)[0])
+            return f"motor {JOINT_ORDER[joint]} reports error {int(sensors.motor_error[joint])}"
         if sensors.motor_temp is not None and sensors.motor_temp.max() > MAX_MOTOR_TEMP_C:
             return f"motor at {sensors.motor_temp.max():.0f} C"
         if self.mode is Mode.DAMP:
