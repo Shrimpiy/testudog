@@ -24,6 +24,7 @@ class Sensors:
     imu: list[ImuSample]  # every sample since the last read
     age: float = 0.0  # seconds since the newest motor reply
     motor_temp: np.ndarray | None = None  # deg C, when the motors report it
+    motor_error: np.ndarray | None = None  # driver fault code per joint, 0 = none, when reported
 
 
 @dataclass
