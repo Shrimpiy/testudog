@@ -1,0 +1,100 @@
+{
+  "args": {
+    "terrains": [
+      "flat",
+      "step",
+      "ramp",
+      "stairs"
+    ],
+    "walk_s": 7.0,
+    "seed": 0,
+    "no_wobble": false,
+    "out": "docs/perception_synthetic.json"
+  },
+  "results": [
+    {
+      "terrain": "flat",
+      "policy_steps": 350,
+      "abs_error_m": {
+        "p50": 0.0014,
+        "p95": 0.0043,
+        "p99": 0.0059
+      },
+      "mean_abs_error_m": 0.0017,
+      "within_2_training_std": 1.0,
+      "off_by_a_step": 0.0,
+      "training_noise_model": {
+        "within_2_training_std": 0.947,
+        "off_by_a_step": 0.00495
+      },
+      "min_coverage": 1.0,
+      "ms": {
+        "integrate": 2.79,
+        "sample": 0.731
+      }
+    },
+    {
+      "terrain": "step",
+      "policy_steps": 350,
+      "abs_error_m": {
+        "p50": 0.0014,
+        "p95": 0.0047,
+        "p99": 0.0127
+      },
+      "mean_abs_error_m": 0.0022,
+      "within_2_training_std": 0.995,
+      "off_by_a_step": 0.0,
+      "training_noise_model": {
+        "within_2_training_std": 0.9415,
+        "off_by_a_step": 0.00801
+      },
+      "min_coverage": 1.0,
+      "ms": {
+        "integrate": 2.77,
+        "sample": 0.665
+      }
+    },
+    {
+      "terrain": "ramp",
+      "policy_steps": 350,
+      "abs_error_m": {
+        "p50": 0.0021,
+        "p95": 0.007,
+        "p99": 0.0091
+      },
+      "mean_abs_error_m": 0.0027,
+      "within_2_training_std": 1.0,
+      "off_by_a_step": 0.0,
+      "training_noise_model": {
+        "within_2_training_std": 0.9437,
+        "off_by_a_step": 0.00497
+      },
+      "min_coverage": 1.0,
+      "ms": {
+        "integrate": 3.0,
+        "sample": 0.807
+      }
+    },
+    {
+      "terrain": "stairs",
+      "policy_steps": 350,
+      "abs_error_m": {
+        "p50": 0.002,
+        "p95": 0.0938,
+        "p99": 0.2148
+      },
+      "mean_abs_error_m": 0.0153,
+      "within_2_training_std": 0.8742,
+      "off_by_a_step": 0.02568,
+      "training_noise_model": {
+        "within_2_training_std": 0.9143,
+        "off_by_a_step": 0.03684
+      },
+      "min_coverage": 0.8296,
+      "ms": {
+        "integrate": 2.53,
+        "sample": 0.776
+      }
+    }
+  ]
+}
