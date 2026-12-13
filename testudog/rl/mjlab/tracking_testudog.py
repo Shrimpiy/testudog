@@ -454,3 +454,38 @@ def testudog_dog_hills_env_cfg(motion_file: str = DEFAULT_MOTION, play: bool = F
         "hills_small": HfHillsTerrainCfg(proportion=HILLS_PROPORTION, slope_range=HILLS_SLOPE_RANGE, num_hills=2),
     }
     return cfg
+
+
+# -- Tall stairs ------------------------------------------------------------------------
+# ``Testudog-DogReady-TallStairs``: the hardware-ready task, resumed from model_11997, with
+# two changes for steps of 12.8 cm and more (docs/onboard_program_plan.md):
+#
+# - DogReady lost the hardest stairs up (row 8 54 -> 46 %, row 9 46 -> 16 %) and the plan
+#   named the torque penalty as the likely cause, so it is halved here. The knees already
+#   run above the 3 N m continuous rating, so re-run docs/dog_ready_probe.py after this.
+# - The teacher's stairs-up probe (env_cfg_rough) learned 12.8 cm steps in 1,000
+#   iterations on 10-15 cm stairs alone, but stairs down got worse; fine-tune 5 put the
+#   tall steps in the full mix and lost the climbing. So the probe's stairs come in as one
+#   extra column beside the full mix, and that column gets the largest share of robots.
+#   The standard stairs-up column (3-14 cm) stays, so the short steps are not forgotten.
+TALL_STAIRS_TORQUE_WEIGHT = READY_TORQUE_WEIGHT / 2
+TALL_STAIRS_STEP_HEIGHT_RANGE = (0.10, 0.15)  # the probe's: rows 0-9, 12.8 cm about row 5
+TALL_STAIRS_PROPORTION = 0.30  # of 1.30 in all: 23 % of robots, 35 % on any stairs up
+
+
+def testudog_dog_tall_stairs_env_cfg(motion_file: str = DEFAULT_MOTION, play: bool = False) -> ManagerBasedRlEnvCfg:
+    """``Testudog-DogReady`` with half the torque penalty and a 10-15 cm stairs-up column."""
+    from testudog.rl.mjlab.env_cfg_rough import PROBE_STEP_HEIGHT_RANGE
+
+    assert TALL_STAIRS_STEP_HEIGHT_RANGE == PROBE_STEP_HEIGHT_RANGE
+    cfg = testudog_dog_ready_env_cfg(motion_file, play=play)
+    generator = cfg.scene.terrain.terrain_generator
+    stairs_up = generator.sub_terrains["stairs_up"]
+    generator.sub_terrains = {
+        **generator.sub_terrains,
+        "stairs_up_tall": replace(
+            stairs_up, proportion=TALL_STAIRS_PROPORTION, step_height_range=TALL_STAIRS_STEP_HEIGHT_RANGE
+        ),
+    }
+    cfg.rewards["joint_heat"].weight = TALL_STAIRS_TORQUE_WEIGHT
+    return cfg

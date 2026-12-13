@@ -29,6 +29,7 @@ from testudog.rl.mjlab.tracking_go1 import (
 )
 from testudog.rl.mjlab.tracking_testudog import (
     testudog_dog_hills_env_cfg,
+    testudog_dog_tall_stairs_env_cfg,
     testudog_dog_ready_env_cfg,
     testudog_dog_noisy_map_env_cfg,
     testudog_dog_tracking_env_cfg,
@@ -252,5 +253,14 @@ register_mjlab_task(
     env_cfg=testudog_dog_hills_env_cfg(play=False),
     play_env_cfg=testudog_dog_hills_env_cfg(play=True),
     rl_cfg=go1_dog_ppo_cfg(experiment_name="testudog_dog_hills", max_iterations=3000),
+    runner_cls=MotionTrackingOnPolicyRunner,
+)
+
+# DogReady with half its torque penalty and 10-15 cm stairs up added, resumed from DogReady.
+register_mjlab_task(
+    task_id="Testudog-DogReady-TallStairs",
+    env_cfg=testudog_dog_tall_stairs_env_cfg(play=False),
+    play_env_cfg=testudog_dog_tall_stairs_env_cfg(play=True),
+    rl_cfg=go1_dog_ppo_cfg(experiment_name="testudog_dog_tall_stairs", max_iterations=1000),
     runner_cls=MotionTrackingOnPolicyRunner,
 )
