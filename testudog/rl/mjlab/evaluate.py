@@ -33,7 +33,8 @@ or base contact count as falls. Its noisy-map fine-tune (``--task dog_noisy``, o
 path containing "dog_noisy_map") does the same, with the L2 map error at
 ``--map-noise`` and the 100-300 ms map delay. Its hardware-ready fine-tune (``--task dog_ready``,
 or a path containing "dog_ready") also keeps its 0-40 ms motor-command delay. Its hills
-fine-tune (``--task dog_hills``, or a path containing "dog_hills") adds the two hill columns.
+fine-tune (``--task dog_hills``, or a path containing "dog_hills") adds the two hill columns, and
+its tall-stairs fine-tune (``--task dog_tall_stairs``) a 10-15 cm stairs-up column.
 """
 
 from __future__ import annotations
@@ -69,6 +70,7 @@ from testudog.rl.mjlab.rl_cfg import testudog_velocity_ppo_cfg
 from testudog.rl.mjlab.tracking_go1 import go1_dog_ppo_cfg
 from testudog.rl.mjlab.tracking_testudog import (
     testudog_dog_hills_env_cfg,
+    testudog_dog_tall_stairs_env_cfg,
     testudog_dog_noisy_map_env_cfg,
     testudog_dog_ready_env_cfg,
     testudog_dog_warm_start_rough_env_cfg,
@@ -95,6 +97,8 @@ TASKS = {
     "dog_noisy": testudog_dog_noisy_map_env_cfg,
     "dog_ready": testudog_dog_ready_env_cfg,
     "dog_hills": testudog_dog_hills_env_cfg,
+    # DogReady plus a 10-15 cm stairs-up column (stairs_up_tall), half the torque penalty.
+    "dog_tall_stairs": testudog_dog_tall_stairs_env_cfg,
     # FT2 action scale; adds hills and 6-15 cm stairs up. FT4 checkpoints also run in it.
     "ft5": testudog_rough_teacher_ft5_env_cfg,
 }
@@ -112,6 +116,8 @@ def guess_task(checkpoint: str) -> str:
     testudog_student/ -> student; dog_warm_start_rough -> dog; dog_noisy_map -> dog_noisy."""
     if "dog_hills" in checkpoint:
         return "dog_hills"
+    if "dog_tall_stairs" in checkpoint:
+        return "dog_tall_stairs"
     if "dog_ready" in checkpoint:
         return "dog_ready"
     if "dog_noisy_map" in checkpoint:
